@@ -4,6 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="TAG Software Group — for founders and advisors. A quiet sale, a louder second act. Investment criteria, deal terms, and the four-step process." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/founders" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/founders" />
+<meta property="og:title" content="For Founders — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group — for founders and advisors. A quiet sale, a louder second act. Investment criteria, deal terms, and the four-step process." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="For Founders — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group — for founders and advisors. A quiet sale, a louder second act. Investment criteria, deal terms, and the four-step process." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>For Founders — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -33,6 +61,25 @@
   justify-content: center;
   overflow: hidden;
 }
+
+.proc-skip {
+  position: absolute;
+  top: 24px;
+  right: var(--gutter);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  background: none;
+  border: 1px solid var(--line);
+  padding: 8px 14px;
+  cursor: pointer;
+  z-index: 5;
+}
+.proc-skip:hover,
+.proc-skip:focus-visible { color: var(--navy); border-color: var(--ink-3); }
+@media (max-width: 767px) { .proc-skip { display: none; } }
 
 /* The JS-driven fill bar */
 .proc-line-fill {
@@ -118,6 +165,10 @@
   font-size: 13px;
   color: var(--ink-3);
 }
+.tst-attr span a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 @media (max-width: 767px) {
   .tst-grid { grid-template-columns: 1fr; }
   .tst-card { padding: 28px; }
@@ -165,11 +216,21 @@
   color: var(--ink-2);
 }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -180,8 +241,8 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
@@ -191,7 +252,7 @@
       <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -208,6 +269,8 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- PROCESS (scroll-driven) -->
 <div class="proc-outer" id="process">
   <section class="process">
@@ -215,9 +278,10 @@
       <div class="wrap">
         <div class="proc-head">
           <div class="eyebrow" style="margin-bottom:24px">Process</div>
-          <h2 class="t-h2">Fast, honest, and human from intro to <em>close</em></h2>
+          <h1 class="t-h2">Fast, honest, and human from intro to <em>close</em></h1>
           <!-- <h2 class="t-h2">Four steps<br>between <em>hello</em> and wire.</h2> -->
         </div>
+        <button type="button" class="proc-skip" id="proc-skip">Show all steps</button>
         <div class="proc-rail">
           <div class="proc-line">
             <span class="proc-line-fill" id="proc-fill"></span>
@@ -270,7 +334,7 @@
           <img class="tst-photo" src="team-photos/jeff.jpg" alt="Jeff Siciliano" />
           <div>
             <strong>Jeff Siciliano</strong>
-            <span>President · <a href="https://www.aimcom.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">AIM Computer Solutions</a></span>
+            <span>President · <a href="https://www.aimcom.com/" target="_blank" rel="noopener">AIM Computer Solutions</a></span>
           </div>
         </div>
       </div>
@@ -282,7 +346,7 @@
           <img class="tst-photo" src="team-photos/Jon.jpg" alt="Jonathan Cleiton Alves" />
           <div>
             <strong>Jonathan Cleiton Alves</strong>
-            <span>Partner and CEO · <a href="https://vhlsistemas.com.br/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">VHL</a></span>
+            <span>Partner and CEO · <a href="https://vhlsistemas.com.br/" target="_blank" rel="noopener">VHL</a></span>
           </div>
         </div>
       </div>
@@ -352,7 +416,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
     </div>
     <div class="cta-meta">
@@ -363,6 +427,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -372,7 +438,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -382,7 +448,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -390,7 +456,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -410,13 +476,33 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
   });
 });
 
@@ -466,6 +552,7 @@ mobNav.querySelectorAll('a').forEach(a => {
       animating = false;
       document.body.style.overflow = '';
       fill.style.transition = '';
+      skipBtn.style.display = 'none';
     }
   }
 
@@ -484,6 +571,19 @@ mobNav.querySelectorAll('a').forEach(a => {
     requestAnimationFrame(animate);
   }
 
+  function finishAnimation() {
+    animating = false;
+    progress = 1;
+    document.body.style.overflow = '';
+    fill.style.transition = '';
+    fill.style.width = '100%';
+    steps.forEach(s => s.classList.add('active'));
+    skipBtn.style.display = 'none';
+  }
+
+  const skipBtn = document.getElementById('proc-skip');
+  skipBtn.addEventListener('click', finishAnimation);
+
   // IntersectionObserver to start animation when in view
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -499,21 +599,66 @@ mobNav.querySelectorAll('a').forEach(a => {
   // Handle scroll to accelerate
   function handleWheel(e) {
     if (animating && e.deltaY > 0) {
-      progress += acceleration;
-      progress = Math.min(1, progress);
-      e.preventDefault(); // Prevent any potential scroll
+      progress = Math.min(1, progress + acceleration);
+      e.preventDefault();
     } else if (animating) {
       e.preventDefault();
     }
   }
-
   window.addEventListener('wheel', handleWheel, { passive: false });
   window.addEventListener('touchmove', (e) => { if (animating) e.preventDefault(); }, { passive: false });
+
+  // Keyboard gets the same power as the wheel: every key that would otherwise
+  // scroll the (locked) page instead drives the reveal, so no key is ever a dead end.
   window.addEventListener('keydown', (e) => {
-    if (animating && (e.key === 'ArrowUp' || e.key === 'ArrowDown' || e.key === 'PageUp' || e.key === 'PageDown' || e.key === 'Home' || e.key === 'End')) {
-      e.preventDefault();
+    if (!animating) return;
+    switch (e.key) {
+      case 'ArrowDown':
+      case 'PageDown':
+      case ' ':
+        progress = Math.min(1, progress + acceleration);
+        e.preventDefault();
+        break;
+      case 'ArrowUp':
+      case 'PageUp':
+        progress = Math.max(0, progress - acceleration);
+        e.preventDefault();
+        break;
+      case 'End':
+        progress = 1;
+        e.preventDefault();
+        break;
+      case 'Home':
+        progress = 0;
+        e.preventDefault();
+        break;
     }
   });
+})();
+
+// FAQPage structured data — generated from the live FAQ items on the page,
+// so a commented-out or future FAQ entry can't create a mismatch between
+// what's visible and what's marked up (Google requires them to match).
+(function () {
+  const items = [...document.querySelectorAll('.faq-item')].map(item => ({
+    '@type': 'Question',
+    name: item.querySelector('summary')?.textContent.trim(),
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.querySelector('.faq-body')?.textContent.trim(),
+    },
+  })).filter(q => q.name && q.acceptedAnswer.text);
+
+  if (!items.length) return;
+
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify({
+    '@context': 'https://schema.org/',
+    '@type': 'FAQPage',
+    mainEntity: items,
+  });
+  document.head.appendChild(script);
 })();
 </script>
 </body>

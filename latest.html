@@ -4,6 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="TAG Software Group field notes — latest news, insights, and portfolio stories." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/latest" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/latest" />
+<meta property="og:title" content="Field Notes — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group field notes — latest news, insights, and portfolio stories." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Field Notes — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group field notes — latest news, insights, and portfolio stories." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>Field Notes — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -11,11 +39,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -26,16 +64,18 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
       </div>
       <a href="team.html">Team</a>
+      <a href="news.html">News</a>
+      <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -46,9 +86,13 @@
     <a href="founders.html">For Founders</a>
     <a href="brokers.html">For Advisors</a>
     <a href="team.html">Team</a>
+    <a href="news.html">News</a>
+    <a href="careers.html">Careers</a>
     <a href="contact.html">Start a conversation</a>
   </div>
 </nav>
+
+<main id="main">
 
 <!-- LATEST -->
 <section class="latest" id="latest">
@@ -56,31 +100,35 @@
     <div class="lt-head">
       <div class="left">
         <div class="eyebrow" style="margin-bottom:24px">§08 — Latest from TAG</div>
-        <h2 class="t-h2">Field <em>notes.</em></h2>
+        <h1 class="t-h2">Field <em>notes.</em></h1>
       </div>
       <div class="right">
-        <button class="lt-tab active">All</button>
-        <button class="lt-tab">News</button>
-        <button class="lt-tab">Insights</button>
+        <button class="lt-tab active" data-filter="all" aria-pressed="true">All</button>
+        <button class="lt-tab" data-filter="news" aria-pressed="false">News</button>
+        <button class="lt-tab" data-filter="insight" aria-pressed="false">Insights</button>
       </div>
     </div>
 
     <div class="lt-grid">
-      <div class="lt-item">
+      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-its-education-software-portfolio-with-the-acquisition-of-digitaled" target="_blank" rel="noopener" data-cat="news">
         <div class="lt-meta"><span class="cat">Press release</span><span>2026</span></div>
         <div class="lt-title">TAG completes acquisition of <em>DigitalEd</em>, expanding its education portfolio into STEM online learning.</div>
         <div class="lt-foot">Read the release &nbsp;→</div>
-      </div>
-      <div class="lt-item">
+      </a>
+      <!-- No dedicated article for this yet — re-enable once one exists.
+      <a class="lt-item" href="news.html" data-cat="insight">
         <div class="lt-meta"><span class="cat">Insight</span><span>2025</span></div>
         <div class="lt-title">The case against the <em>fund clock</em> — why permanent capital wins on day 1,825.</div>
         <div class="lt-foot">Read · 8 min &nbsp;→</div>
-      </div>
-      <div class="lt-item">
+      </a>
+      -->
+      <!-- No dedicated article for this yet — re-enable once one exists.
+      <a class="lt-item" href="news.html" data-cat="insight">
         <div class="lt-meta"><span class="cat">Insight</span><span>2025</span></div>
         <div class="lt-title">How <em>MPS Monitor</em> more than tripled revenue since joining the Valsoft portfolio.</div>
         <div class="lt-foot">Read the story &nbsp;→</div>
-      </div>
+      </a>
+      -->
     </div>
   </div>
 </section>
@@ -91,7 +139,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
     </div>
     <div class="cta-meta">
@@ -102,6 +150,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -111,7 +161,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -120,7 +170,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -128,7 +178,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -147,21 +197,48 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
   });
 });
 
-// Latest tabs (visual only)
-document.querySelectorAll('.lt-tab').forEach(tab => {
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
+  });
+});
+
+// Latest tabs
+const latestTabs = document.querySelectorAll('.lt-tab');
+const latestItems = document.querySelectorAll('.lt-item');
+latestTabs.forEach(tab => {
   tab.addEventListener('click', () => {
-    document.querySelectorAll('.lt-tab').forEach(t => t.classList.remove('active'));
+    latestTabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
     tab.classList.add('active');
+    tab.setAttribute('aria-pressed', 'true');
+    const f = tab.dataset.filter;
+    latestItems.forEach(item => {
+      item.style.display = f === 'all' || item.dataset.cat === f ? '' : 'none';
+    });
   });
 });
 </script>

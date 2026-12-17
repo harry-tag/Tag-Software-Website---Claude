@@ -4,6 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="TAG Software Group news — press releases, acquisition announcements, and insights from the team." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/news" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/news" />
+<meta property="og:title" content="News — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group news — press releases, acquisition announcements, and insights from the team." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="News — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group news — press releases, acquisition announcements, and insights from the team." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>News — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -11,11 +39,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -26,18 +64,18 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
       </div>
       <a href="team.html">Team</a>
-      <a href="news.html" class="nav-active">News</a>
+      <a href="news.html" class="nav-active" aria-current="page">News</a>
       <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -54,23 +92,30 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- NEWS -->
 <section class="latest" id="news">
   <div class="wrap">
     <div class="lt-head">
       <div class="left">
-        <h2 class="t-h2">News &amp; <em>insights.</em></h2>
+        <h1 class="t-h2">News &amp; <em>insights.</em></h1>
       </div>
       <div class="right">
-        <button class="lt-tab active" data-filter="all">All</button>
-        <button class="lt-tab" data-filter="case-study">Case studies</button>
-        <button class="lt-tab" data-filter="insight">Insights</button>
-        <button class="lt-tab" data-filter="company">Company</button>
-        <button class="lt-tab" data-filter="acquisition">Acquisitions</button>
+        <button class="lt-tab active" data-filter="all" aria-pressed="true">All</button>
+        <button class="lt-tab" data-filter="case-study" aria-pressed="false">Case studies</button>
+        <button class="lt-tab" data-filter="insight" aria-pressed="false">Insights</button>
+        <button class="lt-tab" data-filter="company" aria-pressed="false">Company</button>
+        <button class="lt-tab" data-filter="acquisition" aria-pressed="false">Acquisitions</button>
       </div>
     </div>
 
     <div class="lt-grid">
+      <a class="lt-item" href="news-viova.html" data-cat="insight" data-date="202609">
+        <div class="lt-meta"><span class="cat">Insight</span><span>Sep 2026</span></div>
+        <div class="lt-title">Car Dealerships Are Losing Customers to Missed Calls. Here's the <em>AI Quietly Fixing That</em></div>
+        <div class="lt-foot">Read &nbsp;→</div>
+      </a>
       <a class="lt-item" href="news-icl.html" data-cat="case-study" data-date="202512">
         <div class="lt-meta"><span class="cat">Case Study</span><span>Dec 2025</span></div>
         <div class="lt-title">ICL: Driving <em>Innovation, Efficiency, and Growth</em> Through Partnership</div>
@@ -108,6 +153,31 @@
       </a>
 
       <!-- Acquisition press releases -->
+      <a class="lt-item" href="https://www.newswire.com/news/valsoft-s-tag-software-group-enters-the-content-operations-market-with-22886142" target="_blank" rel="noopener" data-cat="acquisition" data-date="202611">
+        <div class="lt-meta"><span class="cat">Acquisition</span><span>Nov 2026</span></div>
+        <div class="lt-title">TAG Software Group Enters the Content Operations Market with the Acquisition of <em>Chalco</em></div>
+        <div class="lt-foot">Read the release &nbsp;→</div>
+      </a>
+      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft%E2%80%99s-tag-software-group-acquires-positive-solutions-a-uk-provider-of-healthcare-and-pharmacy-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202610">
+        <div class="lt-meta"><span class="cat">Acquisition</span><span>Oct 2026</span></div>
+        <div class="lt-title">TAG Software Group Acquires <em>Positive Solutions</em>, a UK Provider of Healthcare and Pharmacy Software</div>
+        <div class="lt-foot">Read the release &nbsp;→</div>
+      </a>
+      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-s-tag-software-group-acquires-square-9-a-provider-of-ai-powered-intelligent-document-processing-solutions" target="_blank" rel="noopener" data-cat="acquisition" data-date="202608">
+        <div class="lt-meta"><span class="cat">Acquisition</span><span>Aug 2026</span></div>
+        <div class="lt-title">TAG Software Group Acquires <em>Square 9</em>, a Provider of AI-Powered Intelligent Document Processing Solutions</div>
+        <div class="lt-foot">Read the release &nbsp;→</div>
+      </a>
+      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft%E2%80%99s-tag-software-group-strengthens-its-association-management-portfolio-with-the-acquisition-of-uniontrack" target="_blank" rel="noopener" data-cat="acquisition" data-date="202608">
+        <div class="lt-meta"><span class="cat">Acquisition</span><span>Aug 2026</span></div>
+        <div class="lt-title">TAG Software Group Strengthens Association Management Portfolio with <em>UnionTrack</em></div>
+        <div class="lt-foot">Read the release &nbsp;→</div>
+      </a>
+      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-s-tag-software-group-acquires-countfire-a-leading-provider-of-cloud-based-takeoff-and-estimation-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202606">
+        <div class="lt-meta"><span class="cat">Acquisition</span><span>Jun 2026</span></div>
+        <div class="lt-title">TAG Software Group Acquires <em>Countfire</em>, a Leading Provider of Cloud-Based Takeoff and Estimation Software</div>
+        <div class="lt-foot">Read the release &nbsp;→</div>
+      </a>
       <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-its-education-software-portfolio-with-the-acquisition-of-digitaled" target="_blank" rel="noopener" data-cat="acquisition" data-date="202602">
         <div class="lt-meta"><span class="cat">Acquisition</span><span>Feb 2026</span></div>
         <div class="lt-title">Valsoft Expands Education Software Portfolio with <em>DigitalEd</em></div>
@@ -243,7 +313,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
     </div>
     <div class="cta-meta">
@@ -254,6 +324,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -263,7 +335,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -273,7 +345,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -281,7 +353,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -300,13 +372,33 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
   });
 });
 
@@ -321,8 +413,9 @@ const tabs = document.querySelectorAll('.lt-tab');
 const items = document.querySelectorAll('.lt-item');
 tabs.forEach(tab => {
   tab.addEventListener('click', () => {
-    tabs.forEach(t => t.classList.remove('active'));
+    tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
     tab.classList.add('active');
+    tab.setAttribute('aria-pressed', 'true');
     const f = tab.dataset.filter;
     items.forEach(item => {
       item.style.display = f === 'all' || item.dataset.cat === f ? '' : 'none';

@@ -4,6 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="How AIM Computer Solutions expanded capabilities and strengthened compliance after joining Valsoft Corporation in 2022." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/news-aim" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/news-aim" />
+<meta property="og:title" content="Case Study: AIM Computer Solutions Thrives with TAG Support — TAG Software Group" />
+<meta property="og:description" content="How AIM Computer Solutions expanded capabilities and strengthened compliance after joining Valsoft Corporation in 2022." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Case Study: AIM Computer Solutions Thrives with TAG Support — TAG Software Group" />
+<meta name="twitter:description" content="How AIM Computer Solutions expanded capabilities and strengthened compliance after joining Valsoft Corporation in 2022." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>Case Study: AIM Computer Solutions Thrives with TAG Support — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -11,11 +39,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -26,17 +64,17 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
       </div>
       <a href="team.html">Team</a>
-      <a href="news.html" class="nav-active">News</a>
+      <a href="news.html" class="nav-active" aria-current="page">News</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -53,10 +91,12 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- ARTICLE -->
 <section class="article-pg">
   <div class="wrap">
-    <a class="article-back" href="news.html">← Back to news</a>
+    <a class="article-back" href="news.html"><span aria-hidden="true">←</span> Back to news</a>
     <div class="article-eyebrow">
       <span class="article-cat">Case Study</span>
     </div>
@@ -99,13 +139,13 @@
       <h2>Conclusion: Better Together</h2>
       <p>AIM's journey since 2022 demonstrates how a strong vertical market software company can thrive when backed by the right partner. "TAG Software Group's philosophy of preserving autonomy while providing targeted support" enabled growth in capabilities and compliance. For founders considering a sale, AIM's story shows that acquisition can mark the beginning of something stronger rather than an ending.</p>
     </div>
-    <nav class="article-nav">
+    <nav class="article-nav" aria-label="Article navigation">
       <a class="article-nav-prev" href="news-icl.html">
-        <span class="article-nav-dir">← Previous</span>
+        <span class="article-nav-dir"><span aria-hidden="true">←</span> Previous</span>
         <span class="article-nav-label">ICL: Driving Innovation, Efficiency, and Growth Through Partnership</span>
       </a>
       <a class="article-nav-next" href="news-beyond-the-sale.html">
-        <span class="article-nav-dir">Next →</span>
+        <span class="article-nav-dir">Next <span aria-hidden="true">→</span></span>
         <span class="article-nav-label">Beyond the Sale: How TAG Supports Businesses for the Long Term</span>
       </a>
     </nav>
@@ -118,7 +158,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
     </div>
     <div class="cta-meta">
@@ -129,6 +169,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -138,7 +180,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -148,7 +190,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -156,7 +198,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -175,13 +217,33 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
   });
 });
 </script>

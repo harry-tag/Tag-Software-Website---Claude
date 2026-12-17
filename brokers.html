@@ -3,7 +3,35 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name=”description” content=”TAG Software Group — for M&A advisors. We move fast, protect your relationships, and close. Submit a deal or introduce a client.” />
+<meta name="description" content="TAG Software Group — for M&A advisors. We move fast, protect your relationships, and close. Submit a deal or introduce a client." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/brokers" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/brokers" />
+<meta property="og:title" content="For Advisors — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group — for M&A advisors. We move fast, protect your relationships, and close. Submit a deal or introduce a client." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="For Advisors — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group — for M&A advisors. We move fast, protect your relationships, and close. Submit a deal or introduce a client." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>For Advisors — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -11,11 +39,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -26,8 +64,8 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
@@ -37,7 +75,7 @@
       <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -54,13 +92,15 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- CRITERIA -->
 <section class="criteria" id="criteria" style="padding-top:128px;background:var(--paper);border-top:none">
   <div class="wrap">
     <div class="crit-head">
       <div>
         <div class="eyebrow" style="margin-bottom:24px">Mandate snapshot</div>
-        <h2 class="t-h2">What's <em>in scope.</em></h2>
+        <h1 class="t-h2">What's <em>in scope.</em></h1>
       </div>
       <div>
         <p class="t-lead">
@@ -70,11 +110,12 @@
     </div>
 
     <table class="crit-table">
+      <caption class="visually-hidden">Deal criteria: parameters, targets, and notes for businesses we acquire</caption>
       <thead>
         <tr>
-          <th class="col-k">Parameter</th>
-          <th class="col-v">Target</th>
-          <th class="col-n">Notes</th>
+          <th class="col-k" scope="col">Parameter</th>
+          <th class="col-v" scope="col">Target</th>
+          <th class="col-n" scope="col">Notes</th>
         </tr>
       </thead>
       <tbody>
@@ -119,7 +160,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Submit a deal</div>
     <h2>Have a mandate<br>that <em>fits the brief?</em><br>Send the teaser.</h2>
     <div class="cta-row">
-      <a href="mailto:deals@tagsoftwaregroup.com" class="btn btn-primary">deals@tagsoftwaregroup.com &nbsp;→</a>
+      <a href="mailto:deals@tagsoftwaregroup.com" class="btn btn-primary">deals@tagsoftwaregroup.com &nbsp;<span aria-hidden="true">→</span></a>
       <a href="contact.html" class="btn btn-ghost">Start a conversation</a>
     </div>
     <div class="cta-meta">
@@ -131,6 +172,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -140,7 +183,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -150,7 +193,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -158,7 +201,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -178,13 +221,33 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
   });
 });
 </script>

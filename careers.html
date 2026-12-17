@@ -4,6 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="Careers at TAG Software Group — join the team building and operating the next generation of vertical software businesses." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/careers" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/careers" />
+<meta property="og:title" content="Careers — TAG Software Group" />
+<meta property="og:description" content="Careers at TAG Software Group — join the team building and operating the next generation of vertical software businesses." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Careers — TAG Software Group" />
+<meta name="twitter:description" content="Careers at TAG Software Group — join the team building and operating the next generation of vertical software businesses." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>Careers — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -29,7 +57,7 @@
   appearance: none;
   -webkit-appearance: none;
 }
-.rf-select:focus { outline: none; border-color: var(--ink-3); }
+.rf-select:focus { outline: none; border-color: var(--ink-3); box-shadow: 0 0 0 3px rgba(21,45,81,.25); }
 .roles-filters { flex-wrap: wrap; }
 .role-loc { overflow: hidden; white-space: nowrap; max-width: 22ch; }
 .careers-intro {
@@ -68,11 +96,21 @@
 .careers-intro .pillar-label { color: #fff; }
 .careers-intro .pillar-text { color: rgba(255,255,255,0.65); }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -83,8 +121,8 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
@@ -94,7 +132,7 @@
       <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -111,6 +149,8 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- INTRO -->
 <section class="careers-intro">
   <img src="team-photos/culture.png" alt="" class="careers-intro-bg" aria-hidden="true" />
@@ -120,7 +160,7 @@
     <div class="careers-head">
       <div>
         <div class="eyebrow" style="margin-bottom:24px">Careers</div>
-        <h2 class="t-h2">Work that<br>compounds <em>over time.</em></h2>
+        <h1 class="t-h2">Work that<br>compounds <em>over time.</em></h1>
       </div>
       <div>
         <p class="t-lead">
@@ -168,30 +208,32 @@
         </p>
       </div>
       <div class="roles-filters">
-        <select class="rf-select" id="rf-exp">
+        <select class="rf-select" id="rf-exp" aria-label="Filter by experience level">
           <option value="all">Experience level</option>
           <option value="intern">Internship</option>
           <option value="entry">Entry-level</option>
           <option value="mid">Mid-level</option>
           <option value="senior">Senior / Director</option>
         </select>
-        <select class="rf-select" id="rf-geo">
+        <select class="rf-select" id="rf-geo" aria-label="Filter by location">
           <option value="all">Location</option>
         </select>
-        <select class="rf-select" id="rf-city" style="display:none">
+        <select class="rf-select" id="rf-city" style="display:none" aria-label="Filter by city">
           <option value="all">All cities</option>
         </select>
-        <select class="rf-select" id="rf-co">
+        <select class="rf-select" id="rf-co" aria-label="Filter by company">
           <option value="all">Company</option>
         </select>
       </div>
     </div>
 
-    <div class="roles-list" id="roles-list">
+    <div class="visually-hidden" role="status" aria-live="polite" id="roles-filter-status"></div>
+
+    <ul class="roles-list" id="roles-list">
 <!-- JOBS-START -->
 
       <!-- TAG roles -->
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-10" data-desc="TAG Software Group is hiring a Managing Director to lead one of the established software businesses in our North American portfolio.You will own the P&amp;L and lead the whole business: strategy, sales, marketing, product and R&amp;D, customer ...">
         <div class="role-main">
           <div class="role-title">Managing Director (North America)</div>
           <div class="role-co">TAG Software Group</div>
@@ -199,10 +241,10 @@
         <div class="role-meta">
           <span class="role-loc">Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/8ysDpe8mg1NtVGsCVvuU86/remote-managing-director-(north-america)-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/8ysDpe8mg1NtVGsCVvuU86/remote-managing-director-(north-america)-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Managing Director (North America)">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-08" data-desc="Job Title: Talent Acquisition CoordinatorCompany: TAG Software Group (Valsoft Corporation)Location: Canada (Remote)Type: Full-TimeReporting to: Senior Talent &amp; People PartnerAre you a recent graduate, or early in your career, and looking for yo...">
         <div class="role-main">
           <div class="role-title">Talent Acquisition Coordinator (Canada - Remote)</div>
           <div class="role-co">TAG Software Group</div>
@@ -210,10 +252,10 @@
         <div class="role-meta">
           <span class="role-loc">Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/tdiqdquttPvWAMKR3AyqWY/talent-acquisition-coordinator-(canada---remote)-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/tdiqdquttPvWAMKR3AyqWY/talent-acquisition-coordinator-(canada---remote)-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Talent Acquisition Coordinator (Canada - Remote)">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="mid" data-geo="italy" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="mid" data-geo="italy" data-co="tag" data-posted="2026-12-08" data-desc="Job Title: HR Manager, Italy (m/f/x)Company: TAG Software Group (part of Valsoft Corporation)Location: Italy (Remote)Type: Full-timeReporting to: VP of Human ResourcesTAG Software Group is looking for an experienced HR professional to lead and grow our...">
         <div class="role-main">
           <div class="role-title">HR Manager - Italy (Remote)</div>
           <div class="role-co">TAG Software Group</div>
@@ -221,10 +263,10 @@
         <div class="role-meta">
           <span class="role-loc">Italy</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/tT9sVfZAtPJZtk2rGC5kMt/hr-manager---italy-(remote)-in-italy-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/tT9sVfZAtPJZtk2rGC5kMt/hr-manager---italy-(remote)-in-italy-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — HR Manager - Italy (Remote)">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="italy" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="italy" data-co="tag" data-posted="2026-12-08" data-desc="DESCRIPTION:TAG Software Group is looking for a Managing Director to lead an established Italian software business that is set to join the TAG Software Group portfolio. This is a remote role based in Italy.ABOUT TAG SOFTWARE GROUP:TAG Software Group is...">
         <div class="role-main">
           <div class="role-title">Managing Director (Italy)</div>
           <div class="role-co">TAG Software Group</div>
@@ -232,10 +274,10 @@
         <div class="role-meta">
           <span class="role-loc">Italy</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/jty5oVPoyyTe3cft7dbyek/remote-managing-director-(italy)-in-italy-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/jty5oVPoyyTe3cft7dbyek/remote-managing-director-(italy)-in-italy-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Managing Director (Italy)">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-08" data-desc="We’re a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations. As we continue to grow, including through acquisitions, ...">
         <div class="role-main">
           <div class="role-title">Senior Accountant</div>
           <div class="role-co">TAG Software Group</div>
@@ -243,10 +285,10 @@
         <div class="role-meta">
           <span class="role-loc">St. John&#x27;s, Newfoundland and Labrador, Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/wfbvEomiStJCxz3peDmavT/remote-senior-accountant-in-st.-john's-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/wfbvEomiStJCxz3peDmavT/remote-senior-accountant-in-st.-john's-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Senior Accountant">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-08" data-desc="We’re a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations. As we continue to grow, including through acquisitions, ...">
         <div class="role-main">
           <div class="role-title">Senior Accountant</div>
           <div class="role-co">TAG Software Group</div>
@@ -254,10 +296,10 @@
         <div class="role-meta">
           <span class="role-loc">Toronto, Ontario, Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/o7RktGdtTfQGVWksL2RjzR/remote-senior-accountant-in-toronto-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/o7RktGdtTfQGVWksL2RjzR/remote-senior-accountant-in-toronto-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Senior Accountant">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-08" data-desc="We’re a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations. As we continue to grow, including through acquisitions, ...">
         <div class="role-main">
           <div class="role-title">Senior Accountant</div>
           <div class="role-co">TAG Software Group</div>
@@ -265,10 +307,10 @@
         <div class="role-meta">
           <span class="role-loc">Calgary, Alberta, Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/ifZ9rhvc5nE8bCdGdxdAPx/remote-senior-accountant-in-calgary-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/ifZ9rhvc5nE8bCdGdxdAPx/remote-senior-accountant-in-calgary-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Senior Accountant">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-08" data-desc="We’re a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations. As we continue to grow, including through acquisitions, ...">
         <div class="role-main">
           <div class="role-title">Senior Accountant</div>
           <div class="role-co">TAG Software Group</div>
@@ -276,10 +318,10 @@
         <div class="role-meta">
           <span class="role-loc">Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/3N7DEECmr5J5J52A8xKAGT/remote-senior-accountant-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/3N7DEECmr5J5J52A8xKAGT/remote-senior-accountant-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Senior Accountant">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="mid" data-geo="brazil" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="mid" data-geo="brazil" data-co="tag" data-posted="2026-12-07" data-desc=" Job Title: HR Manager, Brazil Company: TAG Software Group (part of Valsoft Corporation) Location: Brazil (Remote) Type: Full-time Reporting to: VP of Human ResourcesTAG Software Group is looking for an experienced HR professional to lead and grow our ...">
         <div class="role-main">
           <div class="role-title">HR Manager - Brazil (Remote)</div>
           <div class="role-co">TAG Software Group</div>
@@ -287,10 +329,10 @@
         <div class="role-meta">
           <span class="role-loc">Brazil</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/dsPprb77xB5vSL1wqm4SGR/hr-manager---brazil-(remote)-in-brazil-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/dsPprb77xB5vSL1wqm4SGR/hr-manager---brazil-(remote)-in-brazil-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — HR Manager - Brazil (Remote)">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-03" data-desc="We are seeking an exceptional Chief of Staff to partner with the Managing Director of a growing portfolio of software businesses within TAG Software Group. You will be the Managing Director&#x27;s right hand: turning strategy into execution, driving pri...">
         <div class="role-main">
           <div class="role-title">Chief of Staff to the Managing Director</div>
           <div class="role-co">TAG Software Group</div>
@@ -298,10 +340,10 @@
         <div class="role-meta">
           <span class="role-loc">Toronto, Ontario, Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/4SyXeuZuPPZDQYsN55fPcC/remote-chief-of-staff-to-the-managing-director-in-toronto-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/4SyXeuZuPPZDQYsN55fPcC/remote-chief-of-staff-to-the-managing-director-in-toronto-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Chief of Staff to the Managing Director">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-03" data-desc="We are seeking an exceptional Chief of Staff to partner with the Managing Director of a growing portfolio of software businesses within TAG Software Group. You will be the Managing Director&#x27;s right hand: turning strategy into execution, driving pri...">
         <div class="role-main">
           <div class="role-title">Chief of Staff to the Managing Director</div>
           <div class="role-co">TAG Software Group</div>
@@ -309,10 +351,10 @@
         <div class="role-meta">
           <span class="role-loc">British Columbia, Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/8AGCctNdr4RkJ7MVft3qLM/remote-chief-of-staff-to-the-managing-director-in-british-columbia-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/8AGCctNdr4RkJ7MVft3qLM/remote-chief-of-staff-to-the-managing-director-in-british-columbia-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Chief of Staff to the Managing Director">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="canada" data-co="tag" data-posted="2026-12-03" data-desc="We are seeking an exceptional Chief of Staff to partner with the Managing Director of a growing portfolio of software businesses within TAG Software Group. You will be the Managing Director&#x27;s right hand: turning strategy into execution, driving pri...">
         <div class="role-main">
           <div class="role-title">Chief of Staff to the Managing Director</div>
           <div class="role-co">TAG Software Group</div>
@@ -320,10 +362,10 @@
         <div class="role-meta">
           <span class="role-loc">Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/1gcQx2Ldjh2azdnC1gVFVx/remote-chief-of-staff-to-the-managing-director-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/1gcQx2Ldjh2azdnC1gVFVx/remote-chief-of-staff-to-the-managing-director-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Chief of Staff to the Managing Director">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="mid" data-geo="uk" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="mid" data-geo="uk" data-co="tag" data-posted="2026-11-18" data-desc="This is a new role, created to give our Service Desk a clear technical leader. As Technical Support Manager, you will be the desk’s senior technical authority and own its technical capability, people and performance - leading the Service Desk Team Mana...">
         <div class="role-main">
           <div class="role-title">Technical Support Manager</div>
           <div class="role-co">TAG Software Group</div>
@@ -331,10 +373,10 @@
         <div class="role-meta">
           <span class="role-loc">Chorley, Lancashire, United Kingdom</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/1WKcpLdfonT3HPwsaNyccw/hybrid-technical-support-manager-in-chorley-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/1WKcpLdfonT3HPwsaNyccw/hybrid-technical-support-manager-in-chorley-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Technical Support Manager">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="entry" data-geo="mirano" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="entry" data-geo="mirano" data-co="tag" data-posted="2026-11-06" data-desc="Valsoft is looking for a detail-oriented Accounting Analyst to join its finance team on a full-time, hybrid basis in Italy, combining time in the office with the flexibility of working from home. In this role, you’ll own the day-to-day accounting cycle...">
         <div class="role-main">
           <div class="role-title">Accounting Analyst</div>
           <div class="role-co">TAG Software Group</div>
@@ -342,10 +384,10 @@
         <div class="role-meta">
           <span class="role-loc">Mirano, Metropolitan City of Venice, Italy</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/9ehna2w7KKRsGDwFYsyCRs/hybrid-accounting-analyst-in-mirano-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/9ehna2w7KKRsGDwFYsyCRs/hybrid-accounting-analyst-in-mirano-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Accounting Analyst">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="mid" data-geo="uk" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="mid" data-geo="uk" data-co="tag" data-posted="2026-11-05" data-desc="As Business Development Manager, you’ll own all new business revenue across Scotland, growing PSL’s market share with both corporate accounts (pharmacy chains of 7–120 sites) and independents (1–6 sites). Guided by a Business Territory Plan of your own...">
         <div class="role-main">
           <div class="role-title">Business Development Manager</div>
           <div class="role-co">TAG Software Group</div>
@@ -353,10 +395,10 @@
         <div class="role-meta">
           <span class="role-loc">Scotland, United Kingdom</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/7yWcgoYjF1qHsshNVnBvWD/remote-business-development-manager-in-scotland-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/7yWcgoYjF1qHsshNVnBvWD/remote-business-development-manager-in-scotland-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Business Development Manager">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="entry" data-geo="canada" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="entry" data-geo="canada" data-co="tag" data-posted="2026-11-04" data-desc="TAG is looking for a Tax Analyst, based anywhere in Canada, to support the portfolio’s Canadian, US and international tax compliance. The role reports to the portfolio’s tax leadership and suits a CPA, or a CPA candidate, who wants hands-on exposure to...">
         <div class="role-main">
           <div class="role-title">Tax Analyst</div>
           <div class="role-co">TAG Software Group</div>
@@ -364,10 +406,10 @@
         <div class="role-meta">
           <span class="role-loc">Canada</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/r6SvPUnHWPKovjT7UEjzbL/remote-tax-analyst-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/r6SvPUnHWPKovjT7UEjzbL/remote-tax-analyst-in-canada-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Tax Analyst">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="tag" data-exp="senior" data-geo="uk" data-co="tag">
+      </li>
+      <li class="role-item" data-type="tag" data-exp="senior" data-geo="uk" data-co="tag" data-posted="2026-10-20" data-desc="We are hiring a CTO for one of our UK software businesses: an established company with a long track record and a leading share of its market.The business has deep customer loyalty and a hard technology problem. It runs a large, mission-critical on-prem...">
         <div class="role-main">
           <div class="role-title">CTO (Chief Technology Officer)</div>
           <div class="role-co">TAG Software Group</div>
@@ -375,12 +417,12 @@
         <div class="role-meta">
           <span class="role-loc">United Kingdom</span>
           <span class="role-badge role-badge--tag">TAG</span>
-          <a href="https://jobs.workable.com/view/5g9kiETuxEzTAiyk56zcSN/remote-cto-(chief-technology-officer)-in-united-kingdom-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/5g9kiETuxEzTAiyk56zcSN/remote-cto-(chief-technology-officer)-in-united-kingdom-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — CTO (Chief Technology Officer)">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
+      </li>
 
       <!-- Portfolio roles -->
-      <div class="role-item" data-type="portco" data-exp="entry" data-geo="wollongong" data-co="forms-express">
+      <li class="role-item" data-type="portco" data-exp="entry" data-geo="wollongong" data-co="forms-express" data-posted="2026-03-12" data-desc="Job Title: Business Development ExecutiveCompany: Forms Express, part of Valsoft Corporation Location: Sydney, New South Wales, Australia (Remote)Type: Full-time Forms Express are looking for an experienced Business Development Executive who can genera...">
         <div class="role-main">
           <div class="role-title">Business Development Executive</div>
           <div class="role-co">Forms Express</div>
@@ -388,10 +430,10 @@
         <div class="role-meta">
           <span class="role-loc" data-locs="Wollongong · Melbourne · Sydney · Central Coast">Wollongong · Melbourne · Sydney · Central Coast</span>
           <span class="role-badge role-badge--portco">Portfolio</span>
-          <a href="https://jobs.workable.com/view/fxMYAFCPoifZWmxtkQrVgW/hybrid-business-development-executive-in-wollongong-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/fxMYAFCPoifZWmxtkQrVgW/hybrid-business-development-executive-in-wollongong-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Business Development Executive">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="portco" data-exp="entry" data-geo="uk" data-co="oases-commsoft">
+      </li>
+      <li class="role-item" data-type="portco" data-exp="entry" data-geo="uk" data-co="oases-commsoft" data-posted="2026-11-17" data-desc="We are looking for a Software Engineer to join the OASES engineering team, developing backend services, APIs and integrations across the platform. You will deliver new functionality, resolve defects and improve existing software, working closely with P...">
         <div class="role-main">
           <div class="role-title">Software Engineer</div>
           <div class="role-co">OASES Commsoft</div>
@@ -399,10 +441,10 @@
         <div class="role-meta">
           <span class="role-loc">United Kingdom</span>
           <span class="role-badge role-badge--portco">Portfolio</span>
-          <a href="https://jobs.workable.com/view/mJsNsykULiVYxUPGat7Auu/remote-software-engineer-in-united-kingdom-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/mJsNsykULiVYxUPGat7Auu/remote-software-engineer-in-united-kingdom-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Software Engineer">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="portco" data-exp="entry" data-geo="brazil" data-co="quorum">
+      </li>
+      <li class="role-item" data-type="portco" data-exp="entry" data-geo="brazil" data-co="quorum" data-posted="2026-11-12" data-desc="We are seeking an experienced AI Software Developer to use AI to accelerate how we develop, rework, and extend our existing portfolio of automotive software products. Working closely with Product, Design, and Development teams, you wi...">
         <div class="role-main">
           <div class="role-title">AI Software Developer</div>
           <div class="role-co">Quorum</div>
@@ -410,10 +452,10 @@
         <div class="role-meta">
           <span class="role-loc" data-locs="Brazil · Philippines · Canada">Brazil · Philippines · Canada</span>
           <span class="role-badge role-badge--portco">Portfolio</span>
-          <a href="https://jobs.workable.com/view/oiCwqR6YGiUtA5U4j6UNpS/remote-ai-software-developer-in-brazil-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/oiCwqR6YGiUtA5U4j6UNpS/remote-ai-software-developer-in-brazil-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — AI Software Developer">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="portco" data-exp="entry" data-geo="brazil" data-co="vhl-sistemas">
+      </li>
+      <li class="role-item" data-type="portco" data-exp="entry" data-geo="brazil" data-co="vhl-sistemas" data-posted="2026-09-29" data-desc="Profissionais com experiência em Cartório📍Empresa: VHL Sistemas📄 Local: Home OfficeSobre a VHL SistemasA VHL Sistemas é uma empresa brasileira especializada no desenvolvimento de soluções tecnológicas para gestão pública e privada, com forte atuação no...">
         <div class="role-main">
           <div class="role-title">Banco de Talentos - Suporte &amp; Implantação</div>
           <div class="role-co">VHL Sistemas</div>
@@ -421,10 +463,10 @@
         <div class="role-meta">
           <span class="role-loc">Brazil</span>
           <span class="role-badge role-badge--portco">Portfolio</span>
-          <a href="https://jobs.workable.com/view/kaDnu1ayT1UbXJHWZe8XFi/remote-banco-de-talentos---suporte-%26-implanta%C3%A7%C3%A3o-in-brazil-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/kaDnu1ayT1UbXJHWZe8XFi/remote-banco-de-talentos---suporte-%26-implanta%C3%A7%C3%A3o-in-brazil-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Banco de Talentos - Suporte &amp; Implantação">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="portco" data-exp="entry" data-geo="m-c3-bclheim" data-co="inplan">
+      </li>
+      <li class="role-item" data-type="portco" data-exp="entry" data-geo="m-c3-bclheim" data-co="inplan" data-posted="2026-08-14" data-desc="Über INPLANINPLAN entwickelt seit über 30 Jahren Standardsoftware für Häfen, Terminalbetreiber und Logistikdienstleister sowie für Einkaufs- und Beschaffungsprozesse (Source-to-Pay). Unsere Lösungen steuern geschäftskritische Abläufe an mehr als 50 Sta...">
         <div class="role-main">
           <div class="role-title">Anwendungsbetreuung / Application Support</div>
           <div class="role-co">INPLAN</div>
@@ -432,10 +474,10 @@
         <div class="role-meta">
           <span class="role-loc">M%c3%bclheim</span>
           <span class="role-badge role-badge--portco">Portfolio</span>
-          <a href="https://jobs.workable.com/view/so3vUPXw4ESnxRHfoXQCAA/hybrid-anwendungsbetreuung-%2F-application-support-in-m%C3%BClheim-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/so3vUPXw4ESnxRHfoXQCAA/hybrid-anwendungsbetreuung-%2F-application-support-in-m%C3%BClheim-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Anwendungsbetreuung / Application Support">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-      <div class="role-item" data-type="portco" data-exp="entry" data-geo="m-c3-bclheim" data-co="inplan">
+      </li>
+      <li class="role-item" data-type="portco" data-exp="entry" data-geo="m-c3-bclheim" data-co="inplan" data-posted="2026-08-14" data-desc="Über INPLANINPLAN entwickelt seit über 30 Jahren Standardsoftware für Häfen, Terminalbetreiber und Logistikdienstleister sowie für Einkaufs- und Beschaffungsprozesse (Source-to-Pay). Unsere Lösungen steuern geschäftskritische Abläufe an mehr als 50 Sta...">
         <div class="role-main">
           <div class="role-title">Softwareentwicklung - .NET (C# / VB.NET) mit Kundenprojekten</div>
           <div class="role-co">INPLAN</div>
@@ -443,13 +485,13 @@
         <div class="role-meta">
           <span class="role-loc">M%c3%bclheim</span>
           <span class="role-badge role-badge--portco">Portfolio</span>
-          <a href="https://jobs.workable.com/view/jYfJA5gpNhpWHvCLHYCsQL/hybrid-softwareentwicklung---.net-(c%23-%2F-vb.net)-mit-kundenprojekten-in-m%C3%BClheim-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply">Apply →</a>
+          <a href="https://jobs.workable.com/view/jYfJA5gpNhpWHvCLHYCsQL/hybrid-softwareentwicklung---.net-(c%23-%2F-vb.net)-mit-kundenprojekten-in-m%C3%BClheim-at-valsoft-corporation" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — Softwareentwicklung - .NET (C# / VB.NET) mit Kundenprojekten">Apply <span aria-hidden="true">→</span></a>
         </div>
-      </div>
+      </li>
 
 <!-- JOBS-END -->
 
-    </div>
+    </ul>
 
   </div>
 </section>
@@ -491,7 +533,7 @@
           No process, no timeline, no commitment on either side. Just a conversation when
           the moment arrives.
         </p>
-        <a href="mailto:bench@tagsoftwaregroup.com" class="bench-cta-link">bench@tagsoftwaregroup.com →</a>
+        <a href="mailto:bench@tagsoftwaregroup.com" class="bench-cta-link">bench@tagsoftwaregroup.com <span aria-hidden="true">→</span></a>
       </div>
 
     </div>
@@ -504,7 +546,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
     </div>
     <div class="cta-meta">
@@ -515,6 +557,8 @@
   </div>
 </section> -->
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -524,7 +568,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -534,7 +578,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -542,7 +586,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -561,13 +605,33 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
   });
 });
 
@@ -653,13 +717,22 @@ const RF_FILTERS = [
   });
 })();
 
+const roleFilterStatus = document.getElementById('roles-filter-status');
+
 function applyRoleFilters() {
   const vals = {};
   RF_FILTERS.forEach(f => { vals[f.id] = document.getElementById(f.id).value; });
+  let visibleCount = 0;
   allRoles.forEach(item => {
     const match = RF_FILTERS.every(f => f.match(item, vals[f.id]));
     item.style.display = match ? '' : 'none';
+    if (match) visibleCount++;
   });
+  if (roleFilterStatus) {
+    roleFilterStatus.textContent = visibleCount === allRoles.length
+      ? `Showing all ${visibleCount} roles`
+      : `Showing ${visibleCount} of ${allRoles.length} roles`;
+  }
   if (!rfUpdating) updateRoleDropdowns();
 }
 
@@ -707,14 +780,87 @@ function checkLocOverflow() {
     el.textContent = el.dataset.locs;
     if (el.scrollWidth > el.offsetWidth) {
       el.title = el.dataset.locs;
+      el.setAttribute('aria-label', el.dataset.locs);
       el.textContent = 'Multiple locations';
     } else {
       el.removeAttribute('title');
+      el.removeAttribute('aria-label');
     }
   });
 }
 checkLocOverflow();
 window.addEventListener('resize', checkLocOverflow);
+
+// JobPosting structured data (Google for Jobs) — generated from the same
+// role-item data attributes that already drive the filters above, so it
+// can't drift out of sync with what's actually on the page.
+const GEO_COUNTRY = {
+  india: 'India',
+  canada: 'Canada',
+  uk: 'United Kingdom',
+  germany: 'Germany',
+  ireland: 'Ireland',
+  brazil: 'Brazil',
+  wollongong: 'Australia',
+  'florian-c3-b3polis': 'Brazil',
+  'newfoundland-and-labrador': 'Canada',
+};
+// Only companies with a verified public website are given sameAs — no guessing.
+const ORG_URLS = {
+  tag: 'https://www.tagsoftwaregroup.com/',
+  'vhl-sistemas': 'https://vhlsistemas.com.br',
+  inplan: 'https://inplan.de',
+  'forms-express': 'https://formsexpress.com.au',
+  celtrino: 'https://celtrino.com',
+  quorum: 'https://quoruminformationsystems.com',
+  unionware: 'https://unionware.com',
+  viova: 'https://viova.ai',
+};
+
+allRoles.forEach(item => {
+  const title    = item.querySelector('.role-title')?.textContent.trim();
+  const orgName  = item.querySelector('.role-co')?.textContent.trim();
+  const applyUrl = item.querySelector('.role-apply')?.href;
+  const posted   = item.dataset.posted;
+  if (!title || !orgName || !applyUrl || !posted) return;
+
+  const co        = item.dataset.co;
+  const geo       = item.dataset.geo;
+  const country   = GEO_COUNTRY[geo] || geo;
+  const isRemote  = /\/remote-/.test(applyUrl);
+  const primaryLoc = getRoleLocs(item)[0] || country;
+
+  const posting = {
+    '@context': 'https://schema.org/',
+    '@type': 'JobPosting',
+    title,
+    datePosted: posted,
+    description: item.dataset.desc
+      || `${title} at ${orgName}. ${isRemote ? 'Remote role' : 'Hybrid role based in ' + primaryLoc + '.'} See the full job description and how to apply at the link below.`,
+    hiringOrganization: {
+      '@type': 'Organization',
+      name: orgName,
+      ...(ORG_URLS[co] ? { sameAs: ORG_URLS[co] } : {}),
+    },
+    directApply: false,
+    url: applyUrl,
+  };
+
+  if (isRemote) {
+    posting.jobLocationType = 'TELECOMMUTE';
+    posting.applicantLocationRequirements = { '@type': 'Country', name: country };
+  } else {
+    posting.jobLocation = {
+      '@type': 'Place',
+      address: { '@type': 'PostalAddress', addressLocality: primaryLoc, addressCountry: country },
+    };
+  }
+
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify(posting);
+  document.head.appendChild(script);
+});
 </script>
 </body>
 </html>

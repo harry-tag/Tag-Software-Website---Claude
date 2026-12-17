@@ -4,6 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="TAG Software Group is your long-term growth partner for vertical software. We acquire mission-critical businesses and grow them — no fund clock, no forced exit. Part of Valsoft Corporation." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/" />
+<meta property="og:title" content="TAG Software Group — Long-term growth partners for vertical software" />
+<meta property="og:description" content="TAG Software Group is your long-term growth partner for vertical software. We acquire mission-critical businesses and grow them — no fund clock, no forced exit. Part of Valsoft Corporation." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="TAG Software Group — Long-term growth partners for vertical software" />
+<meta name="twitter:description" content="TAG Software Group is your long-term growth partner for vertical software. We acquire mission-critical businesses and grow them — no fund clock, no forced exit. Part of Valsoft Corporation." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>TAG Software Group — Long-term growth partners for vertical software</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -11,11 +39,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -26,8 +64,8 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
@@ -37,7 +75,7 @@
       <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -53,6 +91,8 @@
     <a href="contact.html">Start a conversation</a>
   </div>
 </nav>
+
+<main id="main">
 
 <!-- HERO -->
 <section class="hero">
@@ -77,7 +117,7 @@
         </p>
 
         <div class="hero-ctas">
-          <a href="contact.html" class="btn btn-primary">Sell to TAG &nbsp;→</a>
+          <a href="contact.html" class="btn btn-primary">Sell to TAG &nbsp;<span aria-hidden="true">→</span></a>
           <a href="portfolio.html" class="btn btn-ghost">View portfolio</a>
         </div>
 
@@ -99,7 +139,7 @@
       <div class="hero-right">
         <div class="hero-stat">
           <div class="t-mono" style="margin-bottom:8px">Companies in portfolio</div>
-          <div class="hero-stat-num num">28<span class="unit">+ growing</span></div>
+          <div class="hero-stat-num num">32<span class="unit">+ growing</span></div>
           <div class="hero-stat-lbl">Vertical-market software businesses across automotive, education, healthcare, EHS, aviation, logistics, government, and managed print.</div>
         </div>
       </div>
@@ -127,7 +167,8 @@
 </section>
 
 <!-- TICKER -->
-<div class="ticker">
+<div class="ticker" id="ticker">
+  <button type="button" class="ticker-pause" id="ticker-pause" aria-label="Pause logo scroll" aria-pressed="false">⏸</button>
   <div class="ticker-track">
     <a class="t-item" href="portfolio.html"><img src="logos/quorum.png" alt="Quorum" /></a>
     <span class="dot"></span>
@@ -145,7 +186,7 @@
     <span class="dot"></span>
     <a class="t-item" href="portfolio.html"><img src="logos/scholarchip.png" alt="ScholarChip" /></a>
     <span class="dot"></span>
-    <a class="t-item" href="portfolio.html"><img src="logos/ICL.png" alt="ICL Systems" /></a>
+    <a class="t-item" href="portfolio.html"><img src="logos/icl.png" alt="ICL Systems" /></a>
     <span class="dot"></span>
     <a class="t-item" href="portfolio.html"><img src="logos/oases.png" alt="Commsoft OASES" /></a>
     <span class="dot"></span>
@@ -154,6 +195,16 @@
     <a class="t-item" href="portfolio.html"><img src="logos/workdynamics.png" alt="WorkDynamics" /></a>
     <span class="dot"></span>
     <a class="t-item" href="portfolio.html"><img src="logos/quantum.png" alt="Quantum Aviation" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/countfire.svg" alt="Countfire" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/square9.png" alt="Square 9 Softworks" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/uniontrack.png" alt="UnionTrack" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/positivesolutions.png" alt="Positive Solutions" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/chalco.svg" alt="Chalco" /></a>
     <span class="dot"></span>
     <!-- duplicate for seamless loop -->
     <a class="t-item" href="portfolio.html"><img src="logos/quorum.png" alt="Quorum" /></a>
@@ -181,6 +232,16 @@
     <a class="t-item" href="portfolio.html"><img src="logos/workdynamics.png" alt="WorkDynamics" /></a>
     <span class="dot"></span>
     <a class="t-item" href="portfolio.html"><img src="logos/quantum.png" alt="Quantum Aviation" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/countfire.svg" alt="Countfire" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/square9.png" alt="Square 9 Softworks" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/uniontrack.png" alt="UnionTrack" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/positivesolutions.png" alt="Positive Solutions" /></a>
+    <span class="dot"></span>
+    <a class="t-item" href="portfolio.html"><img src="logos/chalco.svg" alt="Chalco" /></a>
   </div>
 </div>
 
@@ -204,7 +265,7 @@
     <div class="approach-grid">
       <div class="appr-card">
         <div class="appr-num"><span>01</span><span class="glyph">●</span></div>
-        <div class="appr-title"><em>Permanent</em> capital.</div>
+        <h3 class="appr-title"><em>Permanent</em> capital.</h3>
         <p class="appr-body">
           Held on Valsoft's balance sheet <em>forever</em>. No fund lifecycle, no re-trade.
           The company you sell us today will still be in the portfolio
@@ -217,7 +278,7 @@
       </div>
       <div class="appr-card">
         <div class="appr-num"><span>02</span><span class="glyph">●</span></div>
-        <div class="appr-title"><em>Decentralized</em> by design.</div>
+        <h3 class="appr-title"><em>Decentralized</em> by design.</h3>
         <p class="appr-body">
           Brand stays. Leadership stays. We remove constraints where we can, we don't replace institutional
           knowledge with a generic playbook.
@@ -229,16 +290,16 @@
       </div>
       <div class="appr-card">
         <div class="appr-num"><span>03</span><span class="glyph">●</span></div>
-        <div class="appr-title">Operating <em>leverage.</em></div>
+        <h3 class="appr-title">Operating <em>leverage.</em></h3>
         <p class="appr-body">
           Shared functions where it helps: M&amp;A, AI, finance, talent.
-          A network of 28+ vertical operators benchmarking each other,
+          A network of 32+ vertical operators benchmarking each other,
           quarter on quarter.
         </p>
         <div class="appr-tags">
           <span class="appr-tag">Shared M&amp;A</span>
           <span class="appr-tag">AI infusion</span>
-          <span class="appr-tag">28+ co network</span>
+          <span class="appr-tag">32+ co network</span>
         </div>
       </div>
     </div>
@@ -274,7 +335,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <!-- <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a> -->
     </div>
     <div class="cta-meta">
@@ -285,6 +346,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -294,7 +357,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="#approach">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -304,7 +367,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -312,9 +375,9 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
-          <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
+          <li><a href="mailto:deals@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
         </ul>
@@ -332,15 +395,47 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
   });
 });
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
+  });
+});
+
+// Logo ticker pause: explicit control for keyboard/touch users who can't rely on :hover
+const ticker      = document.getElementById('ticker');
+const tickerPause = document.getElementById('ticker-pause');
+if (ticker && tickerPause) {
+  tickerPause.addEventListener('click', () => {
+    const isPaused = ticker.classList.toggle('paused');
+    tickerPause.setAttribute('aria-pressed', String(isPaused));
+    tickerPause.setAttribute('aria-label', isPaused ? 'Resume logo scroll' : 'Pause logo scroll');
+    tickerPause.textContent = isPaused ? '▶' : '⏸';
+  });
+}
 
 const triangles = [...document.querySelectorAll('.hero-deco .tri')];
 if (triangles.length) {

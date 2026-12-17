@@ -3,7 +3,35 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="TAG Software Group portfolio — 28+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+<meta name="description" content="TAG Software Group portfolio — 32+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/portfolio" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/portfolio" />
+<meta property="og:title" content="Portfolio — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group portfolio — 32+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Portfolio — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group portfolio — 32+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>Portfolio — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
@@ -31,11 +59,21 @@
 }
 .pf-select:focus { outline: none; border-color: var(--ink-3); }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Primary">
   <div class="nav-inner">
     <div class="brand">
       <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
@@ -46,8 +84,8 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="platform.html">Platform</a>
       <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
+        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
+        <div class="nav-dropdown" id="nav-dropdown-sellers">
           <a href="founders.html">For Founders</a>
           <a href="brokers.html">For Advisors</a>
         </div>
@@ -57,7 +95,7 @@
       <a href="careers.html">Careers</a>
     </div>
     <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
+    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -74,12 +112,14 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- PORTFOLIO -->
 <section class="portfolio" id="portfolio">
   <div class="wrap">
     <div class="pf-head">
       <div>
-        <h2 class="t-h2">Twenty-eight<br>operating <em>companies.</em></h2>
+        <h1 class="t-h2">Thirty-two<br>operating <em>companies.</em></h1>
       </div>
       <div class="right">
         <!-- <div class="stat">
@@ -98,10 +138,12 @@
     </div>
 
     <div class="pf-filters">
-      <select class="pf-select" id="filter-sector">
+      <select class="pf-select" id="filter-sector" aria-label="Filter by sector">
         <option value="all">Filter by sector</option>
         <option value="automotive">Automotive</option>
         <option value="aviation">Aviation</option>
+        <option value="construction">Construction Estimation</option>
+        <option value="content">Content Operations</option>
         <option value="document">Document Management &amp; Workflow</option>
         <option value="education">Education</option>
         <option value="energy">Energy Management</option>
@@ -111,9 +153,10 @@
         <option value="logistics">Logistics</option>
         <option value="print">Managed Print</option>
         <option value="notary">Notary &amp; Legal</option>
+        <option value="pharmacy">Pharmacy Management</option>
         <option value="union">Union Management</option>
       </select>
-      <select class="pf-select" id="filter-country">
+      <select class="pf-select" id="filter-country" aria-label="Filter by country">
         <option value="all">Filter by country</option>
         <option value="Australia">Australia</option>
         <option value="Brazil">Brazil</option>
@@ -124,8 +167,9 @@
         <option value="UK">UK</option>
         <option value="USA">USA</option>
       </select>
-      <select class="pf-select" id="filter-year">
+      <select class="pf-select" id="filter-year" aria-label="Filter by year">
         <option value="all">Filter by year</option>
+        <option value="2018">2018</option>
         <option value="2019">2019</option>
         <option value="2020">2020</option>
         <option value="2021">2021</option>
@@ -135,10 +179,23 @@
         <option value="2025">2025</option>
         <option value="2026">2026</option>
       </select>
-      <button class="pf-sort" id="pf-sort">Newest first ↓</button>
+      <button class="pf-sort" id="pf-sort" aria-pressed="false">Newest first ↓</button>
     </div>
 
     <div class="pf-grid" id="pf-grid">
+
+      <!-- 2018 -->
+      <a class="pf-card" href="https://sarsgrid.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="USA" data-year="2018">
+        <div class="pf-card-logo"><img src="logos/sars.png" alt="SARS Software" /></div>
+        <div class="pf-card-body">
+          <div class="pf-card-name">SARS Software</div>
+          <div class="pf-card-desc">Database software applications developer offering one-stop software solutions for the higher education market</div>
+        </div>
+        <div class="pf-card-foot">
+          <span class="pf-card-geo">USA</span>
+          <span class="pf-card-yr">Acq. 2018</span>
+        </div>
+      </a>
 
       <!-- 2019 -->
       <a class="pf-card" href="https://oases.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2019">
@@ -149,18 +206,6 @@
         </div>
         <div class="pf-card-foot">
           <span class="pf-card-geo">UK</span>
-          <span class="pf-card-yr">Acq. 2019</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://sarsgrid.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="USA" data-year="2019">
-        <div class="pf-card-logo"><img src="logos/sars.png" alt="SARS Software" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">SARS Software</div>
-          <div class="pf-card-desc">Database software applications developer offering one-stop software solutions for the higher education market</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
           <span class="pf-card-yr">Acq. 2019</span>
         </div>
       </a>
@@ -472,11 +517,71 @@
         </div>
       </a>
 
+      <a class="pf-card" href="https://www.countfire.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" data-country="UK" data-year="2026">
+        <div class="pf-card-logo"><img src="logos/countfire.svg" alt="Countfire" /></div>
+        <div class="pf-card-body">
+          <div class="pf-card-name">Countfire</div>
+          <div class="pf-card-desc">Cloud-based takeoff and estimation software for electrical, mechanical, security, lighting, and fire estimation</div>
+        </div>
+        <div class="pf-card-foot">
+          <span class="pf-card-geo">UK</span>
+          <span class="pf-card-yr">Acq. 2026</span>
+        </div>
+      </a>
+
+      <a class="pf-card" href="https://www.square-9.com/" target="_blank" rel="noopener noreferrer" data-cat="document" data-country="USA" data-year="2026">
+        <div class="pf-card-logo"><img src="logos/square9.png" alt="Square 9 Softworks" /></div>
+        <div class="pf-card-body">
+          <div class="pf-card-name">Square 9 Softworks</div>
+          <div class="pf-card-desc">Intelligent document processing and content management software</div>
+        </div>
+        <div class="pf-card-foot">
+          <span class="pf-card-geo">USA</span>
+          <span class="pf-card-yr">Acq. 2026</span>
+        </div>
+      </a>
+
+      <a class="pf-card" href="https://uniontrack.com/" target="_blank" rel="noopener noreferrer" data-cat="union" data-country="USA" data-year="2026">
+        <div class="pf-card-logo"><img src="logos/uniontrack.png" alt="UnionTrack" /></div>
+        <div class="pf-card-body">
+          <div class="pf-card-name">UnionTrack</div>
+          <div class="pf-card-desc">Member management and engagement software for unions</div>
+        </div>
+        <div class="pf-card-foot">
+          <span class="pf-card-geo">USA</span>
+          <span class="pf-card-yr">Acq. 2026</span>
+        </div>
+      </a>
+
+      <a class="pf-card" href="https://positive-solutions.co.uk/" target="_blank" rel="noopener noreferrer" data-cat="healthcare pharmacy" data-country="UK" data-year="2026">
+        <div class="pf-card-logo"><img src="logos/positivesolutions.png" alt="Positive Solutions" /></div>
+        <div class="pf-card-body">
+          <div class="pf-card-name">Positive Solutions</div>
+          <div class="pf-card-desc">Pharmacy management and point-of-sale software for community pharmacies</div>
+        </div>
+        <div class="pf-card-foot">
+          <span class="pf-card-geo">UK</span>
+          <span class="pf-card-yr">Acq. 2026</span>
+        </div>
+      </a>
+
+      <a class="pf-card" href="https://www.chalco.tech/" target="_blank" rel="noopener noreferrer" data-cat="content" data-country="Italy" data-year="2026">
+        <div class="pf-card-logo"><img src="logos/chalco.svg" alt="Chalco" /></div>
+        <div class="pf-card-body">
+          <div class="pf-card-name">Chalco</div>
+          <div class="pf-card-desc">Product content lifecycle platform for luxury and retail brands</div>
+        </div>
+        <div class="pf-card-foot">
+          <span class="pf-card-geo">Italy</span>
+          <span class="pf-card-yr">Acq. 2026</span>
+        </div>
+      </a>
+
     </div>
 
     <div class="pf-foot">
       <span></span>
-      <a href="https://www.valsoftcorp.com/portfolio" target="_blank" rel="noopener noreferrer">See the full Valsoft portfolio →</a>
+      <a href="https://www.valsoftcorp.com/portfolio" target="_blank" rel="noopener noreferrer">See the full Valsoft portfolio <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -487,7 +592,7 @@
     <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
     <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
+      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
       <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
     </div>
     <div class="cta-meta">
@@ -498,6 +603,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -507,7 +614,7 @@
         <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
       </div>
       <div class="foot-col">
-        <h4>Group</h4>
+        <h3>Group</h3>
         <ul>
           <li><a href="index.html">Approach</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
@@ -517,7 +624,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>For Sellers</h4>
+        <h3>For Sellers</h3>
         <ul>
           <li><a href="founders.html">For Founders</a></li>
           <li><a href="brokers.html">For Advisors</a></li>
@@ -525,7 +632,7 @@
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -545,13 +652,33 @@
 const hbg = document.getElementById('hbg');
 const mobNav = document.getElementById('mob-nav');
 hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
+  const isOpen = hbg.classList.toggle('open');
   mobNav.classList.toggle('open');
+  hbg.setAttribute('aria-expanded', String(isOpen));
 });
 mobNav.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     hbg.classList.remove('open');
     mobNav.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
+document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
+  const group = btn.closest('.nav-drop-group');
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', (e) => {
+    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
+  });
+  group.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
   });
 });
 
@@ -562,13 +689,15 @@ const FILTERS = [
   { id: 'filter-year',    key: 'year',    sort: 'desc'  },
 ];
 const allCards = Array.from(document.querySelectorAll('.pf-card'));
+// A card can list several space-separated values (e.g. data-cat="healthcare pharmacy")
+const cardVals = (card, key) => (card.dataset[key] || '').split(' ').filter(Boolean);
 let updating = false;
 
 function applyFilters() {
   const vals = {};
   FILTERS.forEach(f => { vals[f.key] = document.getElementById(f.id).value; });
   allCards.forEach(card => {
-    const match = FILTERS.every(f => vals[f.key] === 'all' || card.dataset[f.key] === vals[f.key]);
+    const match = FILTERS.every(f => vals[f.key] === 'all' || cardVals(card, f.key).includes(vals[f.key]));
     card.style.display = match ? '' : 'none';
   });
   if (!updating) updateDropdowns();
@@ -587,9 +716,9 @@ function updateDropdowns() {
       const eligible = FILTERS.every(f => {
         if (f.id === id) return true;
         const v = document.getElementById(f.id).value;
-        return v === 'all' || card.dataset[f.key] === v;
+        return v === 'all' || cardVals(card, f.key).includes(v);
       });
-      if (eligible && card.dataset[key]) counts[card.dataset[key]] = (counts[card.dataset[key]] || 0) + 1;
+      if (eligible) cardVals(card, key).forEach(v => { counts[v] = (counts[v] || 0) + 1; });
     });
 
     // If current selection no longer has matches, reset to all
@@ -623,6 +752,7 @@ sortBtn.addEventListener('click', () => {
   const grid = document.getElementById('pf-grid');
   Array.from(grid.querySelectorAll('.pf-card')).reverse().forEach(c => grid.appendChild(c));
   sortBtn.textContent = sortNewest ? 'Newest first ↑' : 'Oldest first ↓';
+  sortBtn.setAttribute('aria-pressed', String(sortNewest));
 });
 </script>
 </body>

@@ -1,0 +1,50 @@
+# TAG Software Group — crawler access policy
+# We intentionally allow both search engine and AI crawlers full access to
+# our public marketing content (portfolio, careers, news, contact). Being
+# discoverable via AI answer engines is treated the same as search visibility.
+
+User-agent: *
+Allow: /
+Disallow: /logo-fetcher.html
+Disallow: /logo-receiver.html
+Disallow: /.github/
+Disallow: /scripts/
+
+# AI crawlers — explicitly allowed (documented intent, not just caught by the wildcard above)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://www.tagsoftwaregroup.com/sitemap.xml

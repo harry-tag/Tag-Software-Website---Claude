@@ -13,7 +13,7 @@ import json
 import re
 import urllib.parse
 import urllib.request
-from html import escape
+from html import escape, unescape
 from datetime import datetime, timezone
 
 # ── Configuration ──────────────────────────────────────────────────────────────
@@ -209,19 +209,48 @@ def city_from_workable_url(url):
 
 # ── HTML generation ────────────────────────────────────────────────────────────
 
-def role_row(title, company_display, location, url, role_type, dept=None, display_location=None, all_locations=None):
+def fully_unescape(text):
+    """Workable's text fields are inconsistently escaped — some fields
+    single-escaped, some double (e.g. a literal 'M&amp;amp;A' in the raw JSON).
+    Unescape repeatedly until stable so we normalize either case, then the
+    caller re-escapes exactly once for safe HTML embedding."""
+    prev = None
+    for _ in range(5):  # safety cap; real content stabilizes in 1-2 passes
+        if text == prev:
+            break
+        prev = text
+        text = unescape(text)
+    return text
+
+
+def posted_date(created_iso):
+    """Convert a Workable ISO timestamp ('2026-07-16T13:30:57.649Z') to 'YYYY-MM-DD'."""
+    if not created_iso:
+        return None
+    try:
+        return datetime.fromisoformat(created_iso.replace("Z", "+00:00")).date().isoformat()
+    except ValueError:
+        return None
+
+
+def role_row(title, company_display, location, url, role_type, dept=None, display_location=None,
+             all_locations=None, created=None, social_desc=None):
     exp = exp_level(title)
     geo = geo_key(location)
     co  = co_key(dept if dept is not None else company_display)
     loc_text = display_location if display_location is not None else location
     locs_attr = f' data-locs="{escape(loc_text)}"' if all_locations and len(all_locations) > 1 else ""
+    posted = posted_date(created)
+    posted_attr = f' data-posted="{posted}"' if posted else ""
+    desc_attr = f' data-desc="{escape(fully_unescape(social_desc))}"' if social_desc else ""
     badge = (
         '<span class="role-badge role-badge--tag">TAG</span>'
         if role_type == "tag"
         else '<span class="role-badge role-badge--portco">Portfolio</span>'
     )
     return (
-        f'      <div class="role-item" data-type="{role_type}" data-exp="{exp}" data-geo="{geo}" data-co="{co}">\n'
+        f'      <li class="role-item" data-type="{role_type}" data-exp="{exp}" data-geo="{geo}" data-co="{co}"'
+        f'{posted_attr}{desc_attr}>\n'
         f'        <div class="role-main">\n'
         f'          <div class="role-title">{escape(title)}</div>\n'
         f'          <div class="role-co">{escape(company_display)}</div>\n'
@@ -229,9 +258,9 @@ def role_row(title, company_display, location, url, role_type, dept=None, displa
         f'        <div class="role-meta">\n'
         f'          <span class="role-loc"{locs_attr}>{escape(loc_text)}</span>\n'
         f'          {badge}\n'
-        f'          <a href="{url}" target="_blank" rel="noopener" class="role-apply">Apply →</a>\n'
+        f'          <a href="{url}" target="_blank" rel="noopener" class="role-apply" aria-label="Apply — {escape(title)}">Apply <span aria-hidden="true">→</span></a>\n'
         f'        </div>\n'
-        f'      </div>'
+        f'      </li>'
     )
 
 
@@ -281,35 +310,39 @@ def main():
         dept = job.get("department", "")
         loc = first_location(job)
         url = job.get("url", "#")
+        created = job.get("created")
+        social_desc = job.get("socialSharingDescription")
 
         if jtype == "tag":
             workable_tag_rows.append(
-                role_row(title, "TAG Software Group", loc, url, "tag")
+                role_row(title, "TAG Software Group", loc, url, "tag",
+                         created=created, social_desc=social_desc)
             )
             seen_titles.add(title.lower())
         else:
-            portco_rows.append((title, dept, loc, url))
+            portco_rows.append((title, dept, loc, url, created, social_desc))
 
     # Deduplicate portco jobs: group same (title, dept) into one listing with all cities
     from collections import defaultdict
     portco_groups = defaultdict(list)
-    for title, dept, loc, url in portco_rows:
-        portco_groups[(title, dept)].append((loc, url))
+    for title, dept, loc, url, created, social_desc in portco_rows:
+        portco_groups[(title, dept)].append((loc, url, created, social_desc))
 
     deduped_portco_rows = []
     for (title, dept), entries in portco_groups.items():
-        first_loc, first_url = entries[0]
+        first_loc, first_url, first_created, first_desc = entries[0]
         # Prefer city names extracted from URL slugs; fall back to raw location strings
         cities = list(dict.fromkeys(
             city_from_workable_url(url) or loc
-            for loc, url in entries
+            for loc, url, _created, _desc in entries
         ))
         loc_display = " · ".join(cities)
         # Use the first extracted city name (not "TELECOMMUTE") so geo_key classifies correctly
         geo_loc = cities[0] if cities else first_loc
         deduped_portco_rows.append(
             role_row(title, dept, geo_loc, first_url, "portco",
-                     dept=dept, display_location=loc_display, all_locations=cities)
+                     dept=dept, display_location=loc_display, all_locations=cities,
+                     created=first_created, social_desc=first_desc)
         )
     portco_rows = deduped_portco_rows
 
