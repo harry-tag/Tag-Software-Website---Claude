@@ -3,105 +3,125 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="TAG Software Group portfolio — 28+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+<meta name="description" content="TAG Software Group portfolio — 32+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/portfolio" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/portfolio" />
+<meta property="og:title" content="Portfolio — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group portfolio — 32+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Portfolio — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group portfolio — 32+ mission-critical vertical software businesses across automotive, education, healthcare, aviation, logistics, and more." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>Portfolio — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<style>
-.pf-select {
-  height: 36px;
-  padding: 0 32px 0 12px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background-color: var(--paper);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 10px center;
-  font-family: var(--font-ui);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--ink-2);
-  cursor: pointer;
-  appearance: none;
-  -webkit-appearance: none;
-}
-.pf-select:focus { outline: none; border-color: var(--ink-3); }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tag.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- NAV -->
-<nav class="nav" id="nav">
-  <div class="nav-inner">
-    <div class="brand">
-      <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
-      <a class="brand-meta" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener noreferrer">A Valsoft Group</a>
-    </div>
-    <div class="nav-links">
-      <a href="index.html">Approach</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="platform.html">Platform</a>
-      <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
-          <a href="founders.html">For Founders</a>
-          <a href="brokers.html">For Advisors</a>
-        </div>
-      </div>
-      <a href="team.html">Team</a>
-      <a href="news.html">News</a>
-      <a href="careers.html">Careers</a>
-    </div>
-    <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
-      <span></span><span></span><span></span>
+<!-- RAIL: the logo opens the menu -->
+<header class="rail" data-rail>
+  <button class="rail-btn" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
+  </button>
+  <span class="rail-cue" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span><span class="rail-cue-t">Menu</span></span>
+  <a class="rail-label" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">A Valsoft company</a>
+</header>
+
+<!-- MENU: the loud moment -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="rail" data-rail-close>
+    <button class="rail-btn" type="button" data-menu-close aria-label="Close menu">
+      <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
     </button>
+    <span class="rail-cue" aria-hidden="true"><span class="bars x"><i></i><i></i></span><span class="rail-cue-t">Close</span></span>
+    <span></span>
   </div>
-  <div class="mob-nav" id="mob-nav">
-    <a href="index.html">Approach</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="platform.html">Platform</a>
-    <a href="founders.html">For Founders</a>
-    <a href="brokers.html">For Advisors</a>
-    <a href="team.html">Team</a>
-    <a href="news.html">News</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Start a conversation</a>
-  </div>
-</nav>
-
-<!-- PORTFOLIO -->
-<section class="portfolio" id="portfolio">
-  <div class="wrap">
-    <div class="pf-head">
+  <div class="menu-glow" aria-hidden="true"></div>
+  <div class="menu-body">
+    <button class="menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Primary">
+      <ul class="menu-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="founders.html">For founders</a></li>
+        <li><a href="brokers.html">For advisors</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Sell to TAG</a></li>
+      </ul>
+    </nav>
+    <div class="menu-side">
       <div>
-        <h2 class="t-h2">Twenty-eight<br>operating <em>companies.</em></h2>
+        <h2>Also</h2>
+        <ul>
+          <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
+        </ul>
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
+          <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a></li>
+        </ul>
       </div>
-      <div class="right">
-        <!-- <div class="stat">
-          <div class="v num">28+</div>
-          <div class="k">Portfolio companies</div>
-        </div>
-        <div class="stat">
-          <div class="v num">11</div>
-          <div class="k">Countries</div>
-        </div>
-        <div class="stat">
-          <div class="v num">2015</div>
-          <div class="k">Founded</div>
-        </div> -->
-      </div>
+      <p style="margin:0;font-size:13px">Reply within 24 hours. NDA before any number. No intermediaries.</p>
     </div>
+  </div>
+</div>
 
-    <div class="pf-filters">
-      <select class="pf-select" id="filter-sector">
+<div class="page">
+  <div class="top">
+    <a class="wordmark" href="index.html">TAG Software Group</a>
+    <a class="btn btn-ink btn-sm top-cta" href="contact.html">Start a conversation</a>
+  </div>
+
+<main id="main">
+  <section class="pf">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio</p>
+      <h1 class="d d-xl">Thirty-two<br>operating companies.</h1>
+      <div class="pf-bar">
+        <div class="pf-filters">
+          <select class="pf-select" id="filter-sector" aria-label="Filter by sector">
         <option value="all">Filter by sector</option>
         <option value="automotive">Automotive</option>
         <option value="aviation">Aviation</option>
+        <option value="construction">Construction Estimation</option>
+        <option value="content">Content Operations</option>
         <option value="document">Document Management &amp; Workflow</option>
         <option value="education">Education</option>
         <option value="energy">Energy Management</option>
@@ -111,9 +131,10 @@
         <option value="logistics">Logistics</option>
         <option value="print">Managed Print</option>
         <option value="notary">Notary &amp; Legal</option>
+        <option value="pharmacy">Pharmacy Management</option>
         <option value="union">Union Management</option>
       </select>
-      <select class="pf-select" id="filter-country">
+          <select class="pf-select" id="filter-country" aria-label="Filter by country">
         <option value="all">Filter by country</option>
         <option value="Australia">Australia</option>
         <option value="Brazil">Brazil</option>
@@ -124,8 +145,9 @@
         <option value="UK">UK</option>
         <option value="USA">USA</option>
       </select>
-      <select class="pf-select" id="filter-year">
+          <select class="pf-select" id="filter-year" aria-label="Filter by year">
         <option value="all">Filter by year</option>
+        <option value="2018">2018</option>
         <option value="2019">2019</option>
         <option value="2020">2020</option>
         <option value="2021">2021</option>
@@ -135,426 +157,241 @@
         <option value="2025">2025</option>
         <option value="2026">2026</option>
       </select>
-      <button class="pf-sort" id="pf-sort">Newest first ↓</button>
-    </div>
-
-    <div class="pf-grid" id="pf-grid">
-
-      <!-- 2019 -->
-      <a class="pf-card" href="https://oases.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2019">
-        <div class="pf-card-logo"><img src="logos/oases.png" alt="Commsoft OASES" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Commsoft OASES</div>
-          <div class="pf-card-desc">Aviation MRO, engineering, and maintenance management software.</div>
         </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">UK</span>
-          <span class="pf-card-yr">Acq. 2019</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://sarsgrid.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="USA" data-year="2019">
-        <div class="pf-card-logo"><img src="logos/sars.png" alt="SARS Software" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">SARS Software</div>
-          <div class="pf-card-desc">Database software applications developer offering one-stop software solutions for the higher education market</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2019</span>
-        </div>
-      </a>
-
-      <!-- 2020 -->
-      <a class="pf-card" href="https://swtechnologies.com" target="_blank" rel="noopener noreferrer" data-cat="ehs" data-country="USA" data-year="2020">
-        <div class="pf-card-logo"><img src="logos/sw.png" alt="S&amp;W Technologies" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">S&amp;W Technologies</div>
-          <div class="pf-card-desc">Occupational health and safety compliance management software.</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2020</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://visiumkms.com" target="_blank" rel="noopener noreferrer" data-cat="ehs" data-country="USA" data-year="2020">
-        <div class="pf-card-logo"><img src="logos/visium.png" alt="VisiumKMS" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">VisiumKMS</div>
-          <div class="pf-card-desc">Software solutions for quality, safety and compliance while streamlining business processes</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2020</span>
-        </div>
-      </a>
-
-      <!-- 2021 -->
-      <a class="pf-card" href="https://scholarchip.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="USA" data-year="2021">
-        <div class="pf-card-logo"><img src="logos/scholarchip.png" alt="ScholarChip" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">ScholarChip</div>
-          <div class="pf-card-desc">Behavior management, smart ID cards, automated attendance, visitor management, and student location tracking solutions for K–12 schools</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2021</span>
-        </div>
-      </a>
-
-      <!-- 2022 -->
-      <a class="pf-card" href="https://aimcom.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="USA" data-year="2022">
-        <div class="pf-card-logo"><img src="logos/aim.png" alt="AIM Computer Solutions" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">AIM Computer Solutions</div>
-          <div class="pf-card-desc">ERP business solutions for automotive production part suppliers and other manufacturers</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2022</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://enrichsoftware.com" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="Canada" data-year="2022">
-        <div class="pf-card-logo"><img src="logos/enrich.png" alt="Enrich" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Enrich</div>
-          <div class="pf-card-desc">Software for the truck leasing industry and a leader in asset management software for professional fleet management</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2022</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://inplan.de" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="Germany" data-year="2022">
-        <div class="pf-card-logo"><img src="logos/inplan.png" alt="INPLAN" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">INPLAN</div>
-          <div class="pf-card-desc">Software solutions for the maritime industry, providing marine and inland logistics and procurement systems</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Germany</span>
-          <span class="pf-card-yr">Acq. 2022</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://mpsmonitor.com" target="_blank" rel="noopener noreferrer" data-cat="print" data-country="Italy" data-year="2022">
-        <div class="pf-card-logo"><img src="logos/mps.png" alt="MPS Monitor" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">MPS Monitor</div>
-          <div class="pf-card-desc">Monitoring and management of printers through a cloud-based SaaS platform</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Italy</span>
-          <span class="pf-card-yr">Acq. 2022</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://workdynamics.com" target="_blank" rel="noopener noreferrer" data-cat="document" data-country="Canada" data-year="2022">
-        <div class="pf-card-logo"><img src="logos/workdynamics.png" alt="WorkDynamics" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">WorkDynamics</div>
-          <div class="pf-card-desc">Workflow and document management solutions for the government and public sector</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2022</span>
-        </div>
-      </a>
-
-      <!-- 2023 -->
-      <a class="pf-card" href="https://filaksplus.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="Germany" data-year="2023">
-        <div class="pf-card-logo"><img src="logos/FilaksPlus.png" alt="Filaks Plus" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Filaks Plus</div>
-          <div class="pf-card-desc">Dealer management systems business solutions to automotive retailers and manufacturers</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Germany</span>
-          <span class="pf-card-yr">Acq. 2023</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://formsexpress.com.au" target="_blank" rel="noopener noreferrer" data-cat="enterprise" data-country="Australia" data-year="2023">
-        <div class="pf-card-logo"><img src="logos/formsexpress.png" alt="Forms Express" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Forms Express</div>
-          <div class="pf-card-desc">Government billing and forms management for local councils in Australia and New Zealand.</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Australia</span>
-          <span class="pf-card-yr">Acq. 2023</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://iclsystems.com" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="USA" data-year="2023">
-        <div class="pf-card-logo"><img src="logos/icl.png" alt="ICL Systems" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">ICL Systems</div>
-          <div class="pf-card-desc">Advanced logistics software with real-time visibility, automated auditing, and emissions tracking for the finished vehicle supply chain</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2023</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://nexera.net" target="_blank" rel="noopener noreferrer" data-cat="print" data-country="Canada" data-year="2023">
-        <div class="pf-card-logo"><img src="logos/nexera.png" alt="NEXERA" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">NEXERA</div>
-          <div class="pf-card-desc">Providing customers the most accurate, comparative copier/printer device data and benchmarks</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2023</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://zafire.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2023">
-        <div class="pf-card-logo"><img src="logos/zafire.png" alt="Zafire" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Zafire</div>
-          <div class="pf-card-desc">Provider of global software and business solutions for Aviation and Service Management industries</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">UK</span>
-          <span class="pf-card-yr">Acq. 2023</span>
-        </div>
-      </a>
-
-      <!-- 2024 -->
-      <a class="pf-card" href="https://optima.energy" target="_blank" rel="noopener noreferrer" data-cat="energy" data-country="Canada" data-year="2024">
-        <div class="pf-card-logo"><img src="logos/optima.png" alt="Optima Energy" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Optima Energy</div>
-          <div class="pf-card-desc">Utility bill management and energy sustainability tracking software.</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2024</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://quantum.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2024">
-        <div class="pf-card-logo"><img src="logos/quantum.png" alt="Quantum Aviation" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Quantum Aviation</div>
-          <div class="pf-card-desc">Comprehensive aviation software solutions for baggage management</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">UK</span>
-          <span class="pf-card-yr">Acq. 2024</span>
-        </div>
-      </a>
-
-      <!-- 2025 -->
-      <a class="pf-card" href="https://acom.com" target="_blank" rel="noopener noreferrer" data-cat="document" data-country="USA" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/acom.png" alt="ACOM" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">ACOM</div>
-          <div class="pf-card-desc">ACOM Systems is a leading provider of document management, intelligent workflow, and payment process automation for enterprise platforms</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">USA</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://bidsandtenders.com" target="_blank" rel="noopener noreferrer" data-cat="enterprise" data-country="Canada" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/bids.png" alt="bids&amp;tenders" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">bids&amp;tenders</div>
-          <div class="pf-card-desc">Digital procurement platform for managing bids, suppliers, and contracts in one centralized system</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://celtrino.com" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="Ireland" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/celtrino.png" alt="Celtrino" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Celtrino</div>
-          <div class="pf-card-desc">EDI managed services provider enabling secure supply chain communication and automation</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Ireland</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://fastmedic.com.br" target="_blank" rel="noopener noreferrer" data-cat="healthcare" data-country="Brazil" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/fastmedic.png" alt="FastMedic" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">FastMedic</div>
-          <div class="pf-card-desc">Public healthcare management software improving efficiency, transparency, and service delivery</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Brazil</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://opensoftware.it" target="_blank" rel="noopener noreferrer" data-cat="enterprise" data-country="Italy" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/opensoftware.png" alt="OpenSoftware" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">OpenSoftware</div>
-          <div class="pf-card-desc">Digital solutions for public administration, local governments, and law enforcement</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Italy</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://quoruminformationsystems.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="Canada" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/quorum.png" alt="Quorum" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Quorum</div>
-          <div class="pf-card-desc">Enterprise software solutions for automotive dealerships and dealership management</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://unionware.com" target="_blank" rel="noopener noreferrer" data-cat="union" data-country="Canada" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/unionware.png" alt="Unionware" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Unionware</div>
-          <div class="pf-card-desc">Fully integrated union-management software designed specifically for labor unions</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://vhlsistemas.com.br" target="_blank" rel="noopener noreferrer" data-cat="notary" data-country="Brazil" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/vhl.png" alt="VHL Sistemas" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">VHL Sistemas</div>
-          <div class="pf-card-desc">Digital solutions for notary offices and legal document management.</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Brazil</span>
-          <span class="pf-card-yr">Acq. 2025</span>
-        </div>
-      </a>
-
-      <a class="pf-card" href="https://viova.ai" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="Canada" data-year="2025">
-        <div class="pf-card-logo"><img src="logos/viova.svg" alt="Viova" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">Viova</div>
-          <div class="pf-card-desc">AI-native voice agent platform built for the modern automotive dealership</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Founded 2025</span>
-        </div>
-      </a>
-
-      <!-- 2026 -->
-      <a class="pf-card" href="https://digitaled.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="Canada" data-year="2026">
-        <div class="pf-card-logo"><img src="logos/digitaled.png" alt="DigitalEd" /></div>
-        <div class="pf-card-body">
-          <div class="pf-card-name">DigitalEd</div>
-          <div class="pf-card-desc">Online learning and assessment platform powering scalable STEM education for higher institutions</div>
-        </div>
-        <div class="pf-card-foot">
-          <span class="pf-card-geo">Canada</span>
-          <span class="pf-card-yr">Acq. 2026</span>
-        </div>
-      </a>
-
-    </div>
-
-    <div class="pf-foot">
-      <span></span>
-      <a href="https://www.valsoftcorp.com/portfolio" target="_blank" rel="noopener noreferrer">See the full Valsoft portfolio →</a>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="wrap cta-inner">
-    <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
-    <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
-    <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
-      <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
-    </div>
-    <div class="cta-meta">
-      <span>Reply within <strong>24 hours</strong></span>
-      <span>NDA before <strong>any number</strong></span>
-      <span>Direct line — <strong>no intermediaries</strong></span>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img src="tag-logo.png" alt="TAG Software Group" />
-        <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
+        <button class="pf-sort" id="pf-sort" type="button" aria-pressed="false">Oldest first</button>
       </div>
-      <div class="foot-col">
-        <h4>Group</h4>
-        <ul>
-          <li><a href="index.html">Approach</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="platform.html">Platform</a></li>
-          <li><a href="team.html">Team</a></li>
-          <li><a href="news.html">News</a></li>
+      <div class="pf-grid" id="pf-grid">
+      <a class="pf-card" href="https://sarsgrid.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="USA" data-year="2018" data-fill="red">
+        <div class="pf-logo"><img src="logos/sars.png" style="height:59px" alt="SARS Software" loading="lazy" /></div>
+        <h2 class="pf-name">SARS Software</h2>
+        <p class="pf-desc">Database software applications developer offering one-stop software solutions for the higher education market</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2018</span></div>
+      </a>
+      <a class="pf-card" href="https://oases.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2019" data-fill="amber">
+        <div class="pf-logo"><img src="logos/oases.png" style="height:67px" alt="Commsoft OASES" loading="lazy" /></div>
+        <h2 class="pf-name">Commsoft OASES</h2>
+        <p class="pf-desc">Aviation MRO, engineering, and maintenance management software.</p>
+        <div class="pf-foot"><span>UK</span><span>Acq. 2019</span></div>
+      </a>
+      <a class="pf-card" href="https://swtechnologies.com" target="_blank" rel="noopener noreferrer" data-cat="ehs" data-country="USA" data-year="2020" data-fill="violet">
+        <div class="pf-logo"><img src="logos/sw.png" style="height:46px" alt="S&amp;W Technologies" loading="lazy" /></div>
+        <h2 class="pf-name">S&amp;W Technologies</h2>
+        <p class="pf-desc">Occupational health and safety compliance management software.</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2020</span></div>
+      </a>
+      <a class="pf-card" href="https://visiumkms.com" target="_blank" rel="noopener noreferrer" data-cat="ehs" data-country="USA" data-year="2020" data-fill="amber">
+        <div class="pf-logo"><img src="logos/visium.png" style="height:33px" alt="VisiumKMS" loading="lazy" /></div>
+        <h2 class="pf-name">VisiumKMS</h2>
+        <p class="pf-desc">Software solutions for quality, safety and compliance while streamlining business processes</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2020</span></div>
+      </a>
+      <a class="pf-card" href="https://scholarchip.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="USA" data-year="2021" data-fill="red">
+        <div class="pf-logo"><img src="logos/scholarchip.png" style="height:33px" alt="ScholarChip" loading="lazy" /></div>
+        <h2 class="pf-name">ScholarChip</h2>
+        <p class="pf-desc">Behavior management, smart ID cards, automated attendance, visitor management, and student location tracking solutions for K–12 schools</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2021</span></div>
+      </a>
+      <a class="pf-card" href="https://aimcom.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="USA" data-year="2022" data-fill="amber">
+        <div class="pf-logo"><img src="logos/aim.png" style="height:57px" alt="AIM Computer Solutions" loading="lazy" /></div>
+        <h2 class="pf-name">AIM Computer Solutions</h2>
+        <p class="pf-desc">ERP business solutions for automotive production part suppliers and other manufacturers</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2022</span></div>
+      </a>
+      <a class="pf-card" href="https://enrichsoftware.com" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="Canada" data-year="2022" data-fill="blue">
+        <div class="pf-logo"><img src="logos/enrich.png" style="height:44px" alt="Enrich" loading="lazy" /></div>
+        <h2 class="pf-name">Enrich</h2>
+        <p class="pf-desc">Software for the truck leasing industry and a leader in asset management software for professional fleet management</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2022</span></div>
+      </a>
+      <a class="pf-card" href="https://inplan.de" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="Germany" data-year="2022" data-fill="red">
+        <div class="pf-logo"><img src="logos/inplan.png" style="height:50px" alt="INPLAN" loading="lazy" /></div>
+        <h2 class="pf-name">INPLAN</h2>
+        <p class="pf-desc">Software solutions for the maritime industry, providing marine and inland logistics and procurement systems</p>
+        <div class="pf-foot"><span>Germany</span><span>Acq. 2022</span></div>
+      </a>
+      <a class="pf-card" href="https://mpsmonitor.com" target="_blank" rel="noopener noreferrer" data-cat="print" data-country="Italy" data-year="2022" data-fill="violet">
+        <div class="pf-logo"><img src="logos/mps.png" style="height:29px" alt="MPS Monitor" loading="lazy" /></div>
+        <h2 class="pf-name">MPS Monitor</h2>
+        <p class="pf-desc">Monitoring and management of printers through a cloud-based SaaS platform</p>
+        <div class="pf-foot"><span>Italy</span><span>Acq. 2022</span></div>
+      </a>
+      <a class="pf-card" href="https://workdynamics.com" target="_blank" rel="noopener noreferrer" data-cat="document" data-country="Canada" data-year="2022" data-fill="blue">
+        <div class="pf-logo"><img src="logos/workdynamics.png" style="height:30px" alt="WorkDynamics" loading="lazy" /></div>
+        <h2 class="pf-name">WorkDynamics</h2>
+        <p class="pf-desc">Workflow and document management solutions for the government and public sector</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2022</span></div>
+      </a>
+      <a class="pf-card" href="https://filaksplus.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="Germany" data-year="2023" data-fill="blue">
+        <div class="pf-logo"><img src="logos/FilaksPlus.png" style="height:47px" alt="Filaks Plus" loading="lazy" /></div>
+        <h2 class="pf-name">Filaks Plus</h2>
+        <p class="pf-desc">Dealer management systems business solutions to automotive retailers and manufacturers</p>
+        <div class="pf-foot"><span>Germany</span><span>Acq. 2023</span></div>
+      </a>
+      <a class="pf-card" href="https://formsexpress.com.au" target="_blank" rel="noopener noreferrer" data-cat="enterprise" data-country="Australia" data-year="2023" data-fill="red">
+        <div class="pf-logo"><img src="logos/formsexpress.png" style="height:33px" alt="Forms Express" loading="lazy" /></div>
+        <h2 class="pf-name">Forms Express</h2>
+        <p class="pf-desc">Government billing and forms management for local councils in Australia and New Zealand.</p>
+        <div class="pf-foot"><span>Australia</span><span>Acq. 2023</span></div>
+      </a>
+      <a class="pf-card" href="https://iclsystems.com" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="USA" data-year="2023" data-fill="amber">
+        <div class="pf-logo"><img src="logos/icl.png" style="height:66px" alt="ICL Systems" loading="lazy" /></div>
+        <h2 class="pf-name">ICL Systems</h2>
+        <p class="pf-desc">Advanced logistics software with real-time visibility, automated auditing, and emissions tracking for the finished vehicle supply chain</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2023</span></div>
+      </a>
+      <a class="pf-card" href="https://nexera.net" target="_blank" rel="noopener noreferrer" data-cat="print" data-country="Canada" data-year="2023" data-fill="red">
+        <div class="pf-logo"><img src="logos/nexera.png" style="height:49px" alt="NEXERA" loading="lazy" /></div>
+        <h2 class="pf-name">NEXERA</h2>
+        <p class="pf-desc">Providing customers the most accurate, comparative copier/printer device data and benchmarks</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2023</span></div>
+      </a>
+      <a class="pf-card" href="https://zafire.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2023" data-fill="amber">
+        <div class="pf-logo"><img src="logos/zafire.png" style="height:57px" alt="Zafire" loading="lazy" /></div>
+        <h2 class="pf-name">Zafire</h2>
+        <p class="pf-desc">Provider of global software and business solutions for Aviation and Service Management industries</p>
+        <div class="pf-foot"><span>UK</span><span>Acq. 2023</span></div>
+      </a>
+      <a class="pf-card" href="https://optima.energy" target="_blank" rel="noopener noreferrer" data-cat="energy" data-country="Canada" data-year="2024" data-fill="blue">
+        <div class="pf-logo"><img src="logos/optima.png" style="height:60px" alt="Optima Energy" loading="lazy" /></div>
+        <h2 class="pf-name">Optima Energy</h2>
+        <p class="pf-desc">Utility bill management and energy sustainability tracking software.</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2024</span></div>
+      </a>
+      <a class="pf-card" href="https://quantum.aero" target="_blank" rel="noopener noreferrer" data-cat="aviation" data-country="UK" data-year="2024" data-fill="red">
+        <div class="pf-logo"><img src="logos/quantum.png" style="height:49px" alt="Quantum Aviation" loading="lazy" /></div>
+        <h2 class="pf-name">Quantum Aviation</h2>
+        <p class="pf-desc">Comprehensive aviation software solutions for baggage management</p>
+        <div class="pf-foot"><span>UK</span><span>Acq. 2024</span></div>
+      </a>
+      <a class="pf-card" href="https://acom.com" target="_blank" rel="noopener noreferrer" data-cat="document" data-country="USA" data-year="2025" data-fill="blue">
+        <div class="pf-logo"><img src="logos/acom.png" style="height:36px" alt="ACOM" loading="lazy" /></div>
+        <h2 class="pf-name">ACOM</h2>
+        <p class="pf-desc">ACOM Systems is a leading provider of document management, intelligent workflow, and payment process automation for enterprise platforms</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://bidsandtenders.com" target="_blank" rel="noopener noreferrer" data-cat="enterprise" data-country="Canada" data-year="2025" data-fill="amber">
+        <div class="pf-logo"><img src="logos/bids.png" style="height:20px" alt="bids&amp;tenders" loading="lazy" /></div>
+        <h2 class="pf-name">bids&amp;tenders</h2>
+        <p class="pf-desc">Digital procurement platform for managing bids, suppliers, and contracts in one centralized system</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://celtrino.com" target="_blank" rel="noopener noreferrer" data-cat="logistics" data-country="Ireland" data-year="2025" data-fill="amber">
+        <div class="pf-logo"><img src="logos/celtrino.png" style="height:33px" alt="Celtrino" loading="lazy" /></div>
+        <h2 class="pf-name">Celtrino</h2>
+        <p class="pf-desc">EDI managed services provider enabling secure supply chain communication and automation</p>
+        <div class="pf-foot"><span>Ireland</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://fastmedic.com.br" target="_blank" rel="noopener noreferrer" data-cat="healthcare" data-country="Brazil" data-year="2025" data-fill="blue">
+        <div class="pf-logo"><img src="logos/fastmedic.png" style="height:34px" alt="FastMedic" loading="lazy" /></div>
+        <h2 class="pf-name">FastMedic</h2>
+        <p class="pf-desc">Public healthcare management software improving efficiency, transparency, and service delivery</p>
+        <div class="pf-foot"><span>Brazil</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://opensoftware.it" target="_blank" rel="noopener noreferrer" data-cat="enterprise" data-country="Italy" data-year="2025" data-fill="amber">
+        <div class="pf-logo"><img src="logos/opensoftware.png" style="height:28px" alt="OpenSoftware" loading="lazy" /></div>
+        <h2 class="pf-name">OpenSoftware</h2>
+        <p class="pf-desc">Digital solutions for public administration, local governments, and law enforcement</p>
+        <div class="pf-foot"><span>Italy</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://quoruminformationsystems.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="Canada" data-year="2025" data-fill="blue">
+        <div class="pf-logo"><img src="logos/quorum.png" style="height:35px" alt="Quorum" loading="lazy" /></div>
+        <h2 class="pf-name">Quorum</h2>
+        <p class="pf-desc">Enterprise software solutions for automotive dealerships and dealership management</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://unionware.com" target="_blank" rel="noopener noreferrer" data-cat="union" data-country="Canada" data-year="2025" data-fill="violet">
+        <div class="pf-logo"><img src="logos/unionware.png" style="height:28px" alt="Unionware" loading="lazy" /></div>
+        <h2 class="pf-name">Unionware</h2>
+        <p class="pf-desc">Fully integrated union-management software designed specifically for labor unions</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://vhlsistemas.com.br" target="_blank" rel="noopener noreferrer" data-cat="notary" data-country="Brazil" data-year="2025" data-fill="blue">
+        <div class="pf-logo"><img src="logos/vhl.png" style="height:39px" alt="VHL Sistemas" loading="lazy" /></div>
+        <h2 class="pf-name">VHL Sistemas</h2>
+        <p class="pf-desc">Digital solutions for notary offices and legal document management.</p>
+        <div class="pf-foot"><span>Brazil</span><span>Acq. 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://viova.ai" target="_blank" rel="noopener noreferrer" data-cat="automotive" data-country="Canada" data-year="2025" data-fill="amber">
+        <div class="pf-logo"><img src="logos/viova.svg" style="height:29px" alt="Viova" loading="lazy" /></div>
+        <h2 class="pf-name">Viova</h2>
+        <p class="pf-desc">AI-native voice agent platform built for the modern automotive dealership</p>
+        <div class="pf-foot"><span>Canada</span><span>Founded 2025</span></div>
+      </a>
+      <a class="pf-card" href="https://digitaled.com" target="_blank" rel="noopener noreferrer" data-cat="education" data-country="Canada" data-year="2026" data-fill="red">
+        <div class="pf-logo"><img src="logos/digitaled.png" style="height:37px" alt="DigitalEd" loading="lazy" /></div>
+        <h2 class="pf-name">DigitalEd</h2>
+        <p class="pf-desc">Online learning and assessment platform powering scalable STEM education for higher institutions</p>
+        <div class="pf-foot"><span>Canada</span><span>Acq. 2026</span></div>
+      </a>
+      <a class="pf-card" href="https://www.countfire.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" data-country="UK" data-year="2026" data-fill="blue">
+        <div class="pf-logo"><img src="logos/countfire.png" style="height:24px" alt="Countfire" loading="lazy" /></div>
+        <h2 class="pf-name">Countfire</h2>
+        <p class="pf-desc">Cloud-based takeoff and estimation software for electrical, mechanical, security, lighting, and fire estimation</p>
+        <div class="pf-foot"><span>UK</span><span>Acq. 2026</span></div>
+      </a>
+      <a class="pf-card" href="https://www.square-9.com/" target="_blank" rel="noopener noreferrer" data-cat="document" data-country="USA" data-year="2026" data-fill="violet">
+        <div class="pf-logo"><img src="logos/square9.png" style="height:66px" alt="Square 9 Softworks" loading="lazy" /></div>
+        <h2 class="pf-name">Square 9 Softworks</h2>
+        <p class="pf-desc">Intelligent document processing and content management software</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2026</span></div>
+      </a>
+      <a class="pf-card" href="https://uniontrack.com/" target="_blank" rel="noopener noreferrer" data-cat="union" data-country="USA" data-year="2026" data-fill="blue">
+        <div class="pf-logo"><img src="logos/uniontrack.png" style="height:36px" alt="UnionTrack" loading="lazy" /></div>
+        <h2 class="pf-name">UnionTrack</h2>
+        <p class="pf-desc">Member management and engagement software for unions</p>
+        <div class="pf-foot"><span>USA</span><span>Acq. 2026</span></div>
+      </a>
+      <a class="pf-card" href="https://positive-solutions.co.uk/" target="_blank" rel="noopener noreferrer" data-cat="healthcare pharmacy" data-country="UK" data-year="2026" data-fill="red">
+        <div class="pf-logo"><img src="logos/positivesolutions.png" style="height:53px" alt="Positive Solutions" loading="lazy" /></div>
+        <h2 class="pf-name">Positive Solutions</h2>
+        <p class="pf-desc">Pharmacy management and point-of-sale software for community pharmacies</p>
+        <div class="pf-foot"><span>UK</span><span>Acq. 2026</span></div>
+      </a>
+      <a class="pf-card" href="https://www.chalco.tech/" target="_blank" rel="noopener noreferrer" data-cat="content" data-country="Italy" data-year="2026" data-fill="blue">
+        <div class="pf-logo"><img src="logos/chalco.svg" style="height:24px" alt="Chalco" loading="lazy" /></div>
+        <h2 class="pf-name">Chalco</h2>
+        <p class="pf-desc">Product content lifecycle platform for luxury and retail brands</p>
+        <div class="pf-foot"><span>Italy</span><span>Acq. 2026</span></div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="eyebrow">Start a conversation</p>
+      <h2 class="d d-xl">If you've built something worth keeping, let's talk.</h2>
+      <div class="closing-row">
+        <ul class="promises">
+          <li>Reply within 24 hours</li>
+          <li>NDA before any number</li>
+          <li>Direct line, no intermediaries</li>
         </ul>
-      </div>
-      <div class="foot-col">
-        <h4>For Sellers</h4>
-        <ul>
-          <li><a href="founders.html">For Founders</a></li>
-          <li><a href="brokers.html">For Advisors</a></li>
-          <li><a href="contact.html">Start a conversation</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>Connect</h4>
-        <ul>
-          <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
-          <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
-        </ul>
+        <a href="contact.html" class="btn btn-ink">Start a conversation <span class="arr" aria-hidden="true"></span></a>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 TAG Software Group · A Valsoft Corporation Group</span>
-      <span>Privacy · Terms</span>
-    </div>
-  </div>
-</footer>
+  </section>
+</main>
 
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <span class="wordmark">TAG Software Group</span>
+          <p class="foot-blurb">The operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener" style="text-decoration:underline">Valsoft Corporation</a>.</p>
+        </div>
+        <div><h2>Group</h2><ul><li><a href="index.html#approach">Approach</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="platform.html">Platform</a></li><li><a href="team.html">Team</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h2>For sellers</h2><ul><li><a href="founders.html">For founders</a></li><li><a href="brokers.html">For advisors</a></li><li><a href="contact.html">Start a conversation</a></li></ul></div>
+        <div><h2>Connect</h2><ul><li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li><li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>&copy; 2026 TAG Software Group &middot; A Valsoft Corporation group</span><span>Privacy &middot; Terms</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="tag.js"></script>
 <script>
-// Mobile hamburger
-const hbg = document.getElementById('hbg');
-const mobNav = document.getElementById('mob-nav');
-hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
-  mobNav.classList.toggle('open');
-});
-mobNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    hbg.classList.remove('open');
-    mobNav.classList.remove('open');
-  });
-});
-
 // Portfolio filters — faceted (each dropdown reflects the other two active filters)
 const FILTERS = [
   { id: 'filter-sector',  key: 'cat',     sort: 'count' },
@@ -562,13 +399,15 @@ const FILTERS = [
   { id: 'filter-year',    key: 'year',    sort: 'desc'  },
 ];
 const allCards = Array.from(document.querySelectorAll('.pf-card'));
+// A card can list several space-separated values (e.g. data-cat="healthcare pharmacy")
+const cardVals = (card, key) => (card.dataset[key] || '').split(' ').filter(Boolean);
 let updating = false;
 
 function applyFilters() {
   const vals = {};
   FILTERS.forEach(f => { vals[f.key] = document.getElementById(f.id).value; });
   allCards.forEach(card => {
-    const match = FILTERS.every(f => vals[f.key] === 'all' || card.dataset[f.key] === vals[f.key]);
+    const match = FILTERS.every(f => vals[f.key] === 'all' || cardVals(card, f.key).includes(vals[f.key]));
     card.style.display = match ? '' : 'none';
   });
   if (!updating) updateDropdowns();
@@ -587,9 +426,9 @@ function updateDropdowns() {
       const eligible = FILTERS.every(f => {
         if (f.id === id) return true;
         const v = document.getElementById(f.id).value;
-        return v === 'all' || card.dataset[f.key] === v;
+        return v === 'all' || cardVals(card, f.key).includes(v);
       });
-      if (eligible && card.dataset[key]) counts[card.dataset[key]] = (counts[card.dataset[key]] || 0) + 1;
+      if (eligible) cardVals(card, key).forEach(v => { counts[v] = (counts[v] || 0) + 1; });
     });
 
     // If current selection no longer has matches, reset to all
@@ -622,7 +461,8 @@ sortBtn.addEventListener('click', () => {
   sortNewest = !sortNewest;
   const grid = document.getElementById('pf-grid');
   Array.from(grid.querySelectorAll('.pf-card')).reverse().forEach(c => grid.appendChild(c));
-  sortBtn.textContent = sortNewest ? 'Newest first ↑' : 'Oldest first ↓';
+  sortBtn.textContent = sortNewest ? 'Newest first' : 'Oldest first';
+  sortBtn.setAttribute('aria-pressed', String(sortNewest));
 });
 </script>
 </body>

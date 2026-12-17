@@ -4,283 +4,202 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="TAG Software Group platform — M&A, AI, payments, talent, and portfolio intelligence. Shared functions every portfolio company can access on day one." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/platform" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/platform" />
+<meta property="og:title" content="Platform — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group platform — M&A, AI, payments, talent, and portfolio intelligence. Shared functions every portfolio company can access on day one." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Platform — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group platform — M&A, AI, payments, talent, and portfolio intelligence. Shared functions every portfolio company can access on day one." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>Platform — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<style>
-.globe-panel-inner p a {
-  color: var(--navy);
-  text-decoration: underline;
-  text-decoration-color: var(--line);
-  text-underline-offset: 3px;
-  transition: text-decoration-color 0.15s;
-}
-.globe-panel-inner p a:hover {
-  text-decoration-color: var(--navy);
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tag.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- NAV -->
-<nav class="nav" id="nav">
-  <div class="nav-inner">
-    <div class="brand">
-      <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
-      <a class="brand-meta" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener noreferrer">A Valsoft Group</a>
-    </div>
-    <div class="nav-links">
-      <a href="index.html">Approach</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="platform.html" class="nav-active">Platform</a>
-      <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
-          <a href="founders.html">For Founders</a>
-          <a href="brokers.html">For Advisors</a>
-        </div>
-      </div>
-      <a href="team.html">Team</a>
-      <a href="news.html">News</a>
-      <a href="careers.html">Careers</a>
-    </div>
-    <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
-      <span></span><span></span><span></span>
+<!-- RAIL: the logo opens the menu -->
+<header class="rail" data-rail>
+  <button class="rail-btn" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
+  </button>
+  <span class="rail-cue" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span><span class="rail-cue-t">Menu</span></span>
+  <a class="rail-label" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">A Valsoft company</a>
+</header>
+
+<!-- MENU: the loud moment -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="rail" data-rail-close>
+    <button class="rail-btn" type="button" data-menu-close aria-label="Close menu">
+      <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
     </button>
+    <span class="rail-cue" aria-hidden="true"><span class="bars x"><i></i><i></i></span><span class="rail-cue-t">Close</span></span>
+    <span></span>
   </div>
-  <div class="mob-nav" id="mob-nav">
-    <a href="index.html">Approach</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="platform.html">Platform</a>
-    <a href="founders.html">For Founders</a>
-    <a href="brokers.html">For Advisors</a>
-    <a href="team.html">Team</a>
-    <a href="news.html">News</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Start a conversation</a>
-  </div>
-</nav>
-
-<!-- PLATFORM INTRO -->
-<!-- <section class="platform" id="platform">
-  <div class="wrap">
-    <div class="plat-head">
+  <div class="menu-glow" aria-hidden="true"></div>
+  <div class="menu-body">
+    <button class="menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Primary">
+      <ul class="menu-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="founders.html">For founders</a></li>
+        <li><a href="brokers.html">For advisors</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Sell to TAG</a></li>
+      </ul>
+    </nav>
+    <div class="menu-side">
       <div>
-        <div class="eyebrow" style="margin-bottom:24px">§03 — Day-after-close</div>
-        <h2 class="t-h2">What changes <em>(and what doesn't)</em> after we close.</h2>
-      </div>
-      <div>
-        <p class="t-lead">
-          We don't run a playbook. We run a <em>platform</em> — shared functions every portfolio company can access on day one, opt out of on day two, and benchmark against the rest of the network forever.
-        </p>
-      </div>
-    </div>
-  </div>
-</section> -->
-
-<!-- GLOBE -->
-<section class="globe-sec" id="globe">
-  <div class="globe-layout">
-
-    <!-- Sticky globe -->
-    <div class="globe-sticky-col">
-      <div class="globe-stage">
-        <canvas id="globe-cv"></canvas>
-      </div>
-    </div>
-
-    <!-- scroll panels -->
-    <div class="globe-panels-col">
-
-      <!-- 01 Our Portfolio -->
-      <div class="globe-panel" data-layer="0">
-        <div class="globe-panel-inner">
-          <div class="globe-layer-badge" style="margin-bottom:20px">
-            <span class="globe-layer-swatch" style="background:#152D51"></span>
-            <span class="eyebrow">Our portfolio</span>
-          </div>
-          <h3>28+ companies,<br><em>one platform.</em></h3>
-          <p>Each operates independently, headquartered across five continents, with the full TAG platform available from day one.</p>
-        </div>
-      </div>
-
-      <!-- 02 Operators -->
-      <div class="globe-panel" data-layer="1">
-        <div class="globe-panel-inner">
-          <div class="globe-layer-badge" style="margin-bottom:20px">
-            <span class="globe-layer-swatch" style="background:#C75A2C"></span>
-            <span class="eyebrow">Our people</span>
-          </div>
-          <h3>Operators placed<br><em>around the world.</em></h3>
-          <p>TAG's investment and operating professionals are based across North America, Europe, and Asia-Pacific. Close to the founders and businesses we partner with.</p>
-        </div>
-      </div>
-
-      <!-- 03 Customers -->
-      <div class="globe-panel" data-layer="2">
-        <div class="globe-panel-inner">
-          <div class="globe-layer-badge" style="margin-bottom:20px">
-            <span class="globe-layer-swatch" style="background:#d4c9b1"></span>
-            <span class="eyebrow">Our reach</span>
-          </div>
-          <h3>Customers in<br><em>30+ countries.</em></h3>
-          <p>Mission-critical software serving tens of thousands of businesses globally, from automotive OEMs in Germany to aviation operators in Southeast Asia.</p>
-        </div>
-      </div>
-
-      <!-- 04 M&A as a Service -->
-      <div class="globe-panel" data-layer="3">
-        <div class="globe-panel-inner">
-          <div class="plat-num">01.</div>
-          <h3>Scale through <em>acquisition.</em></h3>
-          <p>We provide capital and know how to scale your business through acquisition. Whether its acquiring distribution in new countries or expanding your product portfolio, we have the expertise to make it happen.</p>
-          <div class="plat-meta" style="margin-top:24px">
-            <!-- <span>Deal team <strong>in-house</strong></span>
-            <span>Bolt-ons <strong>&lt;90 days</strong></span> -->
-          </div>
-        </div>
-      </div>
-
-      <!-- 05 AI Playbooks -->
-      <div class="globe-panel" data-layer="4">
-        <div class="globe-panel-inner">
-          <div class="plat-num">02.</div>
-          <h3>AI <em>playbooks.</em></h3>
-          <p>We improve your productivity and ability to scale by implementing AI intelligently for your team, and your product. Vertical models trained on our network's own data. For companies ready to go further, we help incubate AI-native businesses purpose-built for your vertical, like <a href="https://viova.ai" target="_blank" rel="noopener">Viova</a>, our AI-native voice agent platform built for automotive dealerships.</p>
-          <div class="plat-meta" style="margin-top:24px">
-            <!-- <span>Tools <strong>ValPay · Viova</strong></span>
-            <span>Network <strong>28+ cos</strong></span> -->
-          </div>
-        </div>
-      </div>
-
-      <!-- 06 Talent & Recruitment -->
-      <div class="globe-panel" data-layer="5">
-        <div class="globe-panel-inner">
-          <div class="plat-num">03.</div>
-          <h3>Talent development<br>&amp; <em>recruitment.</em></h3>
-          <p>We develop your people. Support and expand roles, and recruit the talent needed to fill gaps when we find them. Plus access to a deep operator bench across the portfolio, dedicated leadership development programmes, and in-person events that bring the network together.</p>
-          <div class="plat-meta" style="margin-top:24px">
-            <!-- <span>Approach <strong>develop &amp; retain</strong></span>
-            <span>HR team <strong>dedicated</strong></span> -->
-          </div>
-        </div>
-      </div>
-
-      <!-- 07 Embedded Payments -->
-      <div class="globe-panel" data-layer="6">
-        <div class="globe-panel-inner">
-          <div class="plat-num">04.</div>
-          <h3>Embedded <em>payments.</em></h3>
-          <p><a href="https://www.valpay.com/" target="_blank">ValPay</a> runs payments infrastructure inside portfolio companies, adding a new revenue line and providing customers with a seamless checkout experience. All in house.</p>
-          <div class="plat-meta" style="margin-top:24px">
-            <!-- <span>Product <strong>ValPay</strong></span>
-            <span>Revenue <strong>new line</strong></span> -->
-          </div>
-        </div>
-      </div>
-
-      <!-- 08 Portfolio Intelligence -->
-      <div class="globe-panel" data-layer="7">
-        <div class="globe-panel-inner">
-          <div class="plat-num">05.</div>
-          <h3>Portfolio <em>intelligence.</em></h3>
-          <p>See <em>clearly</em>. Shared benchmarking platform. Pricing trends, product performance, churn drivers, insights that would take a standalone business years to accumulate.</p>
-          <div class="plat-meta" style="margin-top:24px">
-            <!-- <span>Benchmarks <strong>live</strong></span>
-            <span>Network <strong>portfolio-wide</strong></span> -->
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="wrap cta-inner">
-    <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
-    <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
-    <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
-      <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
-    </div>
-    <div class="cta-meta">
-      <span>Reply within <strong>24 hours</strong></span>
-      <span>NDA before <strong>any number</strong></span>
-      <span>Direct line — <strong>no intermediaries</strong></span>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img src="tag-logo.png" alt="TAG Software Group" />
-        <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Group</h4>
+        <h2>Also</h2>
         <ul>
-          <li><a href="index.html">Approach</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="platform.html">Platform</a></li>
-          <li><a href="team.html">Team</a></li>
           <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
         </ul>
-      </div>
-      <div class="foot-col">
-        <h4>For Sellers</h4>
-        <ul>
-          <li><a href="founders.html">For Founders</a></li>
-          <li><a href="brokers.html">For Advisors</a></li>
-          <li><a href="contact.html">Start a conversation</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>Connect</h4>
+        <h2>Connect</h2>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
+          <li><a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a></li>
         </ul>
       </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 TAG Software Group · A Valsoft Corporation Group</span>
-      <span>Privacy · Terms</span>
+      <p style="margin:0;font-size:13px">Reply within 24 hours. NDA before any number. No intermediaries.</p>
     </div>
   </div>
-</footer>
+</div>
 
-<!-- d3 + topojson via unpkg (IIFE builds — exposes d3 and topojson globals) -->
+<div class="page">
+  <div class="top">
+    <a class="wordmark" href="index.html">TAG Software Group</a>
+    <a class="btn btn-ink btn-sm top-cta" href="contact.html">Start a conversation</a>
+  </div>
+
+<main id="main">
+  <h1 class="visually-hidden">Platform</h1>
+
+  <!-- GLOBE + PLATFORM: the globe stays put; the services arrive as coloured glass blocks over it -->
+  <section class="globe-sec" id="globe">
+    <div class="globe-layout">
+      <div class="globe-sticky-col">
+        <div class="wrap"><div class="globe-stage"><div class="globe-glass" aria-hidden="true"></div><canvas id="globe-cv" aria-hidden="true"></canvas></div></div>
+      </div>
+      <div class="globe-panels-col">
+        <div class="wrap globe-text">
+        <div class="globe-panel" data-layer="0">
+          <p class="eyebrow"><span class="swatch" style="background:var(--tag-blue)"></span>Our portfolio</p>
+          <h2 class="d d-l">32+ companies, one platform.</h2>
+          <p>Each operates independently, headquartered across five continents, with the full TAG platform available from day one.</p>
+        </div>
+        <div class="globe-panel" data-layer="1">
+          <p class="eyebrow"><span class="swatch" style="background:var(--tag-amber)"></span>Our people</p>
+          <h2 class="d d-l">Operators placed around the world.</h2>
+          <p>TAG's investment and operating professionals are based across North America, Europe and Asia-Pacific, close to the founders and businesses we partner with.</p>
+        </div>
+        <div class="globe-panel" data-layer="2">
+          <p class="eyebrow"><span class="swatch" style="background:var(--tag-violet)"></span>Our reach</p>
+          <h2 class="d d-l">Customers in 30+ countries.</h2>
+          <p>Mission-critical software serving tens of thousands of businesses, from automotive OEMs in Germany to aviation operators in Southeast Asia.</p>
+        </div>
+        </div>
+        <div class="svc-stack" aria-label="The platform">
+        <article class="globe-panel svc svc-blue" data-layer="3" style="--i:0">
+          <div class="svc-head"><span class="svc-n">01</span><h3 class="d svc-t">Scale through acquisition.</h3></div>
+          <div class="svc-body"><p>We provide the capital and the know-how to grow your business through acquisition. Whether that's buying distribution in a new country or adding to your product range, our in-house deal team makes it happen.</p></div>
+        </article>
+        <article class="globe-panel svc svc-violet" data-layer="4" style="--i:1">
+          <div class="svc-head"><span class="svc-n">02</span><h3 class="d svc-t">AI playbooks.</h3></div>
+          <div class="svc-body"><p>We improve productivity and help you scale by putting AI to work for your team and your product, with vertical models trained on our network's own data. For companies ready to go further, we incubate AI-native businesses built for their vertical, like <a href="https://viova.ai" target="_blank" rel="noopener">Viova</a>, our voice agent platform for automotive dealerships.</p></div>
+        </article>
+        <article class="globe-panel svc svc-amber" data-layer="5" style="--i:2">
+          <div class="svc-head"><span class="svc-n">03</span><h3 class="d svc-t">Talent development and recruitment.</h3></div>
+          <div class="svc-body"><p>We develop your people, support and expand roles, and recruit for the gaps when we find them. You also get a deep operator bench across the portfolio, leadership programmes and in-person events that bring the network together.</p></div>
+        </article>
+        <article class="globe-panel svc svc-red" data-layer="6" style="--i:3">
+          <div class="svc-head"><span class="svc-n">04</span><h3 class="d svc-t">Embedded payments.</h3></div>
+          <div class="svc-body"><p><a href="https://www.valpay.com/" target="_blank" rel="noopener">ValPay</a> runs payments infrastructure inside portfolio companies. It adds a new revenue line and gives customers a smoother checkout, all in house.</p></div>
+        </article>
+        <article class="globe-panel svc svc-ink" data-layer="7" style="--i:4">
+          <div class="svc-head"><span class="svc-n">05</span><h3 class="d svc-t">Portfolio intelligence.</h3></div>
+          <div class="svc-body"><p>A shared benchmarking platform: pricing trends, product performance, churn drivers. Insights that would take a standalone business years to build up.</p></div>
+        </article>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="globe-pause" id="globe-pause" aria-label="Pause globe animation" aria-pressed="false">&#10074;&#10074;</button>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="eyebrow">Start a conversation</p>
+      <h2 class="d d-xl">If you've built something worth keeping, let's talk.</h2>
+      <div class="closing-row">
+        <ul class="promises">
+          <li>Reply within 24 hours</li>
+          <li>NDA before any number</li>
+          <li>Direct line, no intermediaries</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ink">Start a conversation <span class="arr" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <span class="wordmark">TAG Software Group</span>
+          <p class="foot-blurb">The operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener" style="text-decoration:underline">Valsoft Corporation</a>.</p>
+        </div>
+        <div><h2>Group</h2><ul><li><a href="index.html#approach">Approach</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="platform.html">Platform</a></li><li><a href="team.html">Team</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h2>For sellers</h2><ul><li><a href="founders.html">For founders</a></li><li><a href="brokers.html">For advisors</a></li><li><a href="contact.html">Start a conversation</a></li></ul></div>
+        <div><h2>Connect</h2><ul><li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li><li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>&copy; 2026 TAG Software Group &middot; A Valsoft Corporation group</span><span>Privacy &middot; Terms</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="tag.js"></script>
 <script src="https://unpkg.com/d3@7/dist/d3.min.js"></script>
 <script src="https://unpkg.com/topojson-client@3/dist/topojson-client.min.js"></script>
-
 <script>
-// ── Nav ──────────────────────────────────────────────────────
-const hbg = document.getElementById('hbg');
-const mobNav = document.getElementById('mob-nav');
-hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
-  mobNav.classList.toggle('open');
-});
-mobNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    hbg.classList.remove('open');
-    mobNav.classList.remove('open');
-  });
-});
-
 // ── Globe ─────────────────────────────────────────────────────
 // Format: [latitude, longitude]
 
@@ -305,7 +224,7 @@ function expandDots(anchors, n, jitter, landFeature) {
 }
 
 const DATA = {
-  // 28 portfolio company HQ locations.
+  // 32 portfolio company HQ locations.
   // Index 0 is the TAG hub used as source for M&A arc rendering.
   // Duplicate cities are jittered ±0.15–0.25° so dots don't stack.
   companies: [
@@ -337,6 +256,10 @@ const DATA = {
     [45.65, -73.75],  // 25  Viova — Montréal (jittered)
     [43.5,  -80.5 ],  // 26  DigitalEd — Waterloo, ON
     [51.35,  0.05 ],  // 27  OASES (Commsoft) — London (jittered)
+    [41.3,  -72.9 ],  // 28  Square 9 Softworks — New Haven, CT
+    [39.08, -77.15],  // 29  UnionTrack — Rockville, MD
+    [53.6,  -2.6  ],  // 30  Positive Solutions — Adlington, Lancashire
+    [45.45,  9.0  ],  // 31  Chalco — Milan (jittered)
   ],
 
   // Operator/team distribution — dense Montréal cluster + global spread
@@ -432,32 +355,33 @@ const MA_ARCS = [
   [19,20],[20,21],[15,22],
   [1,6],[4,6],[2,15],
   [23,24],[24,25],[25,26],
+  [0,28],[0,29],[0,30],[0,31],
 ];
 
-// PAY_NODES: companies (0-27) + customer city anchors (28+)
-// Indices 0-27 match DATA.companies exactly.
+// PAY_NODES: companies (0-31) + customer city anchors (32+)
+// Indices 0-31 match DATA.companies exactly.
 const PAY_NODES = [
   ...DATA.companies,
-  [40.7,  -74.0 ],  // 28 New York, NY
-  [34.0,  -118.2],  // 29 Los Angeles, CA
-  [41.9,  -87.6 ],  // 30 Chicago, IL
-  [33.4,  -112.1],  // 31 Phoenix, AZ
-  [43.7,  -79.4 ],  // 32 Toronto, ON
-  [49.3,  -123.1],  // 33 Vancouver, BC
-  [48.9,    2.3 ],  // 34 Paris, FR
-  [52.5,   13.4 ],  // 35 Berlin, DE
-  [48.2,   16.4 ],  // 36 Vienna, AT
-  [59.9,   10.7 ],  // 37 Oslo, NO
-  [-33.9,  151.2],  // 38 Sydney, AU
-  [-37.8,  145.0],  // 39 Melbourne, AU
-  [35.7,   139.7],  // 40 Tokyo, JP
-  [1.35,   103.8],  // 41 Singapore
-  [-23.5,  -46.6],  // 42 São Paulo, BR
-  [19.4,   -99.1],  // 43 Mexico City, MX
-  [6.5,      3.4],  // 44 Lagos, NG
-  [30.0,    31.2],  // 45 Cairo, EG
-  [28.6,    77.2],  // 46 Delhi, IN
-  [31.2,   121.5],  // 47 Shanghai, CN
+  [40.7,  -74.0 ],  // 32 New York, NY
+  [34.0,  -118.2],  // 33 Los Angeles, CA
+  [41.9,  -87.6 ],  // 34 Chicago, IL
+  [33.4,  -112.1],  // 35 Phoenix, AZ
+  [43.7,  -79.4 ],  // 36 Toronto, ON
+  [49.3,  -123.1],  // 37 Vancouver, BC
+  [48.9,    2.3 ],  // 38 Paris, FR
+  [52.5,   13.4 ],  // 39 Berlin, DE
+  [48.2,   16.4 ],  // 40 Vienna, AT
+  [59.9,   10.7 ],  // 41 Oslo, NO
+  [-33.9,  151.2],  // 42 Sydney, AU
+  [-37.8,  145.0],  // 43 Melbourne, AU
+  [35.7,   139.7],  // 44 Tokyo, JP
+  [1.35,   103.8],  // 45 Singapore
+  [-23.5,  -46.6],  // 46 São Paulo, BR
+  [19.4,   -99.1],  // 47 Mexico City, MX
+  [6.5,      3.4],  // 48 Lagos, NG
+  [30.0,    31.2],  // 49 Cairo, EG
+  [28.6,    77.2],  // 50 Delhi, IN
+  [31.2,   121.5],  // 51 Shanghai, CN
 ];
 
 const PAY_ARCS = [
@@ -468,31 +392,33 @@ const PAY_ARCS = [
   [6,9],[19,22],[23,1],
   [26,20],[18,15],
   // Customer cities → companies (payments flowing inward)
-  [28,  4], // New York → ScholarChip
-  [28, 12], // New York → ICL Systems
-  [29,  1], // Los Angeles → SARS Software
-  [30,  5], // Chicago → AIM Computer
-  [31,  2], // Phoenix → S&W Technologies
-  [32, 26], // Toronto → DigitalEd
-  [32,  9], // Toronto → WorkDynamics
-  [33,  6], // Vancouver → Enrich
-  [34,  8], // Paris → MPS Monitor
-  [34, 14], // Paris → Zafire
-  [35,  7], // Berlin → INPLAN
-  [35, 10], // Berlin → Filaks Plus
-  [36, 21], // Vienna → OpenSoftware
-  [37, 15], // Oslo → Optima Energy
-  [38, 11], // Sydney → Forms Express
-  [39, 11], // Melbourne → Forms Express
-  [40, 21], // Tokyo → OpenSoftware
-  [41, 21], // Singapore → OpenSoftware
-  [42, 20], // São Paulo → FastMedic
-  [42, 24], // São Paulo → VHL Sistemas
-  [43,  2], // Mexico City → S&W Technologies
-  [44, 14], // Lagos → Zafire
-  [45,  7], // Cairo → INPLAN
-  [46,  8], // Delhi → MPS Monitor
-  [47, 21], // Shanghai → OpenSoftware
+  [32,  4], // New York → ScholarChip
+  [32, 12], // New York → ICL Systems
+  [32, 28], // New York → Square 9 Softworks
+  [33,  1], // Los Angeles → SARS Software
+  [34,  5], // Chicago → AIM Computer
+  [35,  2], // Phoenix → S&W Technologies
+  [36, 26], // Toronto → DigitalEd
+  [36,  9], // Toronto → WorkDynamics
+  [37,  6], // Vancouver → Enrich
+  [38,  8], // Paris → MPS Monitor
+  [38, 14], // Paris → Zafire
+  [38, 31], // Paris → Chalco
+  [39,  7], // Berlin → INPLAN
+  [39, 10], // Berlin → Filaks Plus
+  [40, 21], // Vienna → OpenSoftware
+  [41, 15], // Oslo → Optima Energy
+  [42, 11], // Sydney → Forms Express
+  [43, 11], // Melbourne → Forms Express
+  [44, 21], // Tokyo → OpenSoftware
+  [45, 21], // Singapore → OpenSoftware
+  [46, 20], // São Paulo → FastMedic
+  [46, 24], // São Paulo → VHL Sistemas
+  [47,  2], // Mexico City → S&W Technologies
+  [48, 14], // Lagos → Zafire
+  [49,  7], // Cairo → INPLAN
+  [50,  8], // Delhi → MPS Monitor
+  [51, 21], // Shanghai → OpenSoftware
 ];
 
 (async function initGlobe() {
@@ -526,7 +452,8 @@ const PAY_ARCS = [
   let lastTime = null;
   let worldGeo = null;
   let landFeature = null;
-  const ROTATE_SPEED = 5;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ROTATE_SPEED = reducedMotion ? 0 : 5;
 
   const graticuleGeo = d3.geoGraticule().step([20, 20])();
   const sphere = { type: 'Sphere' };
@@ -543,12 +470,13 @@ const PAY_ARCS = [
   }
 
   // ── Helpers ───────────────────────────────────────────────
+  // On Portfolio Intelligence (t → 1) every dot eases to white
   function darkColor(hex, t) {
     if (t < 0.01) return hex;
     const r = parseInt(hex.slice(1,3), 16);
     const g = parseInt(hex.slice(3,5), 16);
     const b = parseInt(hex.slice(5,7), 16);
-    return `rgb(${Math.round(r*(1-t)+24*t)},${Math.round(g*(1-t)+24*t)},${Math.round(b*(1-t)+24*t)})`;
+    return `rgb(${Math.round(r*(1-t)+255*t)},${Math.round(g*(1-t)+255*t)},${Math.round(b*(1-t)+255*t)})`;
   }
 
   function drawDots(dots, proj, color, r, opacity, vc) {
@@ -663,7 +591,7 @@ const PAY_ARCS = [
       if (scale < 0.005) return;
       const eased = scale < 0.5 ? 2*scale*scale : 1 - Math.pow(-2*scale+2,2)/2;
       ctx.globalAlpha = opacity * Math.min(1, eased * 3);
-      ctx.fillStyle = '#d4c9b1';
+      ctx.fillStyle = '#5222FF';
       ctx.beginPath();
       ctx.arc(p[0], p[1], 4.5 * Math.min(1, eased * 2.5), 0, Math.PI * 2);
       ctx.fill();
@@ -695,7 +623,7 @@ const PAY_ARCS = [
   };
 
   const PAY_CFG = {
-    color:      '#675939',
+    color:      '#E4E8EF',  // white with a drop of blue, a little grey
     speed:      0.00028,  // comet travel speed
     tailLength: 0.22,     // fraction of arc length
     headRadius: 2.8,      // px
@@ -705,7 +633,7 @@ const PAY_ARCS = [
     sweepSpeed:    0.55,   // radians per second
     sweepFraction: 0.065,  // sweep radius as fraction of globe diameter
     trailAngle:    1.1,    // radians of fading trail behind leading edge
-    sweepColor:    '#C75A2C',
+    sweepColor:    '#FFA213',
     poolPerCompany:     4,   // pre-placed candidate dots per company
     activeRadarCount:   5,   // how many companies show radar at once
     radarShiftInterval: 3,   // seconds between each single-company swap
@@ -758,7 +686,7 @@ const PAY_ARCS = [
       const swellR = 4 * (1 + maSwellOps[ci] * MA_CFG.swellPeak);
       ctx.save();
       ctx.globalAlpha = opacity;
-      ctx.fillStyle = darkColor('#152D51', blackOp);
+      ctx.fillStyle = darkColor('#4187FF', blackOp);
       ctx.beginPath();
       ctx.arc(px[0], px[1], swellR, 0, Math.PI * 2);
       ctx.fill();
@@ -863,20 +791,21 @@ const PAY_ARCS = [
       ctx.save();
       ctx.globalAlpha = globeOp;
       ctx.beginPath(); gpath(sphere);
-      ctx.fillStyle = '#EDEAE0'; ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.10)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(17,17,17,0.85)'; ctx.lineWidth = 1; ctx.stroke();
       ctx.restore();
     }
 
     // Graticule
     ctx.beginPath(); gpath(graticuleGeo);
-    ctx.strokeStyle = `rgba(21,45,81,${(0.08 * globeOp).toFixed(3)})`;
+    ctx.strokeStyle = `rgba(17,17,17,${(0.10 * globeOp).toFixed(3)})`;
     ctx.lineWidth = 0.5; ctx.stroke();
 
     // Countries
     if (worldGeo) {
       ctx.beginPath(); gpath(worldGeo);
-      ctx.fillStyle = `rgba(21,45,81,${(0.04 * globeOp).toFixed(3)})`; ctx.fill();
-      ctx.strokeStyle = `rgba(21,45,81,${(0.22 * globeOp).toFixed(3)})`;
+      ctx.fillStyle = `rgba(255,255,255,${(0.22 * globeOp).toFixed(3)})`; ctx.fill();
+      ctx.strokeStyle = `rgba(17,17,17,${(0.38 * globeOp).toFixed(3)})`;
       ctx.lineWidth = 0.65; ctx.stroke();
     }
 
@@ -891,7 +820,7 @@ const PAY_ARCS = [
       const custBackOp = bbo * cumOps[2] * gf * customerFade;
       if (custBackOp > 0.005) {
         ctx.globalAlpha = custBackOp;
-        ctx.fillStyle = darkColor('#d4c9b1', bk);
+        ctx.fillStyle = darkColor('#5222FF', bk);
         DATA.customers.forEach(d => {
           if (d3.geoDistance([d[1], d[0]], vc) < Math.PI / 2) return;
           const p = projAll([d[1], d[0]]); if (!p) return;
@@ -901,7 +830,7 @@ const PAY_ARCS = [
       const compBackOp = bbo * cumOps[0] * gf;
       if (compBackOp > 0.005) {
         ctx.globalAlpha = compBackOp;
-        ctx.fillStyle = darkColor('#152D51', bk);
+        ctx.fillStyle = darkColor('#4187FF', bk);
         DATA.companies.forEach(d => {
           if (d3.geoDistance([d[1], d[0]], vc) < Math.PI / 2) return;
           const p = projAll([d[1], d[0]]); if (!p) return;
@@ -911,7 +840,7 @@ const PAY_ARCS = [
       const peopleBackOp = bbo * cumOps[1] * gf;
       if (peopleBackOp > 0.005) {
         ctx.globalAlpha = peopleBackOp;
-        ctx.fillStyle = darkColor('#C75A2C', bk);
+        ctx.fillStyle = darkColor('#FFA213', bk);
         DATA.people.forEach(d => {
           if (d3.geoDistance([d[1], d[0]], vc) < Math.PI / 2) return;
           const p = projAll([d[1], d[0]]); if (!p) return;
@@ -923,9 +852,9 @@ const PAY_ARCS = [
 
     // Base dot layers — accumulate panels 0→1→2, persist for panels 3–7
     // Colors lerp toward near-black on panel 7 (Portfolio Intelligence)
-    drawDots(DATA.customers, proj, darkColor('#d4c9b1', bk), 3,   cumOps[2] * gf * customerFade, vc);
-    drawDots(DATA.companies, proj, darkColor('#152D51', bk), 4,   cumOps[0] * gf, vc);
-    drawDots(DATA.people,    proj, darkColor('#C75A2C', bk), 3.5, cumOps[1] * gf, vc);
+    drawDots(DATA.customers, proj, darkColor('#5222FF', bk), 3,   cumOps[2] * gf * customerFade, vc);
+    drawDots(DATA.companies, proj, darkColor('#4187FF', bk), 4,   cumOps[0] * gf, vc);
+    drawDots(DATA.people,    proj, darkColor('#FFA213', bk), 3.5, cumOps[1] * gf, vc);
 
     // Feature overlays (panels 3–7)
     if (curPanel >= 3 && curOp > 0.01 && gf > 0.01) {
@@ -1111,13 +1040,37 @@ const PAY_ARCS = [
   }
 
   // ── Intersection observer (pause off-screen) ──────────────
+  let isIntersecting = false;
+  let userPaused = false;
+
+  function stopGlobeAnim() {
+    if (animFrame) { cancelAnimationFrame(animFrame); animFrame = null; }
+  }
+  function startGlobeAnim() {
+    if (!animFrame) { lastTime = null; animFrame = requestAnimationFrame(animate); }
+  }
+
+  const globePauseBtn = document.getElementById('globe-pause');
+
   new IntersectionObserver(entries => {
-    if (entries[0].isIntersecting) {
-      if (!animFrame) { lastTime = null; animFrame = requestAnimationFrame(animate); }
-    } else {
-      if (animFrame) { cancelAnimationFrame(animFrame); animFrame = null; }
-    }
+    isIntersecting = entries[0].isIntersecting;
+    if (isIntersecting && !userPaused) startGlobeAnim();
+    else stopGlobeAnim();
+    if (globePauseBtn) globePauseBtn.classList.toggle('visible', isIntersecting);
   }, { threshold: 0.05 }).observe(canvas);
+
+  // Explicit pause control — mouse/touch users have no hover-equivalent,
+  // and the animation otherwise runs indefinitely with no way to stop it.
+  if (globePauseBtn) {
+    globePauseBtn.addEventListener('click', () => {
+      userPaused = !userPaused;
+      globePauseBtn.setAttribute('aria-pressed', String(userPaused));
+      globePauseBtn.setAttribute('aria-label', userPaused ? 'Resume globe animation' : 'Pause globe animation');
+      globePauseBtn.textContent = userPaused ? '\u25B6' : '\u275A\u275A';
+      if (userPaused) stopGlobeAnim();
+      else if (isIntersecting) startGlobeAnim();
+    });
+  }
 
   // Mobile: static, all layers shown immediately
   if (window.innerWidth <= 1080) {

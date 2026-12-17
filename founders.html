@@ -4,422 +4,265 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="TAG Software Group — for founders and advisors. A quiet sale, a louder second act. Investment criteria, deal terms, and the four-step process." />
+
+<link rel="canonical" href="https://www.tagsoftwaregroup.com/founders" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TAG Software Group" />
+<meta property="og:url" content="https://www.tagsoftwaregroup.com/founders" />
+<meta property="og:title" content="For Founders — TAG Software Group" />
+<meta property="og:description" content="TAG Software Group — for founders and advisors. A quiet sale, a louder second act. Investment criteria, deal terms, and the four-step process." />
+<meta property="og:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="For Founders — TAG Software Group" />
+<meta name="twitter:description" content="TAG Software Group — for founders and advisors. A quiet sale, a louder second act. Investment criteria, deal terms, and the four-step process." />
+<meta name="twitter:image" content="https://www.tagsoftwaregroup.com/tag-logo.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "TAG Software Group",
+  "url": "https://www.tagsoftwaregroup.com/",
+  "logo": "https://www.tagsoftwaregroup.com/tag-logo.png",
+  "sameAs": ["https://www.linkedin.com/company/tag-software-group"],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Valsoft Corporation",
+    "url": "https://valsoftcorporation.com"
+  }
+}
+</script>
 <title>For Founders — TAG Software Group</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" href="tag-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<style>
-/* ---- Scroll-driven process rail ---- */
-.proc-outer {
-  position: relative;
-  height: 100vh;
-  background: var(--paper);
-}
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tag.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-/* Suppress the static ::before fill — we drive it with JS */
-.proc-outer .proc-line::before { display: none; }
-
-.proc-sticky {
-  position: sticky;
-  top: 68px; /* nav height */
-  padding: 96px 0;
-  /* prevent content overflowing the viewport height */
-  max-height: calc(100vh - 68px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  overflow: hidden;
-}
-
-/* The JS-driven fill bar */
-.proc-line-fill {
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 1px;
-  background: var(--accent);
-  width: 0%;
-}
-
-/* Step text hidden by default; revealed when .active is added */
-.proc-outer .proc-step .proc-day,
-.proc-outer .proc-step .proc-title,
-.proc-outer .proc-step .proc-body {
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.4s ease, transform 0.4s ease;
-}
-.proc-outer .proc-step.active .proc-day  { opacity: 1; transform: none; }
-.proc-outer .proc-step.active .proc-title { opacity: 1; transform: none; transition-delay: 0.07s; }
-.proc-outer .proc-step.active .proc-body  { opacity: 1; transform: none; transition-delay: 0.14s; }
-
-/* Mobile: disable sticky scroll — show everything flat */
-@media (max-width: 767px) {
-  .proc-outer { height: auto; }
-  .proc-sticky {
-    position: static;
-    max-height: none;
-    padding: 96px 0 64px;
-  }
-  .proc-outer .proc-step .proc-day,
-  .proc-outer .proc-step .proc-title,
-  .proc-outer .proc-step .proc-body {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-/* ---- Testimonials grid ---- */
-.tst-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
-.tst-card {
-  background: var(--paper-2);
-  border-radius: 8px;
-  padding: 40px;
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-}
-.tst-photo {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center top;
-}
-.tst-q {
-  font-family: var(--font-serif);
-  font-size: 17px;
-  line-height: 1.65;
-  color: var(--ink);
-  margin: 0;
-  font-style: italic;
-  flex: 1;
-}
-.tst-attr {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.tst-attr strong {
-  display: block;
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--ink);
-  margin-bottom: 3px;
-}
-.tst-attr span {
-  font-size: 13px;
-  color: var(--ink-3);
-}
-@media (max-width: 767px) {
-  .tst-grid { grid-template-columns: 1fr; }
-  .tst-card { padding: 28px; }
-}
-
-/* ---- FAQ accordion ---- */
-.faq-list {
-  border-top: 1px solid var(--line);
-  margin-top: 56px;
-}
-.faq-item {
-  border-bottom: 1px solid var(--line);
-}
-.faq-item summary {
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 0;
-  cursor: pointer;
-  font-size: 17px;
-  font-weight: 600;
-  color: var(--ink);
-  gap: 24px;
-  user-select: none;
-}
-.faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary::after {
-  content: '+';
-  font-size: 22px;
-  font-weight: 300;
-  color: var(--ink-3);
-  flex-shrink: 0;
-  line-height: 1;
-  transition: transform 0.2s;
-}
-.faq-item[open] summary::after {
-  transform: rotate(45deg);
-}
-.faq-body {
-  padding: 0 0 28px;
-  max-width: 68ch;
-  font-size: 15.5px;
-  line-height: 1.7;
-  color: var(--ink-2);
-}
-</style>
+  gtag('config', 'G-37BVJHT3T6');
+</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- NAV -->
-<nav class="nav" id="nav">
-  <div class="nav-inner">
-    <div class="brand">
-      <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
-      <a class="brand-meta" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener noreferrer">A Valsoft Group</a>
-    </div>
-    <div class="nav-links">
-      <a href="index.html">Approach</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="platform.html">Platform</a>
-      <div class="nav-drop-group">
-        <button class="nav-drop-toggle">For Sellers</button>
-        <div class="nav-dropdown">
-          <a href="founders.html">For Founders</a>
-          <a href="brokers.html">For Advisors</a>
-        </div>
-      </div>
-      <a href="team.html">Team</a>
-      <a href="news.html">News</a>
-      <a href="careers.html">Careers</a>
-    </div>
-    <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu">
-      <span></span><span></span><span></span>
+<!-- RAIL: the logo opens the menu -->
+<header class="rail" data-rail>
+  <button class="rail-btn" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
+  </button>
+  <span class="rail-cue" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span><span class="rail-cue-t">Menu</span></span>
+  <a class="rail-label" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">A Valsoft company</a>
+</header>
+
+<!-- MENU: the loud moment -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="rail" data-rail-close>
+    <button class="rail-btn" type="button" data-menu-close aria-label="Close menu">
+      <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
     </button>
+    <span class="rail-cue" aria-hidden="true"><span class="bars x"><i></i><i></i></span><span class="rail-cue-t">Close</span></span>
+    <span></span>
   </div>
-  <div class="mob-nav" id="mob-nav">
-    <a href="index.html">Approach</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="platform.html">Platform</a>
-    <a href="founders.html">For Founders</a>
-    <a href="brokers.html">For Advisors</a>
-    <a href="team.html">Team</a>
-    <a href="news.html">News</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Start a conversation</a>
-  </div>
-</nav>
-
-<!-- PROCESS (scroll-driven) -->
-<div class="proc-outer" id="process">
-  <section class="process">
-    <div class="proc-sticky">
-      <div class="wrap">
-        <div class="proc-head">
-          <div class="eyebrow" style="margin-bottom:24px">Process</div>
-          <h2 class="t-h2">Fast, honest, and human from intro to <em>close</em></h2>
-          <!-- <h2 class="t-h2">Four steps<br>between <em>hello</em> and wire.</h2> -->
-        </div>
-        <div class="proc-rail">
-          <div class="proc-line">
-            <span class="proc-line-fill" id="proc-fill"></span>
-          </div>
-          <div class="proc-grid">
-            <div class="proc-step" data-step="0">
-              <div class="proc-dot">01</div>
-              <div class="proc-day">Day 0 – 7</div>
-              <div class="proc-title">Intro &amp; <em>NDA.</em></div>
-              <div class="proc-body">A 30-minute call with a decision maker. NDA before you share light financials.</div>
-            </div>
-            <div class="proc-step" data-step="1">
-              <div class="proc-dot">02</div>
-              <div class="proc-day">Day 7 – 21</div>
-              <div class="proc-title">Term Sheet &amp; LOI.</div>
-              <div class="proc-body">Get an offer for your business within 14 days of sharing data and sign an LOI within 21</div>
-            </div>
-            <div class="proc-step" data-step="2">
-              <div class="proc-dot">03</div>
-              <div class="proc-day">Day 21 – 66</div>
-              <div class="proc-title">Diligence.</div>
-              <div class="proc-body">45 day financial &amp; legal DD with our in-house team. </div>
-            </div>
-            <div class="proc-step" data-step="3">
-              <div class="proc-dot">04</div>
-              <div class="proc-day">Day 66 – forever</div>
-              <div class="proc-title">Close &amp; <em>grow.</em></div>
-              <div class="proc-body">Work together for a quick close, then we'll move on to long-term growth.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- TESTIMONIALS -->
-<section class="founders" id="founders">
-  <div class="wrap">
-    <div style="margin-bottom:56px">
-      <div class="eyebrow" style="margin-bottom:24px">From founders</div>
-      <h2 class="t-h2">What they say<br>after <em>partnering</em> with us.</h2>
-    </div>
-    <div class="tst-grid">
-      <div class="tst-card">
-        <blockquote class="tst-q">
-          "I couldn't have asked for a better fit for our employees and customers. I am extremely excited as we instantly have access to resources and paths in terms of globalization."
-        </blockquote>
-        <div class="tst-attr">
-          <img class="tst-photo" src="team-photos/jeff.jpg" alt="Jeff Siciliano" />
-          <div>
-            <strong>Jeff Siciliano</strong>
-            <span>President · <a href="https://www.aimcom.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">AIM Computer Solutions</a></span>
-          </div>
-        </div>
-      </div>
-      <div class="tst-card">
-        <blockquote class="tst-q">
-          "Joining forces with TAG represents an exciting new chapter, as we leverage their resources and expertise to accelerate innovation and strengthen our solutions."
-        </blockquote>
-        <div class="tst-attr">
-          <img class="tst-photo" src="team-photos/Jon.jpg" alt="Jonathan Cleiton Alves" />
-          <div>
-            <strong>Jonathan Cleiton Alves</strong>
-            <span>Partner and CEO · <a href="https://vhlsistemas.com.br/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">VHL</a></span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="criteria" id="faq">
-  <div class="wrap">
-    <div class="crit-head">
+  <div class="menu-glow" aria-hidden="true"></div>
+  <div class="menu-body">
+    <button class="menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Primary">
+      <ul class="menu-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="founders.html">For founders</a></li>
+        <li><a href="brokers.html">For advisors</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Sell to TAG</a></li>
+      </ul>
+    </nav>
+    <div class="menu-side">
       <div>
-        <div class="eyebrow" style="margin-bottom:24px">FAQ</div>
-        <h2 class="t-h2">Helpful<em> answers</em> to common<em> questions</em></h2>
-      </div>
-      <div>
-        <p class="t-lead">
-          The things worth knowing before you pick up the phone.
-        </p>
-      </div>
-    </div>
-
-    <div class="faq-list">
-      <details class="faq-item">
-        <summary>What makes TAG different from other buyers?</summary>
-        <div class="faq-body">We buy, hold, and grow businesses permanently, not for short-term resale. We are funded by Valsoft and do not require external financing to complete our acquisitions.</div>
-      </details>
-      <details class="faq-item">
-        <summary>What is your acquisition model?</summary>
-        <div class="faq-body">We follow a permanent capital approach: we acquire to hold and support, not to sell. We follow a decentralized model; acquired companies retain their brand, team and ability to make decisions.</div>
-      </details>
-      <!-- <details class="faq-item">
-        <summary>How long does an acquisition usually take?</summary>
-        <div class="faq-body">Timeframes vary, but we are known for running efficient, transparent processes. We have completed acquisitions in as little as 45 days.</div>
-      </details> -->
-      <details class="faq-item">
-        <summary>Can I be involved after the sale?</summary>
-        <div class="faq-body">Yes — many founders remain involved, and leadership continuity is encouraged.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Do you replace management teams?</summary>
-        <div class="faq-body">No — we prefer to back existing leaders and teams, but we can supplement as needed.</div>
-      </details>
-      <details class="faq-item">
-        <summary>What happens to my employees after the sale?</summary>
-        <div class="faq-body">Your employees remain with the business, with continuity in roles, location, compensation and culture.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Will my company keep its identity?</summary>
-        <div class="faq-body">Yes — your company keeps its brand, culture, and way of working.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Do you ever sell the companies you acquire?</summary>
-        <div class="faq-body">No — our model is permanent ownership with sustainable growth.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Can I speak with other founders who have sold to TAG?</summary>
-        <div class="faq-body">Yes — we are happy to connect you with leaders from our portfolio.</div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="wrap cta-inner">
-    <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
-    <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
-    <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;→</a>
-      <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
-    </div>
-    <div class="cta-meta">
-      <span>Reply within <strong>24 hours</strong></span>
-      <span>NDA before <strong>any number</strong></span>
-      <span>Direct line — <strong>no intermediaries</strong></span>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img src="tag-logo.png" alt="TAG Software Group" />
-        <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Group</h4>
+        <h2>Also</h2>
         <ul>
-          <li><a href="index.html">Approach</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="platform.html">Platform</a></li>
-          <li><a href="team.html">Team</a></li>
           <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
         </ul>
-      </div>
-      <div class="foot-col">
-        <h4>For Sellers</h4>
-        <ul>
-          <li><a href="founders.html">For Founders</a></li>
-          <li><a href="brokers.html">For Advisors</a></li>
-          <li><a href="contact.html">Start a conversation</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>Connect</h4>
+        <h2>Connect</h2>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
+          <li><a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a></li>
         </ul>
       </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 TAG Software Group · A Valsoft Corporation Group</span>
-      <span>Privacy · Terms</span>
+      <p style="margin:0;font-size:13px">Reply within 24 hours. NDA before any number. No intermediaries.</p>
     </div>
   </div>
-</footer>
+</div>
 
+<div class="page">
+  <div class="top">
+    <a class="wordmark" href="index.html">TAG Software Group</a>
+    <a class="btn btn-ink btn-sm top-cta" href="contact.html">Start a conversation</a>
+  </div>
+
+<main id="main">
+  <!-- PROCESS (reveals on arrival) -->
+  <div class="proc-outer" id="process">
+    <section class="process">
+      <div class="wrap">
+        <div class="proc-head">
+          <div>
+            <p class="eyebrow">Process</p>
+            <h1 class="d d-l">Fast, honest and human, from intro to close.</h1>
+          </div>
+          <button type="button" class="btn btn-line btn-sm proc-skip" id="proc-skip">Show all steps</button>
+        </div>
+        <div class="proc-rail">
+          <div class="proc-line"><span class="proc-line-fill" id="proc-fill"></span></div>
+          <div class="proc-grid">
+            <div class="proc-step" data-step="0">
+              <div class="proc-dot">01</div>
+              <div class="proc-day">Day 0&ndash;7</div>
+              <h3 class="d proc-title">Intro and NDA.</h3>
+              <p class="proc-body">A 30-minute call with a decision maker. NDA before you share light financials.</p>
+            </div>
+            <div class="proc-step" data-step="1">
+              <div class="proc-dot">02</div>
+              <div class="proc-day">Day 7&ndash;21</div>
+              <h3 class="d proc-title">Term sheet and LOI.</h3>
+              <p class="proc-body">Get an offer within 14 days of sharing data, and sign an LOI within 21.</p>
+            </div>
+            <div class="proc-step" data-step="2">
+              <div class="proc-dot">03</div>
+              <div class="proc-day">Day 21&ndash;66</div>
+              <h3 class="d proc-title">Diligence.</h3>
+              <p class="proc-body">45 days of financial and legal diligence with our in-house team.</p>
+            </div>
+            <div class="proc-step" data-step="3">
+              <div class="proc-dot">04</div>
+              <div class="proc-day">Day 66&ndash;forever</div>
+              <h3 class="d proc-title">Close and grow.</h3>
+              <p class="proc-body">A quick close together, then we move on to long-term growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TESTIMONIALS
+       TODO: get more founder quotes and more headshots. Then rebuild this section as a stack of
+       portraits, like the top of the Kaiser X Labs team page (kaiser-x.com), where each person's
+       quote rolls out of their picture. -->
+  <section class="section" id="founders">
+    <div class="wrap">
+      <p class="eyebrow">From founders</p>
+      <h2 class="d d-xl" style="margin-bottom:56px">What they say after partnering with us.</h2>
+      <div class="tst-grid">
+        <figure class="tst">
+          <blockquote>&ldquo;I couldn't have asked for a better fit for our employees and customers. I am extremely excited as we instantly have access to resources and paths in terms of globalization.&rdquo;</blockquote>
+          <figcaption>
+            <img src="team-photos/jeff.jpg" alt="Jeff Siciliano" loading="lazy" />
+            <span><strong>Jeff Siciliano</strong>President, <a href="https://www.aimcom.com/" target="_blank" rel="noopener">AIM Computer Solutions</a></span>
+          </figcaption>
+        </figure>
+        <figure class="tst">
+          <blockquote>&ldquo;Joining forces with TAG represents an exciting new chapter, as we leverage their resources and expertise to accelerate innovation and strengthen our solutions.&rdquo;</blockquote>
+          <figcaption>
+            <img src="team-photos/Jon.jpg" alt="Jonathan Cleiton Alves" loading="lazy" />
+            <span><strong>Jonathan Cleiton Alves</strong>Partner and CEO, <a href="https://vhlsistemas.com.br/" target="_blank" rel="noopener">VHL</a></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2 class="d d-l">Helpful answers to common questions.</h2>
+        </div>
+        <p class="lead">The things worth knowing before you pick up the phone.</p>
+      </div>
+      <div class="faqs">
+        <details class="faq">
+          <summary><span>What makes TAG different from other buyers?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>We buy, hold, and grow businesses permanently, not for short-term resale. We are funded by Valsoft and do not require external financing to complete our acquisitions.</p>
+        </details>
+        <details class="faq">
+          <summary><span>What is your acquisition model?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>We follow a permanent capital approach: we acquire to hold and support, not to sell. We follow a decentralized model; acquired companies retain their brand, team and ability to make decisions.</p>
+        </details>
+        <details class="faq">
+          <summary><span>Can I be involved after the sale?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>Yes many founders remain involved, and leadership continuity is encouraged.</p>
+        </details>
+        <details class="faq">
+          <summary><span>Do you replace management teams?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>No we prefer to back existing leaders and teams, but we can supplement as needed.</p>
+        </details>
+        <details class="faq">
+          <summary><span>What happens to my employees after the sale?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>Your employees remain with the business, with continuity in roles, location, compensation and culture.</p>
+        </details>
+        <details class="faq">
+          <summary><span>Will my company keep its identity?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>Yes your company keeps its brand, culture, and way of working.</p>
+        </details>
+        <details class="faq">
+          <summary><span>Do you ever sell the companies you acquire?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>No our model is permanent ownership with sustainable growth.</p>
+        </details>
+        <details class="faq">
+          <summary><span>Can I speak with other founders who have sold to TAG?</span><span class="faq-tri" aria-hidden="true"></span></summary>
+          <p>Yes we are happy to connect you with leaders from our portfolio.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="eyebrow">Start a conversation</p>
+      <h2 class="d d-xl">If you've built something worth keeping, let's talk.</h2>
+      <div class="closing-row">
+        <ul class="promises">
+          <li>Reply within 24 hours</li>
+          <li>NDA before any number</li>
+          <li>Direct line, no intermediaries</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ink">Start a conversation <span class="arr" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <span class="wordmark">TAG Software Group</span>
+          <p class="foot-blurb">The operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener" style="text-decoration:underline">Valsoft Corporation</a>.</p>
+        </div>
+        <div><h2>Group</h2><ul><li><a href="index.html#approach">Approach</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="platform.html">Platform</a></li><li><a href="team.html">Team</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h2>For sellers</h2><ul><li><a href="founders.html">For founders</a></li><li><a href="brokers.html">For advisors</a></li><li><a href="contact.html">Start a conversation</a></li></ul></div>
+        <div><h2>Connect</h2><ul><li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li><li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>&copy; 2026 TAG Software Group &middot; A Valsoft Corporation group</span><span>Privacy &middot; Terms</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="tag.js"></script>
 <script>
-// Mobile hamburger
-const hbg = document.getElementById('hbg');
-const mobNav = document.getElementById('mob-nav');
-hbg.addEventListener('click', () => {
-  hbg.classList.toggle('open');
-  mobNav.classList.toggle('open');
-});
-mobNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    hbg.classList.remove('open');
-    mobNav.classList.remove('open');
-  });
-});
-
 // Scroll-driven process rail
 (function () {
   const outer = document.querySelector('.proc-outer');
@@ -466,6 +309,7 @@ mobNav.querySelectorAll('a').forEach(a => {
       animating = false;
       document.body.style.overflow = '';
       fill.style.transition = '';
+      skipBtn.style.display = 'none';
     }
   }
 
@@ -484,6 +328,19 @@ mobNav.querySelectorAll('a').forEach(a => {
     requestAnimationFrame(animate);
   }
 
+  function finishAnimation() {
+    animating = false;
+    progress = 1;
+    document.body.style.overflow = '';
+    fill.style.transition = '';
+    fill.style.width = '100%';
+    steps.forEach(s => s.classList.add('active'));
+    skipBtn.style.display = 'none';
+  }
+
+  const skipBtn = document.getElementById('proc-skip');
+  skipBtn.addEventListener('click', finishAnimation);
+
   // IntersectionObserver to start animation when in view
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -499,21 +356,66 @@ mobNav.querySelectorAll('a').forEach(a => {
   // Handle scroll to accelerate
   function handleWheel(e) {
     if (animating && e.deltaY > 0) {
-      progress += acceleration;
-      progress = Math.min(1, progress);
-      e.preventDefault(); // Prevent any potential scroll
+      progress = Math.min(1, progress + acceleration);
+      e.preventDefault();
     } else if (animating) {
       e.preventDefault();
     }
   }
-
   window.addEventListener('wheel', handleWheel, { passive: false });
   window.addEventListener('touchmove', (e) => { if (animating) e.preventDefault(); }, { passive: false });
+
+  // Keyboard gets the same power as the wheel: every key that would otherwise
+  // scroll the (locked) page instead drives the reveal, so no key is ever a dead end.
   window.addEventListener('keydown', (e) => {
-    if (animating && (e.key === 'ArrowUp' || e.key === 'ArrowDown' || e.key === 'PageUp' || e.key === 'PageDown' || e.key === 'Home' || e.key === 'End')) {
-      e.preventDefault();
+    if (!animating) return;
+    switch (e.key) {
+      case 'ArrowDown':
+      case 'PageDown':
+      case ' ':
+        progress = Math.min(1, progress + acceleration);
+        e.preventDefault();
+        break;
+      case 'ArrowUp':
+      case 'PageUp':
+        progress = Math.max(0, progress - acceleration);
+        e.preventDefault();
+        break;
+      case 'End':
+        progress = 1;
+        e.preventDefault();
+        break;
+      case 'Home':
+        progress = 0;
+        e.preventDefault();
+        break;
     }
   });
+})();
+
+// FAQPage structured data — generated from the live FAQ items on the page,
+// so a commented-out or future FAQ entry can't create a mismatch between
+// what's visible and what's marked up (Google requires them to match).
+(function () {
+  const items = [...document.querySelectorAll('.faq-item')].map(item => ({
+    '@type': 'Question',
+    name: item.querySelector('summary')?.textContent.trim(),
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.querySelector('.faq-body')?.textContent.trim(),
+    },
+  })).filter(q => q.name && q.acceptedAnswer.text);
+
+  if (!items.length) return;
+
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify({
+    '@context': 'https://schema.org/',
+    '@type': 'FAQPage',
+    mainEntity: items,
+  });
+  document.head.appendChild(script);
 })();
 </script>
 </body>

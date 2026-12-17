@@ -1,0 +1,40 @@
+# Legacy Squarespace paths — redirect to their nearest new-site equivalent.
+# See: migration cleanup, July 2026.
+/about              /              301
+/faqs               /founders      301
+/being-acquired     /founders      301
+/blog               /news          301
+
+# news-oases.html was removed Aug 25, 2026 (case study no longer current).
+# Redirect any indexed/bookmarked link to the news hub instead of 404ing.
+/news-oases          /news          301
+/news-oases.html     /news          301
+
+# Legacy individual team-member bio pages — the old site had one page per
+# person; the new site merges everyone into /team with an #id per member.
+# Redirect each so any indexed/bookmarked/linked-in bio URL still lands
+# on the right person instead of 404ing.
+/sam-youssef          /team#sam-youssef          301
+/costa-tagalakis      /team#costa-tagalakis      301
+/travis-cornell       /team#travis-cornell       301
+/aidin-mohsenin       /team#aidin-mohsenin       301
+/thomas-keenan        /team#thomas-keenan        301
+/valeria-rother       /team#valeria-rother       301
+/mo-saliem            /team#mo-saliem            301
+/luke-partridge       /team#luke-partridge       301
+/matteo-di-quinzio    /team#matteo-di-quinzio    301
+/atom-kancachian      /team#atom-kancachian      301
+/lucas-canieli        /team#lucas-canieli        301
+/vincent-gudas        /team#vincent-gudas        301
+/abdul-mohammed       /team#abdul-mohammed       301
+/hrithik-patel        /team#hrithik-patel        301
+/harrison-waddell     /team#harrison-waddell     301
+/tim-vittanachchi     /team#tim-vittanachchi     301
+/hussain-ahmed        /team#hussain-ahmed        301
+/josh-hersh           /team#josh-hersh           301
+/karine-perreault     /team#karine-perreault     301
+/rick-williams        /team#rick-williams        301
+
+# latest.html ("Field notes") was removed in the redesign, Dec 2026.
+/latest          /news          301
+/latest.html     /news          301
