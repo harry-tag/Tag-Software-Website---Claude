@@ -34,3 +34,7 @@
 /josh-hersh           /team#josh-hersh           301
 /karine-perreault     /team#karine-perreault     301
 /rick-williams        /team#rick-williams        301
+
+# latest.html ("Field notes") was removed in the redesign, Dec 2026.
+/latest          /news          301
+/latest.html     /news          301

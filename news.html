@@ -37,8 +37,8 @@
 <link rel="icon" type="image/png" href="tag-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tag.css" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
 <script>
@@ -52,376 +52,314 @@
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- NAV -->
-<nav class="nav" id="nav" aria-label="Primary">
-  <div class="nav-inner">
-    <div class="brand">
-      <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
-      <a class="brand-meta" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener noreferrer">A Valsoft Group</a>
-    </div>
-    <div class="nav-links">
-      <a href="index.html">Approach</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="platform.html">Platform</a>
-      <div class="nav-drop-group">
-        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
-        <div class="nav-dropdown" id="nav-dropdown-sellers">
-          <a href="founders.html">For Founders</a>
-          <a href="brokers.html">For Advisors</a>
-        </div>
-      </div>
-      <a href="team.html">Team</a>
-      <a href="news.html" class="nav-active" aria-current="page">News</a>
-      <a href="careers.html">Careers</a>
-    </div>
-    <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
-      <span></span><span></span><span></span>
+<!-- RAIL: the logo opens the menu -->
+<header class="rail" data-rail>
+  <button class="rail-btn" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
+  </button>
+  <span class="rail-cue" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span><span class="rail-cue-t">Menu</span></span>
+  <a class="rail-label" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">A Valsoft company</a>
+</header>
+
+<!-- MENU: the loud moment -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="rail" data-rail-close>
+    <button class="rail-btn" type="button" data-menu-close aria-label="Close menu">
+      <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
     </button>
+    <span class="rail-cue" aria-hidden="true"><span class="bars x"><i></i><i></i></span><span class="rail-cue-t">Close</span></span>
+    <span></span>
   </div>
-  <div class="mob-nav" id="mob-nav">
-    <a href="index.html">Approach</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="platform.html">Platform</a>
-    <a href="founders.html">For Founders</a>
-    <a href="brokers.html">For Advisors</a>
-    <a href="team.html">Team</a>
-    <a href="news.html">News</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Start a conversation</a>
-  </div>
-</nav>
-
-<main id="main">
-
-<!-- NEWS -->
-<section class="latest" id="news">
-  <div class="wrap">
-    <div class="lt-head">
-      <div class="left">
-        <h1 class="t-h2">News &amp; <em>insights.</em></h1>
-      </div>
-      <div class="right">
-        <button class="lt-tab active" data-filter="all" aria-pressed="true">All</button>
-        <button class="lt-tab" data-filter="case-study" aria-pressed="false">Case studies</button>
-        <button class="lt-tab" data-filter="insight" aria-pressed="false">Insights</button>
-        <button class="lt-tab" data-filter="company" aria-pressed="false">Company</button>
-        <button class="lt-tab" data-filter="acquisition" aria-pressed="false">Acquisitions</button>
-      </div>
-    </div>
-
-    <div class="lt-grid">
-      <a class="lt-item" href="news-viova.html" data-cat="insight" data-date="202609">
-        <div class="lt-meta"><span class="cat">Insight</span><span>Sep 2026</span></div>
-        <div class="lt-title">Car Dealerships Are Losing Customers to Missed Calls. Here's the <em>AI Quietly Fixing That</em></div>
-        <div class="lt-foot">Read &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-icl.html" data-cat="case-study" data-date="202512">
-        <div class="lt-meta"><span class="cat">Case Study</span><span>Dec 2025</span></div>
-        <div class="lt-title">ICL: Driving <em>Innovation, Efficiency, and Growth</em> Through Partnership</div>
-        <div class="lt-foot">Read the story &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-aim.html" data-cat="case-study" data-date="202510">
-        <div class="lt-meta"><span class="cat">Case Study</span><span>Oct 2025</span></div>
-        <div class="lt-title">Acquisition Integration Mastery: How TAG Drives <em>Success</em> for Portfolio Companies</div>
-        <div class="lt-foot">Read the story &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-beyond-the-sale.html" data-cat="insight" data-date="202509">
-        <div class="lt-meta"><span class="cat">Insight</span><span>Sep 2025</span></div>
-        <div class="lt-title">Beyond the Sale: Why TAG Champions a <em>Lifelong Partnership</em> With Founders</div>
-        <div class="lt-foot">Read &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-life-at-tag.html" data-cat="company" data-date="202509">
-        <div class="lt-meta"><span class="cat">Company</span><span>Sep 2025</span></div>
-        <div class="lt-title">Life at TAG Software Group: What to Expect in the <em>First Year</em> After Acquisition</div>
-        <div class="lt-foot">Read &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-introducing-tag.html" data-cat="company" data-date="202509">
-        <div class="lt-meta"><span class="cat">Company</span><span>Sep 2025</span></div>
-        <div class="lt-title"><em>Introducing</em> TAG Software Group</div>
-        <div class="lt-foot">Read &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-accountability.html" data-cat="insight" data-date="202506">
-        <div class="lt-meta"><span class="cat">Insight</span><span>Jun 2025</span></div>
-        <div class="lt-title">Building a Culture of <em>Accountability-Driven Growth</em></div>
-        <div class="lt-foot">Read &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="news-building-trust.html" data-cat="insight" data-date="202506">
-        <div class="lt-meta"><span class="cat">Insight</span><span>Jun 2025</span></div>
-        <div class="lt-title">Building <em>Trust</em> Through Transparency in Acquisition</div>
-        <div class="lt-foot">Read &nbsp;→</div>
-      </a>
-
-      <!-- Acquisition press releases -->
-      <a class="lt-item" href="https://www.newswire.com/news/valsoft-s-tag-software-group-enters-the-content-operations-market-with-22886142" target="_blank" rel="noopener" data-cat="acquisition" data-date="202611">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Nov 2026</span></div>
-        <div class="lt-title">TAG Software Group Enters the Content Operations Market with the Acquisition of <em>Chalco</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft%E2%80%99s-tag-software-group-acquires-positive-solutions-a-uk-provider-of-healthcare-and-pharmacy-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202610">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Oct 2026</span></div>
-        <div class="lt-title">TAG Software Group Acquires <em>Positive Solutions</em>, a UK Provider of Healthcare and Pharmacy Software</div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-s-tag-software-group-acquires-square-9-a-provider-of-ai-powered-intelligent-document-processing-solutions" target="_blank" rel="noopener" data-cat="acquisition" data-date="202608">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Aug 2026</span></div>
-        <div class="lt-title">TAG Software Group Acquires <em>Square 9</em>, a Provider of AI-Powered Intelligent Document Processing Solutions</div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft%E2%80%99s-tag-software-group-strengthens-its-association-management-portfolio-with-the-acquisition-of-uniontrack" target="_blank" rel="noopener" data-cat="acquisition" data-date="202608">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Aug 2026</span></div>
-        <div class="lt-title">TAG Software Group Strengthens Association Management Portfolio with <em>UnionTrack</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-s-tag-software-group-acquires-countfire-a-leading-provider-of-cloud-based-takeoff-and-estimation-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202606">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Jun 2026</span></div>
-        <div class="lt-title">TAG Software Group Acquires <em>Countfire</em>, a Leading Provider of Cloud-Based Takeoff and Estimation Software</div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-its-education-software-portfolio-with-the-acquisition-of-digitaled" target="_blank" rel="noopener" data-cat="acquisition" data-date="202602">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Feb 2026</span></div>
-        <div class="lt-title">Valsoft Expands Education Software Portfolio with <em>DigitalEd</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-announces-closing-of-previously-announced-acquisition-of-quorum-information-technologies-in-an-all-cash-transaction" target="_blank" rel="noopener" data-cat="acquisition" data-date="202512">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Dec 2025</span></div>
-        <div class="lt-title">Valsoft Closes Acquisition of <em>Quorum Information Technologies</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-enters-the-association-management-portfolio-with-the-acquisitions-of-unionware-and-membertrak" target="_blank" rel="noopener" data-cat="acquisition" data-date="202504">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Apr 2025</span></div>
-        <div class="lt-title">Valsoft Enters Association Management with <em>Unionware</em> and MemberTrak</div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-enters-the-document-flow-automation-space-with-the-acquisition-of-acom-software-2" target="_blank" rel="noopener" data-cat="acquisition" data-date="202409">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Sep 2024</span></div>
-        <div class="lt-title">Valsoft Enters Document Flow Automation with <em>ACOM Systems</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-its-public-sector-and-procurement-portfolio-with-the-acquisition-of-bids-tenders" target="_blank" rel="noopener" data-cat="acquisition" data-date="202511">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Nov 2025</span></div>
-        <div class="lt-title">Valsoft Strengthens Public Sector Portfolio with <em>bids&amp;tenders</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-supply-chain-software-portfolio-with-the-acquisition-of-celtrino" target="_blank" rel="noopener" data-cat="acquisition" data-date="202510">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Oct 2025</span></div>
-        <div class="lt-title">Valsoft Expands Supply Chain Software Portfolio with <em>Celtrino</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-enters-brazil%E2%80%99s-public-healthcare-software-market-with-fast-medic" target="_blank" rel="noopener" data-cat="acquisition" data-date="202601">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Jan 2026</span></div>
-        <div class="lt-title">Valsoft Enters Brazil's Public Healthcare Market with <em>Fast Medic</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-its-public-administration-software-portfolio-with-the-acquisition-of-open-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202512">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Dec 2025</span></div>
-        <div class="lt-title">Valsoft Expands Public Administration Portfolio with <em>Open Software</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-enters-the-latin-american-market-with-the-acquisition-of-vhl-sistemas" target="_blank" rel="noopener" data-cat="acquisition" data-date="202502">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Feb 2025</span></div>
-        <div class="lt-title">Valsoft Enters the Latin American Market with <em>VHL Sistemas</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-presence-in-energy-management-with-the-acquisition-of-optima-energy-systems" target="_blank" rel="noopener" data-cat="acquisition" data-date="202308">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Aug 2023</span></div>
-        <div class="lt-title">Valsoft Expands Energy Management Presence with <em>Optima Energy</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-acquires-quantum-aviation-solutions" target="_blank" rel="noopener" data-cat="acquisition" data-date="202410">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Oct 2024</span></div>
-        <div class="lt-title">Valsoft Acquires <em>Quantum Aviation Solutions</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-acquisition-of-freicon-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202301">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Jan 2023</span></div>
-        <div class="lt-title">Valsoft Acquires Freicon Software — <em>Filaks Plus</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-vertical-with-the-acquisition-of-forms-express" target="_blank" rel="noopener" data-cat="acquisition" data-date="202307">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Jul 2023</span></div>
-        <div class="lt-title">Valsoft Strengthens Local Government Vertical with <em>Forms Express</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-enters-the-supply-chain-visibility-space-with-the-acquisition-of-icl" target="_blank" rel="noopener" data-cat="acquisition" data-date="202309">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Sep 2023</span></div>
-        <div class="lt-title">Valsoft Enters the Supply Chain Visibility Space with <em>ICL Systems</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-printing-vertical-with-acquisition-of-nexera" target="_blank" rel="noopener" data-cat="acquisition" data-date="202305">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>May 2023</span></div>
-        <div class="lt-title">Valsoft Strengthens Printing Vertical with <em>Nexera</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-aviation-and-service-management-portfolios-with-the-acquisition-of-zafire" target="_blank" rel="noopener" data-cat="acquisition" data-date="202308">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Aug 2023</span></div>
-        <div class="lt-title">Valsoft Strengthens Aviation and Service Management with <em>Zafire</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengths-automotive-portfolio-with-the-acquisition-of-aim-computer-solutions" target="_blank" rel="noopener" data-cat="acquisition" data-date="202203">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Mar 2022</span></div>
-        <div class="lt-title">Valsoft Strengthens Automotive Portfolio with <em>AIM Computer Solutions</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-acquires-enrich-software-corporation" target="_blank" rel="noopener" data-cat="acquisition" data-date="202210">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Oct 2022</span></div>
-        <div class="lt-title">Valsoft Acquires <em>Enrich Software Corporation</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-transport-logistics-portfolio-with-acquisition-of-germany-based-inplan-gmbh" target="_blank" rel="noopener" data-cat="acquisition" data-date="202209">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Sep 2022</span></div>
-        <div class="lt-title">Valsoft Strengthens Transport &amp; Logistics Portfolio with <em>INPLAN GmbH</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-enters-managed-print-services-space-with-acquisitions-of-mps-monitor-and-euroform" target="_blank" rel="noopener" data-cat="acquisition" data-date="202209">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Sep 2022</span></div>
-        <div class="lt-title">Valsoft Enters Managed Print Services with <em>MPS Monitor</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-acquires-workdynamics-technologies-inc-as-it-enters-the-document-management-space" target="_blank" rel="noopener" data-cat="acquisition" data-date="202207">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Jul 2022</span></div>
-        <div class="lt-title">Valsoft Acquires <em>WorkDynamics Technologies</em> — Entering Document Management</div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-furthers-its-education-presence-with-the-acquisition-of-scholarchip" target="_blank" rel="noopener" data-cat="acquisition" data-date="202105">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>May 2021</span></div>
-        <div class="lt-title">Valsoft Furthers Education Presence with <em>ScholarChip</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-acquires-visiumkms-a-leader-in-quality-health-safety-environmental-software" target="_blank" rel="noopener" data-cat="acquisition" data-date="202002">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Feb 2020</span></div>
-        <div class="lt-title">Valsoft Acquires <em>VisiumKMS</em> — Quality, Health, Safety &amp; Environmental Software</div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-enters-education-vertical-with-sars-software-products-acquisition" target="_blank" rel="noopener" data-cat="acquisition" data-date="201812">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Dec 2018</span></div>
-        <div class="lt-title">Valsoft Enters Education Vertical with <em>SARS Software Products</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-      <a class="lt-item" href="https://www.valsoftcorp.com/news/valsoft-enters-the-aviation-vertical-with-the-acquisition-of-commsoft-oases" target="_blank" rel="noopener" data-cat="acquisition" data-date="201909">
-        <div class="lt-meta"><span class="cat">Acquisition</span><span>Sep 2019</span></div>
-        <div class="lt-title">Valsoft Enters the Aviation Vertical with <em>Commsoft OASES</em></div>
-        <div class="lt-foot">Read the release &nbsp;→</div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="wrap cta-inner">
-    <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
-    <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
-    <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
-      <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
-    </div>
-    <div class="cta-meta">
-      <span>Reply within <strong>24 hours</strong></span>
-      <span>NDA before <strong>any number</strong></span>
-      <span>Direct line — <strong>no intermediaries</strong></span>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img src="tag-logo.png" alt="TAG Software Group" />
-        <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
-      </div>
-      <div class="foot-col">
-        <h3>Group</h3>
+  <div class="menu-glow" aria-hidden="true"></div>
+  <div class="menu-body">
+    <button class="menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Primary">
+      <ul class="menu-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="founders.html">For founders</a></li>
+        <li><a href="brokers.html">For advisors</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Sell to TAG</a></li>
+      </ul>
+    </nav>
+    <div class="menu-side">
+      <div>
+        <h2>Also</h2>
         <ul>
-          <li><a href="index.html">Approach</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="platform.html">Platform</a></li>
-          <li><a href="team.html">Team</a></li>
           <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
         </ul>
-      </div>
-      <div class="foot-col">
-        <h3>For Sellers</h3>
-        <ul>
-          <li><a href="founders.html">For Founders</a></li>
-          <li><a href="brokers.html">For Advisors</a></li>
-          <li><a href="contact.html">Start a conversation</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>Connect</h3>
+        <h2>Connect</h2>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
+          <li><a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a></li>
         </ul>
       </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 TAG Software Group · A Valsoft Corporation Group</span>
-      <span>Privacy · Terms</span>
+      <p style="margin:0;font-size:13px">Reply within 24 hours. NDA before any number. No intermediaries.</p>
     </div>
   </div>
-</footer>
+</div>
 
+<div class="page">
+  <div class="top">
+    <a class="wordmark" href="index.html">TAG Software Group</a>
+    <a class="btn btn-ink btn-sm top-cta" href="contact.html">Start a conversation</a>
+  </div>
+
+<main id="main">
+  <section class="nw-sec">
+    <div class="wrap">
+      <div class="nw-head">
+        <h1 class="d d-xl">News and insights.</h1>
+        <div class="nw-tabs" role="group" aria-label="Filter news"><button class="nw-tab" data-filter="all" aria-pressed="true">All</button>
+        <button class="nw-tab" data-filter="case-study" aria-pressed="false">Case studies</button>
+        <button class="nw-tab" data-filter="insight" aria-pressed="false">Insights</button>
+        <button class="nw-tab" data-filter="company" aria-pressed="false">Company</button>
+        <button class="nw-tab" data-filter="acquisition" aria-pressed="false">Acquisitions</button></div>
+      </div>
+      <div class="nw-list">
+        <a class="nw" href="https://www.newswire.com/news/valsoft-s-tag-software-group-enters-the-content-operations-market-with-22886142" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Nov 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">TAG Software Group Enters the Content Operations Market with the Acquisition of Chalco</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft%E2%80%99s-tag-software-group-acquires-positive-solutions-a-uk-provider-of-healthcare-and-pharmacy-software" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Oct 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">TAG Software Group Acquires Positive Solutions, a UK Provider of Healthcare and Pharmacy Software</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="news-viova.html" data-cat="insight">
+          <span class="nw-date">Sep 2026</span><span class="nw-cat">Insight</span>
+          <span class="nw-title">Car Dealerships Are Losing Customers to Missed Calls. Here's the AI Quietly Fixing That</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-s-tag-software-group-acquires-square-9-a-provider-of-ai-powered-intelligent-document-processing-solutions" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Aug 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">TAG Software Group Acquires Square 9, a Provider of AI-Powered Intelligent Document Processing Solutions</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft%E2%80%99s-tag-software-group-strengthens-its-association-management-portfolio-with-the-acquisition-of-uniontrack" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Aug 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">TAG Software Group Strengthens Association Management Portfolio with UnionTrack</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-s-tag-software-group-acquires-countfire-a-leading-provider-of-cloud-based-takeoff-and-estimation-software" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Jun 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">TAG Software Group Acquires Countfire, a Leading Provider of Cloud-Based Takeoff and Estimation Software</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-its-education-software-portfolio-with-the-acquisition-of-digitaled" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Feb 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Expands Education Software Portfolio with DigitalEd</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-enters-brazil%E2%80%99s-public-healthcare-software-market-with-fast-medic" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Jan 2026</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters Brazil's Public Healthcare Market with Fast Medic</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="news-icl.html" data-cat="case-study">
+          <span class="nw-date">Dec 2025</span><span class="nw-cat">Case Study</span>
+          <span class="nw-title">ICL: Driving Innovation, Efficiency, and Growth Through Partnership</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-announces-closing-of-previously-announced-acquisition-of-quorum-information-technologies-in-an-all-cash-transaction" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Dec 2025</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Closes Acquisition of Quorum Information Technologies</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-its-public-administration-software-portfolio-with-the-acquisition-of-open-software" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Dec 2025</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Expands Public Administration Portfolio with Open Software</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-its-public-sector-and-procurement-portfolio-with-the-acquisition-of-bids-tenders" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Nov 2025</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Strengthens Public Sector Portfolio with bids&amp;tenders</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="news-aim.html" data-cat="case-study">
+          <span class="nw-date">Oct 2025</span><span class="nw-cat">Case Study</span>
+          <span class="nw-title">Acquisition Integration Mastery: How TAG Drives Success for Portfolio Companies</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-supply-chain-software-portfolio-with-the-acquisition-of-celtrino" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Oct 2025</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Expands Supply Chain Software Portfolio with Celtrino</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="news-beyond-the-sale.html" data-cat="insight">
+          <span class="nw-date">Sep 2025</span><span class="nw-cat">Insight</span>
+          <span class="nw-title">Beyond the Sale: Why TAG Champions a Lifelong Partnership With Founders</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="news-life-at-tag.html" data-cat="company">
+          <span class="nw-date">Sep 2025</span><span class="nw-cat">Company</span>
+          <span class="nw-title">Life at TAG Software Group: What to Expect in the First Year After Acquisition</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="news-introducing-tag.html" data-cat="company">
+          <span class="nw-date">Sep 2025</span><span class="nw-cat">Company</span>
+          <span class="nw-title">Introducing TAG Software Group</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="news-accountability.html" data-cat="insight">
+          <span class="nw-date">Jun 2025</span><span class="nw-cat">Insight</span>
+          <span class="nw-title">Building a Culture of Accountability-Driven Growth</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="news-building-trust.html" data-cat="insight">
+          <span class="nw-date">Jun 2025</span><span class="nw-cat">Insight</span>
+          <span class="nw-title">Building Trust Through Transparency in Acquisition</span>
+          <span class="nw-go" aria-hidden="true"></span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-enters-the-association-management-portfolio-with-the-acquisitions-of-unionware-and-membertrak" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Apr 2025</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters Association Management with Unionware and MemberTrak</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-enters-the-latin-american-market-with-the-acquisition-of-vhl-sistemas" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Feb 2025</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters the Latin American Market with VHL Sistemas</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-acquires-quantum-aviation-solutions" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Oct 2024</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Acquires Quantum Aviation Solutions</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-enters-the-document-flow-automation-space-with-the-acquisition-of-acom-software-2" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Sep 2024</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters Document Flow Automation with ACOM Systems</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-enters-the-supply-chain-visibility-space-with-the-acquisition-of-icl" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Sep 2023</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters the Supply Chain Visibility Space with ICL Systems</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-expands-presence-in-energy-management-with-the-acquisition-of-optima-energy-systems" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Aug 2023</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Expands Energy Management Presence with Optima Energy</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-aviation-and-service-management-portfolios-with-the-acquisition-of-zafire" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Aug 2023</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Strengthens Aviation and Service Management with Zafire</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-vertical-with-the-acquisition-of-forms-express" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Jul 2023</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Strengthens Local Government Vertical with Forms Express</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-printing-vertical-with-acquisition-of-nexera" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">May 2023</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Strengthens Printing Vertical with Nexera</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-acquisition-of-freicon-software" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Jan 2023</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Acquires Freicon Software — Filaks Plus</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-acquires-enrich-software-corporation" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Oct 2022</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Acquires Enrich Software Corporation</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-transport-logistics-portfolio-with-acquisition-of-germany-based-inplan-gmbh" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Sep 2022</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Strengthens Transport &amp; Logistics Portfolio with INPLAN GmbH</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-enters-managed-print-services-space-with-acquisitions-of-mps-monitor-and-euroform" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Sep 2022</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters Managed Print Services with MPS Monitor</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-acquires-workdynamics-technologies-inc-as-it-enters-the-document-management-space" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Jul 2022</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Acquires WorkDynamics Technologies — Entering Document Management</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-corporation-strengths-automotive-portfolio-with-the-acquisition-of-aim-computer-solutions" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Mar 2022</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Strengthens Automotive Portfolio with AIM Computer Solutions</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-furthers-its-education-presence-with-the-acquisition-of-scholarchip" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">May 2021</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Furthers Education Presence with ScholarChip</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-acquires-visiumkms-a-leader-in-quality-health-safety-environmental-software" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Feb 2020</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Acquires VisiumKMS — Quality, Health, Safety &amp; Environmental Software</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-enters-the-aviation-vertical-with-the-acquisition-of-commsoft-oases" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Sep 2019</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters the Aviation Vertical with Commsoft OASES</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a class="nw" href="https://www.valsoftcorp.com/news/valsoft-enters-education-vertical-with-sars-software-products-acquisition" target="_blank" rel="noopener" data-cat="acquisition">
+          <span class="nw-date">Dec 2018</span><span class="nw-cat">Acquisition</span>
+          <span class="nw-title">Valsoft Enters Education Vertical with SARS Software Products</span>
+          <span class="nw-go" aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="eyebrow">Start a conversation</p>
+      <h2 class="d d-xl">If you've built something worth keeping, let's talk.</h2>
+      <div class="closing-row">
+        <ul class="promises">
+          <li>Reply within 24 hours</li>
+          <li>NDA before any number</li>
+          <li>Direct line, no intermediaries</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ink">Start a conversation <span class="arr" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <span class="wordmark">TAG Software Group</span>
+          <p class="foot-blurb">The operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener" style="text-decoration:underline">Valsoft Corporation</a>.</p>
+        </div>
+        <div><h2>Group</h2><ul><li><a href="index.html#approach">Approach</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="platform.html">Platform</a></li><li><a href="team.html">Team</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h2>For sellers</h2><ul><li><a href="founders.html">For founders</a></li><li><a href="brokers.html">For advisors</a></li><li><a href="contact.html">Start a conversation</a></li></ul></div>
+        <div><h2>Connect</h2><ul><li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li><li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>&copy; 2026 TAG Software Group &middot; A Valsoft Corporation group</span><span>Privacy &middot; Terms</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="tag.js"></script>
 <script>
-const hbg = document.getElementById('hbg');
-const mobNav = document.getElementById('mob-nav');
-hbg.addEventListener('click', () => {
-  const isOpen = hbg.classList.toggle('open');
-  mobNav.classList.toggle('open');
-  hbg.setAttribute('aria-expanded', String(isOpen));
-});
-mobNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    hbg.classList.remove('open');
-    mobNav.classList.remove('open');
-    hbg.setAttribute('aria-expanded', 'false');
-  });
-});
-
-// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
-document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
-  const group = btn.closest('.nav-drop-group');
-  btn.addEventListener('click', () => {
-    const isOpen = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!isOpen));
-  });
-  document.addEventListener('click', (e) => {
-    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
-  });
-  group.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      btn.setAttribute('aria-expanded', 'false');
-      btn.focus();
-    }
-  });
-});
-
-// Sort grid by date descending on load
-const ltGrid = document.querySelector('.lt-grid');
-Array.from(ltGrid.querySelectorAll('.lt-item'))
-  .sort((a, b) => Number(b.dataset.date || 0) - Number(a.dataset.date || 0))
-  .forEach(item => ltGrid.appendChild(item));
-
-// News filter tabs
-const tabs = document.querySelectorAll('.lt-tab');
-const items = document.querySelectorAll('.lt-item');
-tabs.forEach(tab => {
-  tab.addEventListener('click', () => {
-    tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
-    tab.classList.add('active');
-    tab.setAttribute('aria-pressed', 'true');
-    const f = tab.dataset.filter;
-    items.forEach(item => {
-      item.style.display = f === 'all' || item.dataset.cat === f ? '' : 'none';
-    });
-  });
-});
+// News: filter tabs; visible rows take the four brand colours in turn, so neighbours never match
+(function(){
+  var C=['blue','violet','amber','red'],tabs=document.querySelectorAll('.nw-tab'),rows=[].slice.call(document.querySelectorAll('.nw'));
+  function paint(){var k=0;rows.forEach(function(r){if(r.style.display!=='none')r.dataset.fill=C[k++%4]})}
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-pressed','false')});t.setAttribute('aria-pressed','true');
+    var f=t.dataset.filter;rows.forEach(function(r){r.style.display=f==='all'||r.dataset.cat===f?'':'none'});paint();
+  })});
+  paint();
+})();
 </script>
 </body>
 </html>
