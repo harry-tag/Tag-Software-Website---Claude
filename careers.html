@@ -37,65 +37,8 @@
 <link rel="icon" type="image/png" href="tag-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<style>
-.rf-select {
-  height: 36px;
-  padding: 0 32px 0 12px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background-color: var(--paper);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 10px center;
-  font-family: var(--font-ui);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--ink-2);
-  cursor: pointer;
-  appearance: none;
-  -webkit-appearance: none;
-}
-.rf-select:focus { outline: none; border-color: var(--ink-3); box-shadow: 0 0 0 3px rgba(21,45,81,.25); }
-.roles-filters { flex-wrap: wrap; }
-.role-loc { overflow: hidden; white-space: nowrap; max-width: 22ch; }
-.careers-intro {
-  position: relative;
-  overflow: hidden;
-}
-.careers-intro-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  z-index: 0;
-}
-.careers-intro-shader {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    to bottom,
-    rgba(10,14,26,0.72) 0%,
-    rgba(10,14,26,0.62) 60%,
-    rgba(10,14,26,0.80) 100%
-  );
-  pointer-events: none;
-}
-.careers-intro-content {
-  position: relative;
-  z-index: 2;
-}
-.careers-intro .eyebrow { color: rgba(255,255,255,0.55); }
-.careers-intro .t-h2,
-.careers-intro .t-h2 em { color: #fff; }
-.careers-intro .t-lead { color: rgba(255,255,255,0.85); }
-.careers-intro .pillar-label { color: #fff; }
-.careers-intro .pillar-text { color: rgba(255,255,255,0.65); }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tag.css" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
 <script>
@@ -109,105 +52,106 @@
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- NAV -->
-<nav class="nav" id="nav" aria-label="Primary">
-  <div class="nav-inner">
-    <div class="brand">
-      <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
-      <a class="brand-meta" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener noreferrer">A Valsoft Group</a>
-    </div>
-    <div class="nav-links">
-      <a href="index.html">Approach</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="platform.html">Platform</a>
-      <div class="nav-drop-group">
-        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
-        <div class="nav-dropdown" id="nav-dropdown-sellers">
-          <a href="founders.html">For Founders</a>
-          <a href="brokers.html">For Advisors</a>
-        </div>
-      </div>
-      <a href="team.html">Team</a>
-      <a href="news.html">News</a>
-      <a href="careers.html">Careers</a>
-    </div>
-    <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
-      <span></span><span></span><span></span>
+<!-- RAIL: the logo opens the menu -->
+<header class="rail" data-rail>
+  <button class="rail-btn" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
+  </button>
+  <span class="rail-cue" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span><span class="rail-cue-t">Menu</span></span>
+  <a class="rail-label" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">A Valsoft company</a>
+</header>
+
+<!-- MENU: the loud moment -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="rail" data-rail-close>
+    <button class="rail-btn" type="button" data-menu-close aria-label="Close menu">
+      <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
     </button>
+    <span class="rail-cue" aria-hidden="true"><span class="bars x"><i></i><i></i></span><span class="rail-cue-t">Close</span></span>
+    <span></span>
   </div>
-  <div class="mob-nav" id="mob-nav">
-    <a href="index.html">Approach</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="platform.html">Platform</a>
-    <a href="founders.html">For Founders</a>
-    <a href="brokers.html">For Advisors</a>
-    <a href="team.html">Team</a>
-    <a href="news.html">News</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Start a conversation</a>
+  <div class="menu-glow" aria-hidden="true"></div>
+  <div class="menu-body">
+    <button class="menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Primary">
+      <ul class="menu-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="founders.html">For founders</a></li>
+        <li><a href="brokers.html">For advisors</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Sell to TAG</a></li>
+      </ul>
+    </nav>
+    <div class="menu-side">
+      <div>
+        <h2>Also</h2>
+        <ul>
+          <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
+        </ul>
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
+          <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a></li>
+        </ul>
+      </div>
+      <p style="margin:0;font-size:13px">Reply within 24 hours. NDA before any number. No intermediaries.</p>
+    </div>
   </div>
-</nav>
+</div>
+
+<div class="page">
+  <div class="top">
+    <a class="wordmark" href="index.html">TAG Software Group</a>
+    <a class="btn btn-ink btn-sm top-cta" href="contact.html">Start a conversation</a>
+  </div>
 
 <main id="main">
-
-<!-- INTRO -->
-<section class="careers-intro">
-  <img src="team-photos/culture.png" alt="" class="careers-intro-bg" aria-hidden="true" />
-  <div class="careers-intro-shader"></div>
-  <div class="wrap careers-intro-content">
-
-    <div class="careers-head">
-      <div>
-        <div class="eyebrow" style="margin-bottom:24px">Careers</div>
-        <h1 class="t-h2">Work that<br>compounds <em>over time.</em></h1>
-      </div>
-      <div>
-        <p class="t-lead">
-          TAG is constantly evolving, but at its core it is a meritocracy. We look for people with high potential, curiosity, and drive, and give them ownership over meaningful work from day one.
-        </p>
-        <p style="margin-top:20px;font-size:15px;line-height:1.75;color:rgba(255,255,255,0.65)">
-          We don't have a fund to return. We think in decades, not quarters.
-          The people who thrive here are the ones who want to be measured by what they actually create.
-        </p>
+  <section class="cr-hero">
+    <img src="team-photos/culture.png" alt="" class="cr-hero-bg" aria-hidden="true" />
+    <div class="wrap cr-hero-in">
+      <p class="eyebrow">Careers</p>
+      <h1 class="d d-hero cr-h">Work that compounds over time.</h1>
+      <div class="cr-hero-text">
+        <p class="lead">TAG's culture has its roots in the drive and hunger of Valsoft. A constantly evolving meritocracy, where high potential curious people get ownership over meaningful work from day one.</p>
+        <p>The people who thrive here want to be measured by what they actually create.</p>
       </div>
     </div>
+  </section>
 
-    <div class="careers-pillars">
-      <div class="pillar">
-        <div class="pillar-label">Cutting-Edge</div>
-        <div class="pillar-text">We don't stand still. If you're here, you're building something, challenging what exists, and expanding the frontier.</div>
-      </div>
-      <div class="pillar">
-        <div class="pillar-label">Build to keep</div>
-        <div class="pillar-text">We buy businesses to run them permanently. Ideal for those that want to build something lasting.</div>
-      </div>
-      <div class="pillar">
-        <div class="pillar-label">Global reach</div>
-        <div class="pillar-text">Portfolio companies span 11+ countries. You'll work with operators across North America, Europe, Latin America, and beyond.</div>
-      </div>
-      <div class="pillar">
-        <div class="pillar-label">Move fast</div>
-        <div class="pillar-text">Small team, tinkerers culture. Good ideas get implemented. Bad ones get killed quickly. No bureaucracy.</div>
-      </div>
+  <section class="vals" aria-label="What it's like here">
+    <div class="svc-stack">
+      <article class="svc svc-blue" style="--i:0">
+        <div class="svc-head"><span class="svc-n">01</span><h3 class="d svc-t">Cutting-edge.</h3></div>
+        <div class="svc-body"><p>We don't stand still. If you're here, you're building something, challenging what exists and expanding the frontier.</p></div>
+      </article>
+      <article class="svc svc-violet" style="--i:1">
+        <div class="svc-head"><span class="svc-n">02</span><h3 class="d svc-t">Build to keep.</h3></div>
+        <div class="svc-body"><p>We buy businesses to run them permanently. Ideal for people who want to build something lasting.</p></div>
+      </article>
+      <article class="svc svc-amber" style="--i:2">
+        <div class="svc-head"><span class="svc-n">03</span><h3 class="d svc-t">Global reach.</h3></div>
+        <div class="svc-body"><p>Portfolio companies span 11+ countries. You'll work with operators across North America, Europe, Latin America and beyond.</p></div>
+      </article>
+      <article class="svc svc-red" style="--i:3">
+        <div class="svc-head"><span class="svc-n">04</span><h3 class="d svc-t">Move fast.</h3></div>
+        <div class="svc-body"><p>Small team, tinkerer culture. Good ideas get implemented. Bad ones get killed quickly. No bureaucracy.</p></div>
+      </article>
     </div>
+  </section>
 
-  </div>
-</section>
-
-<!-- OPEN ROLES -->
-<section class="careers-roles" id="roles">
-  <div class="wrap">
-
-    <div class="roles-hd">
-      <div>
-        <div class="eyebrow" style="margin-bottom:12px">Open roles</div>
-        <p style="font-size:14px;color:var(--ink-3);max-width:56ch">
-          Roles marked <strong style="color:var(--navy)">TAG</strong> are at on our corporate team. <br>
-          Roles marked <strong style="color:var(--gain)">Portfolio</strong> are at one of our operating companies.
-        </p>
-      </div>
-      <div class="roles-filters">
+  <section class="section cr-roles" id="roles">
+    <div class="wrap">
+      <div class="roles-hd">
+        <div>
+          <p class="eyebrow">Open roles</p>
+          <h2 class="d d-l">Join the team.</h2>
+          <p class="roles-key"><span class="role-badge role-badge--tag">TAG</span> roles are on our corporate team. <span class="role-badge role-badge--portco">Portfolio</span> roles are at one of our operating companies.</p>
+        </div>
+        <div class="roles-filters">
         <select class="rf-select" id="rf-exp" aria-label="Filter by experience level">
           <option value="all">Experience level</option>
           <option value="intern">Internship</option>
@@ -225,11 +169,9 @@
           <option value="all">Company</option>
         </select>
       </div>
-    </div>
-
-    <div class="visually-hidden" role="status" aria-live="polite" id="roles-filter-status"></div>
-
-    <ul class="roles-list" id="roles-list">
+      </div>
+      <div class="visually-hidden" role="status" aria-live="polite" id="roles-filter-status"></div>
+      <ul class="roles-list" id="roles-list">
 <!-- JOBS-START -->
 
       <!-- TAG roles -->
@@ -490,151 +432,54 @@
       </li>
 
 <!-- JOBS-END -->
+      </ul>
+    </div>
+  </section>
 
-    </ul>
-
-  </div>
-</section>
-
-<!-- THE BENCH -->
-<section class="careers-bench" id="bench">
-  <div class="wrap">
-    <div class="bench-grid">
-
-      <div class="bench-body">
-        <div class="bench-label">The Bench</div>
-        <h2 class="bench-h">Not every great operator<br>is between <em>jobs right now.</em></h2>
-        <p class="bench-text">
-          TAG moves quickly after an acquisition. That means we need experienced leaders
-          ready to step in on short notice — people who can stabilize an operation, earn
-          the trust of an existing team, and start compounding value in the first 90 days.
-        </p>
-        <p class="bench-text" style="margin-bottom:0">
-          We keep a bench of qualified operators across our verticals. When we acquire a
-          business that needs new leadership, the bench is who we call first.
-        </p>
-        <div class="bench-criteria">
-          <div class="bench-crit-item">Have run a P&amp;L, business unit, or full company</div>
-          <div class="bench-crit-item">Comfortable stepping into an existing team and culture</div>
-          <div class="bench-crit-item">Domain expertise in one or more of our verticals — or strong functional depth (finance, operations, sales)</div>
-          <div class="bench-crit-item">Available to move when the right opportunity comes up</div>
-        </div>
+  <section class="section" id="bench">
+    <div class="wrap bench">
+      <div>
+        <p class="eyebrow">The bench</p>
+        <h2 class="d d-l">Not every great operator is between jobs right now.</h2>
+        <p class="bench-text">TAG moves quickly after an acquisition. That means we need experienced leaders ready to step in on short notice: people who can stabilize an operation, earn the trust of an existing team and start compounding value in the first 90 days.</p>
+        <p class="bench-text">We keep a bench of qualified operators across our verticals. When we acquire a business that needs new leadership, the bench is who we call first.</p>
+        <ul class="promises promises-v bench-list">
+          <li>Have run a P&amp;L, business unit, or full company</li>
+          <li>Comfortable stepping into an existing team and culture</li>
+          <li>Domain expertise in one or more of our verticals — or strong functional depth (finance, operations, sales)</li>
+          <li>Available to move when the right opportunity comes up</li>
+        </ul>
       </div>
-
-      <div class="bench-cta">
-        <div class="bench-cta-eyebrow">Join the bench</div>
-        <h3 class="bench-cta-h">Tell us who you are<br>before we need you.</h3>
-        <p class="bench-cta-sub">
-          Send us a brief note about your background — where you've operated, what industries
-          you know, and what kind of role you'd be open to. We review every submission and
-          reach out when the fit is right.
-        </p>
-        <p class="bench-cta-sub">
-          No process, no timeline, no commitment on either side. Just a conversation when
-          the moment arrives.
-        </p>
-        <a href="mailto:bench@tagsoftwaregroup.com" class="bench-cta-link">bench@tagsoftwaregroup.com <span aria-hidden="true">→</span></a>
+      <div class="bench-box">
+        <p class="eyebrow">Join the bench</p>
+        <h3 class="d d-m">Tell us who you are before we need you.</h3>
+        <p>Send a short note about your background: where you've operated, the industries you know and the kind of role you'd be open to. We review every submission and reach out when the fit is right.</p>
+        <p>No process, no timeline, no commitment on either side. Just a conversation when the moment arrives.</p>
+        <a href="mailto:bench@tagsoftwaregroup.com" class="btn bench-btn">bench@tagsoftwaregroup.com <span class="arr" aria-hidden="true"></span></a>
       </div>
-
     </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<!-- <section class="cta" id="contact">
-  <div class="wrap cta-inner">
-    <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Start a conversation</div>
-    <h2>If you've built<br>something <em>worth keeping</em>,<br>let's talk.</h2>
-    <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">Start a conversation &nbsp;<span aria-hidden="true">→</span></a>
-      <a href="mailto:info@tagsoftwaregroup.com" class="btn btn-ghost">info@tagsoftwaregroup.com</a>
-    </div>
-    <div class="cta-meta">
-      <span>Reply within <strong>24 hours</strong></span>
-      <span>NDA before <strong>any number</strong></span>
-      <span>Direct line — <strong>no intermediaries</strong></span>
-    </div>
-  </div>
-</section> -->
-
+  </section>
 </main>
 
-<!-- FOOTER -->
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img src="tag-logo.png" alt="TAG Software Group" />
-        <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
-      </div>
-      <div class="foot-col">
-        <h3>Group</h3>
-        <ul>
-          <li><a href="index.html">Approach</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="platform.html">Platform</a></li>
-          <li><a href="team.html">Team</a></li>
-          <li><a href="news.html">News</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>For Sellers</h3>
-        <ul>
-          <li><a href="founders.html">For Founders</a></li>
-          <li><a href="brokers.html">For Advisors</a></li>
-          <li><a href="contact.html">Start a conversation</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>Connect</h3>
-        <ul>
-          <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
-          <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 TAG Software Group · A Valsoft Corporation Group</span>
-      <span>Privacy · Terms</span>
-    </div>
-  </div>
-</footer>
 
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <span class="wordmark">TAG Software Group</span>
+          <p class="foot-blurb">The operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener" style="text-decoration:underline">Valsoft Corporation</a>.</p>
+        </div>
+        <div><h2>Group</h2><ul><li><a href="index.html#approach">Approach</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="platform.html">Platform</a></li><li><a href="team.html">Team</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h2>For sellers</h2><ul><li><a href="founders.html">For founders</a></li><li><a href="brokers.html">For advisors</a></li><li><a href="contact.html">Start a conversation</a></li></ul></div>
+        <div><h2>Connect</h2><ul><li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li><li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>&copy; 2026 TAG Software Group &middot; A Valsoft Corporation group</span><span>Privacy &middot; Terms</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="tag.js"></script>
 <script>
-const hbg = document.getElementById('hbg');
-const mobNav = document.getElementById('mob-nav');
-hbg.addEventListener('click', () => {
-  const isOpen = hbg.classList.toggle('open');
-  mobNav.classList.toggle('open');
-  hbg.setAttribute('aria-expanded', String(isOpen));
-});
-mobNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    hbg.classList.remove('open');
-    mobNav.classList.remove('open');
-    hbg.setAttribute('aria-expanded', 'false');
-  });
-});
-
-// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
-document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
-  const group = btn.closest('.nav-drop-group');
-  btn.addEventListener('click', () => {
-    const isOpen = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!isOpen));
-  });
-  document.addEventListener('click', (e) => {
-    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
-  });
-  group.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      btn.setAttribute('aria-expanded', 'false');
-      btn.focus();
-    }
-  });
-});
-
 // Roles filters — faceted (each dropdown reflects the other active filters)
 const allRoles = Array.from(document.querySelectorAll('.role-item'));
 let rfUpdating = false;
