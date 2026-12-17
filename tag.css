@@ -274,3 +274,48 @@ body.menu-open{overflow:hidden}
 @media (max-width:1080px){.svc{clip-path:none!important}}
 @media (max-width:640px){.svc-body{padding-left:0}.svc-stack{--strip:64px}.svc{min-height:72vh;padding-bottom:40px}}
 @media (prefers-reduced-motion:reduce){.globe-text .globe-panel,.globe-stage{transition:none}}
+
+/* ---------- founders: process ---------- */
+.process{padding:clamp(48px,7vw,104px) 0 clamp(64px,8vw,112px)}
+.proc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:64px}
+.proc-head .d{max-width:22ch}
+.proc-rail{position:relative}
+.proc-line{position:absolute;left:0;right:0;top:19px;height:1px;background:var(--hair-soft)}
+.proc-line-fill{position:absolute;left:0;top:0;height:1px;width:0;background:var(--ink);transition:width .4s}
+.proc-grid{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.proc-step{opacity:.18;transition:opacity .5s}
+.proc-step.active{opacity:1}
+.proc-dot{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--ink);border-radius:50%;background:#fff;font-size:12px;font-weight:500;letter-spacing:.04em;transition:background .4s,color .4s}
+.proc-step.active .proc-dot{background:var(--ink);color:#fff}
+.proc-day{margin:22px 0 10px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.proc-title{font-size:clamp(28px,2.6vw,40px);line-height:.95;margin-bottom:12px}
+.proc-body{margin:0;color:var(--ink-muted);max-width:30ch}
+
+/* ---------- founders: testimonials ---------- */
+.tst-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--hair)}
+.tst{margin:0;padding:36px 36px 8px 0;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.tst+.tst{padding-left:36px;border-left:1px solid var(--hair)}
+.tst blockquote{margin:0;font-size:clamp(20px,1.9vw,26px);line-height:1.4}
+.tst figcaption{display:flex;align-items:center;gap:16px;font-size:14px}
+.tst img{width:72px;height:72px;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.tst strong{display:block;font-weight:600}
+.tst a{text-underline-offset:3px}
+
+/* ---------- founders: faq ---------- */
+.faqs{border-top:1px solid var(--hair)}
+.faq{border-bottom:1px solid var(--hair)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;font-size:clamp(17px,1.5vw,20px);font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover span:first-child{text-decoration:underline;text-underline-offset:4px}
+.faq-tri{flex:none;width:0;height:0;border-left:9px solid var(--ink);border-top:6px solid transparent;border-bottom:6px solid transparent;transition:transform .25s}
+.faq[open] .faq-tri{transform:rotate(90deg)}
+.faq p{margin:0 0 24px;max-width:62ch;color:var(--ink-muted);font-size:17px}
+
+@media (max-width:900px){
+  .proc-head{flex-direction:column;align-items:flex-start}
+  .proc-grid{grid-template-columns:1fr 1fr;row-gap:40px}
+  .proc-line{display:none}
+  .tst-grid{grid-template-columns:1fr}
+  .tst+.tst{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
+}
+@media (max-width:520px){.proc-grid{grid-template-columns:1fr}}
