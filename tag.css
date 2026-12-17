@@ -499,3 +499,14 @@ body:has(main[data-page="contact"]) .top-cta{display:none}
   .cr-hero-text,.bench{grid-template-columns:1fr}
   .role-item{grid-template-columns:1fr}
 }
+
+/* ---------- 404 ---------- */
+.nf{--gx:0%;--gy:60%;--gs:65%;position:relative;overflow:hidden;min-height:calc(100vh - 80px);display:flex;align-items:center;background:linear-gradient(90deg,#4187FF,#5222FF 85%);color:var(--ink)}
+.nf .menu-glow{z-index:0}
+.nf-in{position:relative;z-index:1;width:100%;padding-top:48px;padding-bottom:64px}
+.nf-code{font-size:clamp(140px,26vw,380px);line-height:.8;margin:0 0 12px}
+.nf .d-xl{max-width:14ch}
+.nf-text{font-size:clamp(17px,1.5vw,20px);max-width:44ch;margin:24px 0 32px}
+.nf-row{display:flex;flex-wrap:wrap;gap:10px}
+.nf .btn-line{background:rgba(255,255,255,.35)}
+.nf .btn-line:hover{background:var(--ink);color:#fff}

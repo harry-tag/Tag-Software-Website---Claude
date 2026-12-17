@@ -38,25 +38,31 @@
     });
   }
 
-  // fluid menu gradient: the amber bloom drifts on its own and leans toward the pointer
-  if(menu&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var tx=0.08,ty=0.6,x=0.08,y=0.6,px=null,py=null,raf=null,t0=performance.now();
-    menu.addEventListener('pointermove',function(e){var r=menu.getBoundingClientRect();px=(e.clientX-r.left)/r.width;py=(e.clientY-r.top)/r.height;});
-    menu.addEventListener('pointerleave',function(){px=py=null});
+  // fluid gradient: the amber bloom drifts on its own and leans toward the pointer.
+  // Used by the menu (while open) and by any [data-glow] section (always).
+  function glow(el,isOn,maxX){
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var x=0.08,y=0.6,px=null,py=null,raf=null,t0=performance.now();
+    el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();px=(e.clientX-r.left)/r.width;py=(e.clientY-r.top)/r.height;});
+    el.addEventListener('pointerleave',function(){px=py=null});
     function frame(now){
       var t=(now-t0)/1000;
       var dx=0.10+0.08*Math.sin(t*0.35), dy=0.58+0.14*Math.sin(t*0.27+1);
-      // keep the bloom on the left so the right column stays violet (white text stays readable)
-      tx=px==null?dx:Math.min(0.42,px*0.6+0.02); ty=py==null?dy:py;
+      // keep the bloom on the left so text on the right stays readable
+      var tx=px==null?dx:Math.min(maxX,px*0.6+0.02), ty=py==null?dy:py;
       x+=(tx-x)*0.06; y+=(ty-y)*0.06;
       var s=62+6*Math.sin(t*0.5)+(px==null?0:8);
-      menu.style.setProperty('--gx',(x*100).toFixed(2)+'%');
-      menu.style.setProperty('--gy',(y*100).toFixed(2)+'%');
-      menu.style.setProperty('--gs',s.toFixed(1)+'%');
-      raf=menu.classList.contains('open')?requestAnimationFrame(frame):null;
+      el.style.setProperty('--gx',(x*100).toFixed(2)+'%');
+      el.style.setProperty('--gy',(y*100).toFixed(2)+'%');
+      el.style.setProperty('--gs',s.toFixed(1)+'%');
+      raf=isOn()?requestAnimationFrame(frame):null;
     }
-    new MutationObserver(function(){if(menu.classList.contains('open')&&!raf)raf=requestAnimationFrame(frame)}).observe(menu,{attributes:true,attributeFilter:['class']});
+    if(el===menu){
+      new MutationObserver(function(){if(isOn()&&!raf)raf=requestAnimationFrame(frame)}).observe(el,{attributes:true,attributeFilter:['class']});
+    }else{raf=requestAnimationFrame(frame);}
   }
+  if(menu)glow(menu,function(){return menu.classList.contains('open')},0.42);
+  document.querySelectorAll('[data-glow]').forEach(function(el){glow(el,function(){return true},0.6)});
 
   // the floating CTA steps aside when the page's own closing CTA is on screen
   var cta=document.querySelector('.top-cta'),closing=document.querySelector('.closing');
