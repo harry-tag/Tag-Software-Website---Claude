@@ -319,3 +319,19 @@ body.menu-open{overflow:hidden}
   .tst+.tst{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
 }
 @media (max-width:520px){.proc-grid{grid-template-columns:1fr}}
+
+/* ---------- advisors: criteria ---------- */
+.crit-sec{padding:clamp(48px,7vw,104px) 0 clamp(64px,8vw,112px)}
+.crit{width:100%;border-collapse:collapse;border-top:1px solid var(--hair)}
+.crit thead th{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:14px 24px 14px 0;border-bottom:1px solid var(--hair)}
+.crit tbody th,.crit td{text-align:left;vertical-align:top;padding:26px 24px 26px 0;border-bottom:1px solid var(--hair)}
+.crit tbody th{width:20%;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding-top:34px}
+.crit-v{width:36%;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(28px,3vw,44px);line-height:.95}
+.crit-n{color:var(--ink-muted);max-width:44ch;padding-top:30px!important}
+@media (max-width:800px){
+  .crit thead{display:none}
+  .crit,.crit tbody,.crit tr,.crit th,.crit td{display:block;width:auto}
+  .crit tr{border-bottom:1px solid var(--hair);padding:22px 0}
+  .crit tbody th,.crit td{border:0;padding:0}
+  .crit-v{margin:8px 0 10px}
+}

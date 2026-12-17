@@ -37,8 +37,8 @@
 <link rel="icon" type="image/png" href="tag-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tag.css" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-37BVJHT3T6"></script>
 <script>
@@ -52,204 +52,148 @@
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- NAV -->
-<nav class="nav" id="nav" aria-label="Primary">
-  <div class="nav-inner">
-    <div class="brand">
-      <a href="index.html"><img src="tag-logo.png" alt="TAG Software Group" /></a>
-      <a class="brand-meta" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener noreferrer">A Valsoft Group</a>
-    </div>
-    <div class="nav-links">
-      <a href="index.html">Approach</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="platform.html">Platform</a>
-      <div class="nav-drop-group">
-        <button class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-sellers">For Sellers</button>
-        <div class="nav-dropdown" id="nav-dropdown-sellers">
-          <a href="founders.html">For Founders</a>
-          <a href="brokers.html">For Advisors</a>
-        </div>
-      </div>
-      <a href="team.html">Team</a>
-      <a href="news.html">News</a>
-      <a href="careers.html">Careers</a>
-    </div>
-    <a href="contact.html" class="nav-cta">Start a conversation</a>
-    <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false">
-      <span></span><span></span><span></span>
+<!-- RAIL: the logo opens the menu -->
+<header class="rail" data-rail>
+  <button class="rail-btn" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
+  </button>
+  <span class="rail-cue" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span><span class="rail-cue-t">Menu</span></span>
+  <a class="rail-label" href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">A Valsoft company</a>
+</header>
+
+<!-- MENU: the loud moment -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+  <div class="rail" data-rail-close>
+    <button class="rail-btn" type="button" data-menu-close aria-label="Close menu">
+      <svg viewBox="30 20 320 390" aria-hidden="true"><path class="tri" d="M232.515 397.859L143.15 350.774L232.515 303.689L232.515 397.859Z"/><path class="tri" d="M230.919 282.362L142.657 236.275L230.919 190.685L230.919 282.362Z"/><path class="tri" d="M234.364 173.855L146.647 126.776L234.364 80.687L234.364 173.855Z"/><path class="tri" d="M143.436 338.858L232.077 291.776L143.435 245.671L143.436 338.858Z"/><path class="tri" d="M143.892 224.856L230.43 178.485L143.891 132.19L143.892 224.856Z"/><path class="tri" d="M135.365 226.859L46.1495 179.774L135.364 132.688L135.365 226.859Z"/><path class="tri" d="M40.3639 281.859L129.081 234.773L40.3646 187.689L40.3639 281.859Z"/><path class="tri" d="M336.863 121.355L248.645 73.7759L336.865 27.1885L336.863 121.355Z"/><path class="tri" d="M243.865 174.356L332.583 126.775L243.864 79.6896L243.865 174.356Z"/></svg>
     </button>
+    <span class="rail-cue" aria-hidden="true"><span class="bars x"><i></i><i></i></span><span class="rail-cue-t">Close</span></span>
+    <span></span>
   </div>
-  <div class="mob-nav" id="mob-nav">
-    <a href="index.html">Approach</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="platform.html">Platform</a>
-    <a href="founders.html">For Founders</a>
-    <a href="brokers.html">For Advisors</a>
-    <a href="team.html">Team</a>
-    <a href="news.html">News</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Start a conversation</a>
-  </div>
-</nav>
-
-<main id="main">
-
-<!-- CRITERIA -->
-<section class="criteria" id="criteria" style="padding-top:128px;background:var(--paper);border-top:none">
-  <div class="wrap">
-    <div class="crit-head">
+  <div class="menu-glow" aria-hidden="true"></div>
+  <div class="menu-body">
+    <button class="menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Primary">
+      <ul class="menu-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="founders.html">For founders</a></li>
+        <li><a href="brokers.html">For advisors</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Sell to TAG</a></li>
+      </ul>
+    </nav>
+    <div class="menu-side">
       <div>
-        <div class="eyebrow" style="margin-bottom:24px">Mandate snapshot</div>
-        <h1 class="t-h2">What's <em>in scope.</em></h1>
-      </div>
-      <div>
-        <p class="t-lead">
-          We are deliberate about fit, which allows us to move quickly and communicate transparently.
-        </p>
-      </div>
-    </div>
-
-    <table class="crit-table">
-      <caption class="visually-hidden">Deal criteria: parameters, targets, and notes for businesses we acquire</caption>
-      <thead>
-        <tr>
-          <th class="col-k" scope="col">Parameter</th>
-          <th class="col-v" scope="col">Target</th>
-          <th class="col-n" scope="col">Notes</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="col-k">Total Revenue</td>
-          <td class="col-v"><em>$3M - $100M</em> USD</td>
-          <td class="col-n">Our typical range, though we evaluate exceptional businesses outside it.</td>
-        </tr>
-        <tr>
-          <td class="col-k">Recurring mix</td>
-          <td class="col-v">50%+ ARR</td>
-          <td class="col-n">At least half of revenue must be recurring. SaaS, maintenance contracts, and subscription models all qualify.</td>
-        </tr>
-        <tr>
-          <td class="col-k">Profitability</td>
-          <td class="col-v"><em>No requirement</em></td>
-          <td class="col-n">We underwrite the business on revenue quality and retention, not current EBITDA. Loss-making businesses are in scope.</td>
-        </tr>
-        <tr>
-          <td class="col-k">Business type</td>
-          <td class="col-v">Vertical market software</td>
-          <td class="col-n">B2B or B2G software purpose-built for a single industry vertical and deeply embedded in mission-critical workflows.</td>
-        </tr>
-        <tr>
-          <td class="col-k">Existing Geographies</td>
-          <td class="col-v">North America · UK & Ireland<br>Europe · Australia · Brazil</td>
-          <td class="col-n">We're continuously growing into new countries and regions, if a business meets all other criteria we are excited to explore.</td>
-        </tr>
-        <tr>
-          <td class="col-k">Special situations</td>
-          <td class="col-v"><em>50%</em> <br>of deals in last 2 years</td>
-          <td class="col-n">Carve-outs, distressed assets, and PE/VC divestitures are all situations we're comfortable underwriting. Bring us the complex ones, we'll give you a simple deal.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="wrap cta-inner">
-    <div class="eyebrow on-dark" style="margin-bottom:32px;justify-content:center">Submit a deal</div>
-    <h2>Have a mandate<br>that <em>fits the brief?</em><br>Send the teaser.</h2>
-    <div class="cta-row">
-      <a href="mailto:deals@tagsoftwaregroup.com" class="btn btn-primary">deals@tagsoftwaregroup.com &nbsp;<span aria-hidden="true">→</span></a>
-      <a href="contact.html" class="btn btn-ghost">Start a conversation</a>
-    </div>
-    <div class="cta-meta">
-      <span>Hear from us within <strong>48 hours</strong></span>
-      <span>Indication within <strong>5 - 10 days</strong></span>
-      <span>NDA before <strong>CIM</strong></span>
-      <!-- <span>No profitability <strong>requirement</strong></span> -->
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img src="tag-logo.png" alt="TAG Software Group" />
-        <p class="foot-blurb">TAG Software Group is the operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a>.</p>
-      </div>
-      <div class="foot-col">
-        <h3>Group</h3>
+        <h2>Also</h2>
         <ul>
-          <li><a href="index.html">Approach</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="platform.html">Platform</a></li>
-          <li><a href="team.html">Team</a></li>
           <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
         </ul>
-      </div>
-      <div class="foot-col">
-        <h3>For Sellers</h3>
-        <ul>
-          <li><a href="founders.html">For Founders</a></li>
-          <li><a href="brokers.html">For Advisors</a></li>
-          <li><a href="contact.html">Start a conversation</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>Connect</h3>
+        <h2>Connect</h2>
         <ul>
           <li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li>
           <li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://valsoftcorporation.com" target="_blank" rel="noopener">Valsoft Corporation</a></li>
+          <li><a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener">Valsoft Corporation</a></li>
         </ul>
       </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 TAG Software Group · A Valsoft Corporation Group</span>
-      <span>Privacy · Terms</span>
+      <p style="margin:0;font-size:13px">Reply within 24 hours. NDA before any number. No intermediaries.</p>
     </div>
   </div>
-</footer>
+</div>
 
-<script>
-// Mobile hamburger
-const hbg = document.getElementById('hbg');
-const mobNav = document.getElementById('mob-nav');
-hbg.addEventListener('click', () => {
-  const isOpen = hbg.classList.toggle('open');
-  mobNav.classList.toggle('open');
-  hbg.setAttribute('aria-expanded', String(isOpen));
-});
-mobNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    hbg.classList.remove('open');
-    mobNav.classList.remove('open');
-    hbg.setAttribute('aria-expanded', 'false');
-  });
-});
+<div class="page">
+  <div class="top">
+    <a class="wordmark" href="index.html">TAG Software Group</a>
+    <a class="btn btn-ink btn-sm top-cta" href="contact.html">Start a conversation</a>
+  </div>
 
-// "For Sellers" dropdown: click/Enter toggle + close on outside click or Escape
-document.querySelectorAll('.nav-drop-toggle').forEach(btn => {
-  const group = btn.closest('.nav-drop-group');
-  btn.addEventListener('click', () => {
-    const isOpen = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!isOpen));
-  });
-  document.addEventListener('click', (e) => {
-    if (!group.contains(e.target)) btn.setAttribute('aria-expanded', 'false');
-  });
-  group.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      btn.setAttribute('aria-expanded', 'false');
-      btn.focus();
-    }
-  });
-});
-</script>
+<main id="main">
+  <section class="crit-sec">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Mandate snapshot</p>
+          <h1 class="d d-xl">What's in scope.</h1>
+        </div>
+        <p class="lead">We are deliberate about fit, which lets us move quickly and communicate transparently.</p>
+      </div>
+      <table class="crit">
+        <caption class="visually-hidden">Deal criteria: parameters, targets and notes for the businesses we acquire</caption>
+        <thead><tr><th scope="col">Parameter</th><th scope="col">Target</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row">Total revenue</th>
+            <td class="crit-v">$3M&ndash;$100M</td>
+            <td class="crit-n">USD. Our typical range, though we evaluate exceptional businesses outside it.</td>
+          </tr>
+          <tr>
+            <th scope="row">Recurring mix</th>
+            <td class="crit-v">50%+ ARR</td>
+            <td class="crit-n">At least half of revenue must be recurring. SaaS, maintenance contracts and subscription models all qualify.</td>
+          </tr>
+          <tr>
+            <th scope="row">Profitability</th>
+            <td class="crit-v">No requirement</td>
+            <td class="crit-n">We underwrite on revenue quality and retention, not current EBITDA. Loss-making businesses are in scope.</td>
+          </tr>
+          <tr>
+            <th scope="row">Business type</th>
+            <td class="crit-v">Vertical market software</td>
+            <td class="crit-n">B2B or B2G software built for a single industry and deeply embedded in mission-critical workflows.</td>
+          </tr>
+          <tr>
+            <th scope="row">Existing geographies</th>
+            <td class="crit-v">North America, UK and Ireland, Europe, Australia, Brazil</td>
+            <td class="crit-n">We keep growing into new countries and regions. If a business meets every other criterion, we're excited to explore.</td>
+          </tr>
+          <tr>
+            <th scope="row">Special situations</th>
+            <td class="crit-v">50% of deals in the last 2 years</td>
+            <td class="crit-n">Carve-outs, distressed assets and PE/VC divestitures are all situations we're comfortable underwriting. Bring us the complex ones; we'll give you a simple deal.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="eyebrow">Submit a deal</p>
+      <h2 class="d d-xl">Have a mandate that fits the brief? Send the teaser.</h2>
+      <div class="closing-row">
+        <ul class="promises">
+          <li>Hear from us within 48 hours</li>
+          <li>Indication within 5&ndash;10 days</li>
+          <li>NDA before CIM</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="contact.html" class="btn btn-line">Start a conversation</a>
+          <a href="mailto:deals@tagsoftwaregroup.com" class="btn btn-ink">deals@tagsoftwaregroup.com <span class="arr" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <span class="wordmark">TAG Software Group</span>
+          <p class="foot-blurb">The operating arm for vertical-market software within <a href="https://www.valsoftcorp.com/" target="_blank" rel="noopener" style="text-decoration:underline">Valsoft Corporation</a>.</p>
+        </div>
+        <div><h2>Group</h2><ul><li><a href="index.html#approach">Approach</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="platform.html">Platform</a></li><li><a href="team.html">Team</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h2>For sellers</h2><ul><li><a href="founders.html">For founders</a></li><li><a href="brokers.html">For advisors</a></li><li><a href="contact.html">Start a conversation</a></li></ul></div>
+        <div><h2>Connect</h2><ul><li><a href="mailto:info@tagsoftwaregroup.com">info@tagsoftwaregroup.com</a></li><li><a href="https://www.linkedin.com/company/tag-software-group" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>&copy; 2026 TAG Software Group &middot; A Valsoft Corporation group</span><span>Privacy &middot; Terms</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="tag.js"></script>
 </body>
 </html>
