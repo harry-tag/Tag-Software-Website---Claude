@@ -64,6 +64,49 @@
     new IntersectionObserver(function(es){cta.classList.toggle('away',es[0].isIntersecting)},{threshold:.35}).observe(closing);
   }
 
+  // stacking blocks: clip each block at the top of the next one, so glass never sits on glass
+  var stack=[].slice.call(document.querySelectorAll('.svc-stack .svc'));
+  if(stack.length>1){
+    var ticking=false;
+    function clipStack(){
+      ticking=false;
+      if(innerWidth<=1080){stack.forEach(function(b){b.style.clipPath=''});return;}
+      for(var i=0;i<stack.length-1;i++){
+        var a=stack[i].getBoundingClientRect(),n=stack[i+1].getBoundingClientRect();
+        var keep=Math.max(0,Math.min(a.height,n.top-a.top));
+        stack[i].style.clipPath=keep>=a.height?'':'inset(0 0 '+(a.height-keep)+'px 0)';
+      }
+    }
+    addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(clipStack)}},{passive:true});
+    addEventListener('resize',clipStack);clipStack();
+  }
+
+  // platform: when the colour stack arrives, the globe glides to the right and the text takes the left
+  var gsec=document.querySelector('.globe-sec'),gstage=document.querySelector('.globe-stage');
+  if(gsec&&gstage&&stack.length){
+    function shift(){
+      var box=gstage.parentElement,cs=getComputedStyle(box);
+      var inner=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+      gsec.style.setProperty('--globe-shift',Math.max(0,inner-gstage.offsetWidth)+'px');
+      gsec.style.setProperty('--globe-center',Math.max(0,(inner-gstage.offsetWidth)/2)+'px');
+      // centre of the last block once it's stuck under the title strips
+      var stripH=parseFloat(getComputedStyle(stack[0].parentElement).getPropertyValue('--strip'))||84;
+      var top=(stack.length-1)*stripH, room=innerHeight-top, h=gstage.offsetHeight||1;
+      gsec.style.setProperty('--globe-drop',Math.round(top/2)+'px');
+      gsec.style.setProperty('--globe-scale',Math.min(1,(room-48)/h).toFixed(3));
+    }
+    function mode(){
+      if(innerWidth<=1080){gsec.classList.remove('stack-mode','final');return;}
+      var first=stack[0].getBoundingClientRect(),last=stack[stack.length-1].getBoundingClientRect();
+      gsec.classList.toggle('stack-mode',first.top<innerHeight*0.6&&last.bottom>innerHeight*0.2);
+      // last block: the glass goes, the dots turn white and drift to the centre
+      gsec.classList.toggle('final',last.top<innerHeight*0.6&&last.bottom>innerHeight*0.2);
+    }
+    addEventListener('resize',function(){shift();mode()});
+    addEventListener('scroll',mode,{passive:true});
+    shift();mode();
+  }
+
   // logo ticker pause control
   var ticker=document.getElementById('ticker'),tp=document.getElementById('ticker-pause');
   if(ticker&&tp){tp.addEventListener('click',function(){

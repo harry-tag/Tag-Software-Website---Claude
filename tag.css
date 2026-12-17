@@ -216,3 +216,61 @@ body.menu-open{overflow:hidden}
 @media (max-width:1100px){.pf-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:800px){.pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.pf-grid{grid-template-columns:1fr}.pf-card{min-height:0}}
+
+/* ---------- platform: globe with glass service blocks ---------- */
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.globe-sec{position:relative}
+.globe-layout{display:grid}
+.globe-sticky-col,.globe-panels-col{grid-area:1/1}
+.globe-sticky-col{position:sticky;top:0;height:100vh;display:flex;align-items:center;z-index:2;pointer-events:none}
+.globe-sticky-col .wrap{width:100%}
+.globe-stage{position:relative;width:min(48%,min(560px,calc(100vh - 120px)));transition:transform .9s cubic-bezier(.65,0,.25,1)}
+.globe-sec.stack-mode .globe-stage{transform:translateX(var(--globe-shift,0px))}
+.globe-sec.final .globe-stage{transform:translate(var(--globe-shift,0px),var(--globe-drop,0px)) scale(var(--globe-scale,1))}
+
+.globe-glass{transition:opacity .8s}
+.globe-sec.final .globe-glass{opacity:0}
+#globe-cv{position:relative;display:block;width:100%;aspect-ratio:1}
+.globe-glass{position:absolute;inset:4.5%;border-radius:50%;
+  -webkit-backdrop-filter:blur(10px) saturate(1.25);backdrop-filter:blur(10px) saturate(1.25);
+  background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.50) 0,rgba(232,232,232,.28) 40%,rgba(196,196,196,.30) 75%,rgba(160,160,160,.36) 100%)}
+.globe-panels-col{position:relative;z-index:1}
+.globe-text{display:flex;flex-direction:column;align-items:flex-end}
+.globe-text .globe-panel{min-height:100vh;width:min(460px,46%);display:flex;flex-direction:column;justify-content:center;opacity:.25;transform:translateY(12px);transition:opacity .5s,transform .5s}
+.globe-text .globe-panel.active{opacity:1;transform:none}
+.globe-panel h2{margin-bottom:20px}
+.globe-text .globe-panel p:not(.eyebrow){margin:0;font-size:17px;color:var(--ink-muted)}
+.eyebrow .swatch{width:10px;height:10px;border-radius:50%;display:inline-block}
+.globe-panel .eyebrow::before{display:none}
+.globe-pause{position:absolute;right:var(--gutter);bottom:24px;z-index:3;width:30px;height:30px;border:1px solid var(--ink);border-radius:4px;background:#fff;font-size:11px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.globe-pause.visible{opacity:1;pointer-events:auto}
+
+/* services: coloured glass blocks that stack over the globe */
+.svc-stack{--strip:84px;padding-top:12vh}
+.svc{position:sticky;top:calc(var(--i) * var(--strip));min-height:calc(100vh - var(--i) * var(--strip));display:flex;flex-direction:column;padding:0 var(--gutter) 64px;border-top:1px solid rgba(17,17,17,.25);
+}
+.svc-head{height:var(--strip);display:flex;align-items:center;gap:24px;max-width:var(--max);width:100%;margin:0 auto}
+.svc-n{font-size:13px;font-weight:500;letter-spacing:.06em;width:28px}
+.svc-t{font-size:clamp(28px,3vw,44px);line-height:1;white-space:nowrap}
+.svc-body{max-width:var(--max);width:100%;margin:24px auto 0;display:flex;justify-content:flex-start;padding-left:52px}
+.svc-body p{font-size:clamp(18px,1.6vw,23px);line-height:1.45;width:min(460px,46%);margin:0}
+.svc-body a{text-underline-offset:3px}
+.svc-blue{background:var(--tag-blue);color:var(--ink)}
+.svc-violet{background:var(--tag-violet);color:#fff}
+.svc-amber{background:var(--tag-amber);color:var(--ink)}
+.svc-red{background:var(--tag-red);color:#fff}
+.svc-ink{background:var(--ink);color:#fff}
+
+@media (max-width:1080px){
+  .globe-sticky-col,.globe-panels-col{grid-area:auto}
+  .globe-sticky-col{position:relative;height:auto;padding:48px 0 16px}
+  .globe-stage{width:min(100%,420px);margin:0 auto}
+  .globe-text{align-items:stretch}
+  .globe-text .globe-panel{min-height:0;width:auto;padding:32px 0;opacity:1;transform:none}
+  .svc-stack{padding-top:24px}
+  .svc-t{white-space:normal}
+  .svc-body{justify-content:flex-start}.svc-body p{width:auto;max-width:40ch}
+}
+@media (max-width:1080px){.svc{clip-path:none!important}}
+@media (max-width:640px){.svc-body{padding-left:0}.svc-stack{--strip:64px}.svc{min-height:72vh;padding-bottom:40px}}
+@media (prefers-reduced-motion:reduce){.globe-text .globe-panel,.globe-stage{transition:none}}
